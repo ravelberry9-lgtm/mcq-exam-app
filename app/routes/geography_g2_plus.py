@@ -200,7 +200,7 @@ def g2_test_setup():
         counts={c['display_chapter']:len(g2.lesson_records(c['display_chapter'])) for c in g2.index()['chapters']})
 def _snap(q):
     keep=('id','question_te','question_en','options_te','options_en','answer','section','explanation_te','explanation_en','_lesson','_kind')
-    return {**{k:q.get(k) for k in keep},'_answer':q['answer'],'_g2':True,'_chapter':'g2-%d'%q['_lesson']}
+    return {**{k:q.get(k) for k in keep},'_answer':q['answer'],'_accepted':g2.accepted(q),'_deleted':g2.is_deleted(q),'_g2':True,'_chapter':'g2-%d'%q['_lesson']}
 @bp.post('/g2/tests')
 def g2_start_test():
     ls=_lessons_arg(','.join(request.form.getlist('ls')) or request.form.get('lsc',''))
@@ -226,12 +226,12 @@ def g2_test(exam_id):
             for q in e.questions:
                 a=request.form.get(q['id'],type=int)
                 if a in (1,2,3,4):answers[q['id']]=a
-        e.answers=answers;e.score=sum(answers.get(q['id'])==q['_answer'] for q in e.questions);e.submitted_at=now
+        e.answers=answers;e.score=sum(answers.get(q['id']) in (q.get('_accepted') or [q['_answer']]) for q in e.questions);e.submitted_at=now
         for q in e.questions:
             if q['id'] not in answers:continue
             key=(device_id(),q['id']);s=db.session.get(S,key)
             if s is None:s=S(device_id=key[0],item_id=q['id'],saved=False,seen_count=0,wrong_count=0);db.session.add(s)
-            s.seen_count+=1;s.last_seen_at=now;s.wrong_count=0 if answers[q['id']]==q['_answer'] else s.wrong_count+1
+            s.seen_count+=1;s.last_seen_at=now;s.wrong_count=0 if answers[q['id']] in (q.get('_accepted') or [q['_answer']]) else s.wrong_count+1
         db.session.commit()
         if request.method=='POST':return redirect(url_for('geography.g2_test',exam_id=e.id,qlang=lang()))
     from .geography_g2 import _view

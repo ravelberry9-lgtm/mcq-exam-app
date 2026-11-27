@@ -26,6 +26,11 @@ def questions(n):
     return out
 def question(n,qid):
     return next((q for q in questions(n) if q["id"]==qid),None)
+def is_deleted(q):return q.get("key_status")=="official-deleted"
+def accepted(q):
+    """Options that score as correct: all four for an APPSC-deleted question, else the official accepted set."""
+    if is_deleted(q):return [1,2,3,4]
+    return list(q.get("accepted_answers") or [q["answer"]])
 def notes_path(n):
     return BASE/str(int(n))/"Notes.html"
 @lru_cache(maxsize=40)

@@ -57,12 +57,12 @@ def _section_titles(number):
 
 def _view(q):
     """Question in the shape the shared Polity explain panel expects."""
-    v=dict(q);a=q['answer'];v['_answer']=a
+    v=dict(q);a=q['answer'];v['_answer']=a;v['_accepted']=g2.accepted(q);v['_deleted']=g2.is_deleted(q)
     v['_te']=q.get('explanation_te') or '';v['_en']=q.get('explanation_en') or ''
     for lang,lbl in (('te',('ఎంపిక','ఎందుకు','సరైనదా?')),('en',('Option','Why','Correct?'))):
         why=q.get('option_explanations_'+lang) or [];opts=q.get('options_'+lang) or []
         if len(why)==len(opts)==4 and any(why):
-            v['explain_table_'+lang if lang=='te' else 'explain_table']=dict(head=list(lbl),rows=[[f'{i+1}. {opts[i]}',why[i],'✓' if i+1==a else '✗'] for i in range(4)])
+            v['explain_table_'+lang if lang=='te' else 'explain_table']=dict(head=list(lbl),rows=[[f'{i+1}. {opts[i]}',why[i],'✓' if i+1 in v['_accepted'] else '✗'] for i in range(4)])
     v['_is_pyq']='PYQ' in q['id'] or 'pyq' in (q.get('kind') or '')
     return v
 
@@ -119,7 +119,7 @@ def g2_question(number,qid):
     if request.args.get('review')=='1':
         raw=request.args.get('choice','')
         if raw not in ('1','2','3','4'):abort(400)
-        choice=int(raw);feedback='correct' if choice==q['answer'] else 'incorrect'
+        choice=int(raw);feedback='correct' if choice in g2.accepted(q) else 'incorrect'
     rc=_runctx(number,q)
     if request.args.get('fresh')=='1':
         allr=dict(session.get('g2run') or {});allr.pop(str(rc['runkey']),None);session['g2run']=allr
@@ -151,7 +151,7 @@ def g2_answer(number,qid):
         return redirect(url_for('geography.g2_question',number=number,qid=qid,**args))
     raw=request.form.get('answer') or request.form.get('choice') or ''
     if raw not in ('1','2','3','4'):abort(400)
-    choice=int(raw);correct=choice==q['answer']
+    choice=int(raw);correct=choice in g2.accepted(q)
     state.seen_count+=1;state.last_seen_at=datetime.utcnow();state.wrong_count=0 if correct else state.wrong_count+1
     db.session.commit();_run_record('run' if act else number,qid,correct)
     # Post/Redirect/Get, as in Polity: refresh or Back never resubmits.
