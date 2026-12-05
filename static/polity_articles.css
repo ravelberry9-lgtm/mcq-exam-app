@@ -521,8 +521,8 @@ html.ac-studying,html.ac-studying body{background:var(--ground)}
   font-family:"Noto Serif","Noto Serif Telugu",Georgia,serif;font-size:1rem;line-height:1.72;white-space:pre-line}
 .xa-note{display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.74rem;font-style:normal;color:var(--nt-lbl)}
 .xa-clauses{margin:0;display:flex;flex-direction:column;gap:10px}
-.xa-clauses>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline}
-.xa-clauses dt{min-width:2.6em;padding:2px 7px;border-radius:7px;text-align:center;font-weight:800;font-size:.84rem;font-variant-numeric:tabular-nums;
+.xa-clauses>div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.xa-clauses dt{justify-self:start;max-width:100%;min-width:2.6em;padding:2px 8px;border-radius:7px;text-align:left;font-weight:800;font-size:.84rem;font-variant-numeric:tabular-nums;
   background:color-mix(in srgb,var(--acc) 14%,var(--card));color:var(--acc-t)}
 .xa-clauses dd{margin:0;font-size:1rem;line-height:1.6;min-width:0}
 .xa-origin{margin:0;font-size:.92rem;line-height:1.55;color:var(--muted)}
