@@ -117,6 +117,18 @@ body.plain #device{display:none}
   #selects #mode{width:46%}
   .under #help{overflow-wrap:anywhere}
 }
+#recorded{width:100%;height:46px;display:block}
+#mediaBar,#mediaNav{display:flex;align-items:center;gap:6px;justify-content:space-between;color:var(--teal);font-size:13px;flex-wrap:wrap}
+#mediaBar button,#mediaNav button,#mediaNav a{min-height:38px;padding:9px 6px;color:inherit;font-weight:600}
+#mediaBar button{font-size:12px;text-decoration:underline}
+#mediaNav a{text-decoration:none;border-radius:9px;background:#e1f2ee;padding-inline:12px}
+#mediaNav button:disabled{color:#839294;cursor:default}
+#mediaError{font-size:13px;color:#87391e}
+body.recording :is(.controls,#device,.time,.under,#followBox){display:none}
+body.recording .line{cursor:text}
+body.recording #current{padding-bottom:8px}
+body.recording .line:not(.ask):hover{background:transparent}
+@media(max-width:430px){#mediaBar,#mediaNav{font-size:12px;gap:2px}}
 </style>
 </head>
 <body>
@@ -139,6 +151,12 @@ body.plain #device{display:none}
 <noscript>Enable JavaScript to play the lessons.</noscript>
 <div id="listen">
 <div class="player" id="player"  lang="en"><div class="page">
+<div id="mediaBar"><strong id="sourceLabel"></strong><button type="button" id="switchVoice"></button></div>
+<div id="mp3Box" hidden>
+<audio id="recorded" controls preload="metadata" aria-label="Telugu teacher recording"></audio>
+<div role="status" id="mediaError"></div>
+<div id="mediaNav"><button id="prevTrack">‹ Previous</button><a id="saveTrack" download>Save MP3</a><button id="nextTrack">Next ›</button></div>
+</div>
 <div class="controls"><div class="transport">
 <button id="prev" class="icon" title="Previous passage" aria-label="Previous passage"><svg viewBox="0 0 24 24"><path d="M4 4h2v16H4zm15 0v16L7 12z"/></svg></button>
 <button id="play" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M6 3.7v16.6L20 12z"/><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg><span id="playLabel">Play</span></button>
@@ -157,10 +175,10 @@ body.plain #device{display:none}
 <button id="back" lang="en">Show player</button>
 <main class="page">
 <aside lang="en"><div class="mini">Lesson guide</div><nav id="chapters" aria-label="Lesson guide"></nav>
-<p>Choose Teaching for explanations and practice. Teaching + facts adds tables and timelines from 3.2 onwards. Uses your browser’s read-aloud voices. Some voices need internet access. Keep this page open while listening.</p>
+<p>Choose Teaching for explanations and practice. Teaching + facts adds tables and timelines from 3.2 onwards. The MP3 teaches the main lesson. Extra facts appear in the notes. Choose Browser voice to hear the text line by line.</p>
 <p>For Microsoft Edge Read Aloud, choose <b>Text only</b>, press <b>Ctrl + Shift + U</b> and select a Telugu voice in Voice options.</p></aside>
 <article id="article">
-<div class="trTitle" lang="en"><span class="mini">Transcript</span><select id="jump" aria-label="Jump to topic"></select><label class="choice"><input type="checkbox" id="follow" checked> Follow</label><label class="choice"><input type="checkbox" id="auto" checked> Auto-next</label><button id="start">Restart lesson</button></div>
+<div class="trTitle" lang="en"><span class="mini">Study notes</span><select id="jump" aria-label="Jump to topic"></select><label class="choice" id="followBox"><input type="checkbox" id="follow" checked> Follow</label><label class="choice"><input type="checkbox" id="auto" checked> Auto-next</label><button id="start">Restart lesson</button></div>
 
 </article></main>
 </div>
@@ -223,6 +241,55 @@ book.forEach((a,j)=>{
 let i=book[prev.i]?prev.i:0,n=book[i].lines[prev.n]?prev.n:0,b=0,chosen=prev.voice||'',run=false,serial=0,active=null,timer,guard,voices=[],finished=false,lock;
 if(prev.rate&&[...rate.options].some(o=>o.value===prev.rate))rate.value=prev.rate;
 $('auto').checked=prev.auto!==false;
+const recordedCount=3,media=$('recorded');
+const requested=Number(new URLSearchParams(location.search).get('lesson'));
+if(Number.isInteger(requested)&&requested>=1&&requested<=book.length){i=requested-1;n=0}
+let browserOnly=false,loaded=-1;
+function recorded(){return !browserOnly&&i<recordedCount}
+function remember(){
+ if(loaded<0||!media.duration||!media.currentTime)return;
+ try{localStorage.setItem(key+'-mp3-v2-'+loaded,String(media.ended||media.duration-media.currentTime<1?0:media.currentTime))}catch{}
+}
+function playTrack(){
+ const index=loaded;
+ media.play().catch(()=>{if(index===loaded&&!media.error)$('mediaError').textContent='Tap play to continue.'})
+}
+function syncTrack(){
+ const on=recorded(),target=on?i:-1;
+ document.body.classList.toggle('recording',on);
+ $('mp3Box').hidden=!on;
+ $('switchVoice').hidden=i>=recordedCount;
+ $('switchVoice').textContent=on?'Browser voice':'Use MP3';
+ $('sourceLabel').textContent=on?'Telugu teacher · MP3 · V2':i>=recordedCount?'Browser voice · MP3s available for 1–'+recordedCount:'Browser voice';
+ if(loaded===target)return;
+ remember();media.pause();loaded=target;
+ $('mediaError').textContent='';
+ if(!on){media.removeAttribute('src');media.load();return}
+ const filename='L'+String(i+1).padStart(2,'0')+'.mp3';
+ media.src='/static/audio/g1-unit3/v2/'+filename;
+ $('saveTrack').href=media.src;
+ $('saveTrack').download='Unit3-'+filename;
+ $('prevTrack').disabled=i===0;
+ $('nextTrack').disabled=i+1>=recordedCount;
+ media.load();
+}
+media.onloadedmetadata=()=>{
+ if(loaded<0)return;
+ try{
+ const pos=Number(localStorage.getItem(key+'-mp3-v2-'+loaded));
+ if(pos>0&&pos<media.duration-1)media.currentTime=pos
+ }catch{}
+};
+media.ontimeupdate=remember;
+media.onpause=remember;
+media.onplaying=()=>{$('mediaError').textContent=''};
+media.onerror=()=>{if(loaded>=0)$('mediaError').textContent='MP3 unavailable. Try Save MP3 or Browser voice.'};
+media.onended=()=>{remember();if(recorded()&&$('auto').checked&&i+1<recordedCount)jump(i+1,0,true)};
+$('switchVoice').onclick=()=>{
+ stop('Ready');browserOnly=!browserOnly;update(false)
+};
+$('prevTrack').onclick=()=>{if(i>0)jump(i-1,0)};
+$('nextTrack').onclick=()=>{if(i+1<recordedCount)jump(i+1,0)};
 const statusText=s=>$('status').textContent=s;
 function storeProgress(){try{localStorage.setItem(key,JSON.stringify({i,n,full:$('mode').value==='full',voice:chosen,rate:rate.value,auto:$('auto').checked}))}catch{}}
 function info(s){$('help').textContent=s}
@@ -237,9 +304,9 @@ function voicesList(){
  info($('online').checked ? (voices.length?'Online voices may send lesson text to the provider.':'Install a Telugu voice in your phone settings or try another browser.') : (voices.length?'On-device voices only. Keep this tab open.':'No Telugu voice on this device. Tap Allow online voices or install a Telugu voice.'));
 }
 function update(scroll){
- const lesson=book[i];
+ const lesson=book[i];syncTrack();
  sections.forEach((node,k)=>{node.classList.toggle('active',i===k);nav[k].classList.toggle('here',i===k)});
- tracks[i].forEach((node,k)=>node.classList.toggle('now',k===n));
+ tracks[i].forEach((node,k)=>node.classList.toggle('now',!recorded()&&k===n));
  $('chapter').value=String(chapterStart[i]);
  if($('jump').value!==String(i)){
   let side=$('chapters').parentElement;
@@ -250,7 +317,7 @@ function update(scroll){
  $('play').setAttribute('aria-pressed',String(run));
  $('playLabel').textContent=run?'Pause':finished?'Replay':n||b?'Resume':'Play';
  storeProgress();
- if(scroll&&$('follow').checked){let el=tracks[i][n],box=el.getBoundingClientRect(),top=$('player').getBoundingClientRect().bottom;
+ if(scroll&&!recorded()&&$('follow').checked){let el=tracks[i][n],box=el.getBoundingClientRect(),top=$('player').getBoundingClientRect().bottom;
  if(box.top<top+8||box.bottom>window.innerHeight-25)el.scrollIntoView({block:'start'})}
 }
 function stop(s){
@@ -282,7 +349,7 @@ function say(token){
    if(!run||serial!==token)return;
    if(more)b++;
    else if(n+1<book[i].lines.length){n++;b=0;update(true)}
-   else if(i+1<book.length&&$('auto').checked){i++;n=0;b=0;update(true)}
+   else if(i+1<book.length&&$('auto').checked){i++;n=0;b=0;update(true);if(recorded()){stop('Ready');return}}
    else{finished=true;stop('Complete');return}
    say(token)
   },more?140:line.ask?3100:(n===book[i].lines.length-1?1200:490));
@@ -305,15 +372,18 @@ function play(){
  timer=setTimeout(()=>{if(t!==serial)return;voicesList();if(voices.length)say(t);else stop('No voice')},1600);
  }else say(t);
 }
-function jump(k,p,again=run){
- stop('Ready');i=k;n=p;b=0;finished=false;update(true);if(again)play();
+function jump(k,p,again=run||!media.paused){
+ const wasRecording=recorded();
+ stop('Ready');i=k;n=p;b=0;finished=false;update(true);
+ if(again&&recorded())playTrack();
+ else if(again&&!wasRecording)play();
 }
 book.forEach((a,k)=>{
  let btn=document.createElement('button'),num=document.createElement('span'),tt=document.createElement('b');
  num.textContent=String(k+1).padStart(2,'0');tt.textContent=a.title;btn.append(num,tt);btn.onclick=()=>jump(k,0);
  $('chapters').appendChild(btn);nav.push(btn);$('jump').add(new Option((k+1)+'. '+a.title,String(k)));
  allTracks[k].forEach(el=>{
- const start=()=>{if(!document.body.classList.contains('plain'))jump(k,tracks[k].indexOf(el),true)};
+ const start=()=>{if(!recorded()&&!document.body.classList.contains('plain'))jump(k,tracks[k].indexOf(el),true)};
  el.onclick=()=>{if(!String(window.getSelection()).trim())start()};
  el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();start()}}
  })
@@ -330,7 +400,7 @@ $('mode').onchange=()=>{
  n=pick;b=0;finished=false;update(true);if(resume)play()
 };
 $('jump').onchange=()=>jump(Number($('jump').value),0);
-$('start').onclick=()=>jump(i,0);
+$('start').onclick=()=>{if(recorded()){media.currentTime=0;try{localStorage.removeItem(key+'-mp3-v2-'+i)}catch{}}else jump(i,0)};
 range.onchange=()=>jump(i,Number(range.value)-1);
 $('online').onchange=()=>{
  stop('Ready');
@@ -350,7 +420,7 @@ if(engine)engine.addEventListener('voiceschanged',voicesList);
 function resize(){document.documentElement.style.setProperty('--bar',$('player').offsetHeight+'px')}
 if(window.ResizeObserver)new ResizeObserver(resize).observe($('player'));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&run){if(lock&&lock.released)lock=null;awake(serial)}});
-window.addEventListener('pagehide',()=>{stop('Paused');$('online').checked=false});
+window.addEventListener('pagehide',()=>{remember();media.pause();stop('Paused');$('online').checked=false});
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 $('online').checked=false;
 voicesList();update(false);resize();if(i||n)statusText('Saved');
