@@ -146,7 +146,7 @@ body.recording .line:not(.ask):hover{background:transparent}
 </svg>
 <div class="kicker"><a href="/learn/science-technology/" style="color:inherit;letter-spacing:.04em;text-decoration:none;display:inline-block;padding-bottom:12px">← Science &amp; Technology</a><br>Group I Prelims &nbsp; / &nbsp; తెలుగు</div>
 <h1>Unit 3 · Space &amp; Defence</h1>
-<p>98 Telugu lessons · 29 teacher MP3s<br>3.1–3.8 &amp; Current Affairs</p>
+<p>98 Telugu lessons · 59 teacher MP3s<br>3.1–3.8 &amp; Current Affairs</p>
 </div></header>
 <noscript>Enable JavaScript to play the lessons.</noscript>
 <div id="listen">
@@ -241,11 +241,11 @@ book.forEach((a,j)=>{
 let i=book[prev.i]?prev.i:0,n=book[i].lines[prev.n]?prev.n:0,b=0,chosen=prev.voice||'',run=false,serial=0,active=null,timer,guard,voices=[],finished=false,lock;
 if(prev.rate&&[...rate.options].some(o=>o.value===prev.rate))rate.value=prev.rate;
 $('auto').checked=prev.auto!==false;
-const recordedCount=29,media=$('recorded');
+const recordedCount=59,media=$('recorded');
 const requested=Number(new URLSearchParams(location.search).get('lesson'));
 if(Number.isInteger(requested)&&requested>=1&&requested<=book.length){i=requested-1;n=0}
 const hasTrack=index=>available.has(index+1);
-const available=new Set([1,2,3,4,5,6,9,10,11,12,13,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68]);
+const available=new Set([1,2,3,4,5,6,9,10,11,12,13,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98]);
 let browserOnly=false,loaded=-1;
 function adjacent(step){
  for(let t=i+step;t>=0&&t<book.length;t+=step)if(hasTrack(t))return t;
