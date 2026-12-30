@@ -1,0 +1,415 @@
+{% raw -%}
+<!doctype html>
+<html lang="te-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Unit 3 · Space &amp; Defence</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122e41;--soft:#526875;--teal:#006c68;--edge:#dae4e5;--paper:#fffefa;--serif:Georgia,serif;--bar:140px}
+body{margin:0;background:#f6f7f3;color:var(--ink);font-family:"Segoe UI",system-ui,"Nirmala UI",sans-serif}
+button,select,input{color:inherit;font:inherit;cursor:pointer;accent-color:var(--teal)}
+button{border:0;background:none;border-radius:10px;font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #de892b;outline-offset:3px}
+button:hover{background:#e1f2ee}
+[hidden]{display:none!important}
+.page{width:min(1120px,calc(100% - 48px));margin:auto}
+header{position:relative;isolation:isolate;background:#0c283d;color:white;overflow:hidden}
+.hero{position:relative;padding:32px 0 38px}
+.art{position:absolute;width:56%;right:-2%;height:100%;top:0;z-index:-1}
+.kicker{font-size:12px;font-weight:700;letter-spacing:2.25px;color:#91dfd1;text-transform:uppercase}
+h1{font:normal clamp(38px,5vw,62px)/1.07 var(--serif);margin:15px 0 14px;letter-spacing:-1.6px}
+header p{color:#d3e5ec;font-size:15px;line-height:1.6;max-width:57%;margin:0}
+.player{background:var(--paper);position:sticky;top:0;z-index:3;box-shadow:0 2px 0 #16333c0c,0 5px 24px #21455509;border-bottom:1px solid var(--edge)}
+.controls,.transport,.options,.time,.barTop,.under,.trTitle,.choice{display:flex;align-items:center;gap:12px}
+.controls,.under,.barTop,.trTitle{justify-content:space-between}
+.controls{padding:14px 0 9px;gap:20px}
+.transport{gap:4px}
+.icon{display:grid;place-items:center;width:42px;height:44px;padding:0}
+.icon svg{width:21px;height:21px;fill:currentColor}
+#play{background:var(--teal);display:flex;align-items:center;justify-content:center;gap:8px;color:white;min-width:116px;height:48px;border-radius:30px;font-size:16px}
+#play:hover{background:#004f4b}
+#play svg{width:21px;height:21px;fill:white}
+#play[aria-pressed=false] .pause,#play[aria-pressed=true] .go{display:none}
+.options{flex-wrap:nowrap;font-size:14px}
+select{background:transparent;border:1px solid #c4d2d4;border-radius:8px;max-width:210px;padding:8px 5px}
+#voice{max-width:210px}
+#rate{max-width:82px}
+.time{font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--soft);gap:9px}
+#range{width:100%;margin:0;height:20px}
+#progress{min-width:54px;text-align:right}
+#status{color:var(--teal);font-weight:600}
+.under{font-size:13px;color:var(--soft);padding:5px 0 12px;line-height:1.5;gap:10px}
+#plain{white-space:nowrap;text-decoration:underline;text-underline-offset:3px;padding:4px;color:var(--teal)}
+main{display:grid;grid-template-columns:275px minmax(0,1fr);gap:42px;padding:34px 0 70px}
+aside{position:sticky;align-self:start;top:calc(var(--bar) + 24px);max-height:calc(100dvh - var(--bar) - 42px);overflow:auto}
+label.mini,.mini{font-size:11px;letter-spacing:1.75px;text-transform:uppercase;font-weight:750;color:var(--soft)}
+nav{display:grid;gap:4px;margin:15px 0}
+nav button{text-align:left;display:grid;align-items:center;grid-template-columns:24px 1fr;gap:6px;padding:11px 10px;font-size:14px;line-height:1.45;color:#395260}
+nav button span{color:#69818b;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}
+nav button.here,nav button.here span{color:#005a53;background:#d7eee8}
+aside p{font-size:13px;color:var(--soft);line-height:1.6;border-top:1px solid var(--edge);padding:14px 3px;margin:9px 0}
+article{background:var(--paper);border:1px solid var(--edge);border-radius:18px;padding:28px 34px 34px;min-width:0;align-self:start}
+.trTitle{padding-bottom:15px;border-bottom:1px solid var(--edge);flex-wrap:wrap}
+.choice{font-size:13px;color:var(--soft);gap:5px}
+#start{color:var(--teal);font-size:13px;padding:6px 9px}
+section{padding:26px 0 18px;border-bottom:1px solid var(--edge)}
+section:last-of-type{border:0}
+h2{font-weight:650;font-size:24px;line-height:1.55;margin:6px 0 14px}
+html[lang=en-IN] h2{font:normal 30px/1.3 var(--serif)}
+section .mini{color:#086e6b;font-size:11px;letter-spacing:1.2px}
+.line{font-size:19px;line-height:1.95;margin:0 -12px 6px;padding:8px 12px;cursor:pointer;border-radius:6px;scroll-margin-top:calc(var(--bar) + 22px);overflow-wrap:anywhere}
+.line:hover{background:#f0f5f3}
+.line.now{background:#e3f4ef;box-shadow:inset 3px 0 #008379;color:#113932}
+html[lang=en-IN] .line{font-family:var(--serif);line-height:1.7;font-size:20px}
+.end{border-radius:9px;border:1px solid #d6e4de;background:#f3f8f2;padding:17px 18px;font-size:15px;color:#285551;line-height:1.65}
+#jump{display:none}
+#back{display:none}
+body.plain header,body.plain .player,body.plain aside,body.plain .trTitle,body.plain .mini,body.plain .end{display:none}
+body.plain main{display:block;max-width:790px}
+body.plain .line{cursor:text;box-shadow:none;background:transparent}
+body.plain #back{display:block;position:fixed;bottom:15px;right:15px;z-index:2;color:white;background:#075c5a;padding:12px 18px}
+@media(max-width:930px){.page{width:min(736px,calc(100% - 32px))}main{grid-template-columns:1fr;padding-top:18px}aside{display:none}.controls{flex-wrap:wrap;gap:9px}.options{flex:1;justify-content:flex-end;gap:6px}#voice{max-width:148px}#jump{display:block;min-width:0;max-width:60%;font-size:14px}article{padding:20px 25px}.trTitle>.mini{display:none}.art{right:-5%;width:52%}}
+@media(max-width:690px){.hero{padding:24px 0}.art{right:-18%;width:74%;opacity:.76}header p{font-size:13px;max-width:66%}.kicker{font-size:10px;letter-spacing:1.5px}.page{width:calc(100% - 26px)}.controls{justify-content:center;gap:7px;padding:9px 0 5px}.transport{gap:10px}.options{flex-basis:100%;justify-content:center;font-size:13px;gap:5px}.options select{min-width:0;max-width:31%;padding:6px 2px}#voice{width:48%;max-width:48%}#play{height:43px}.time{font-size:11px}.under{font-size:12px;align-items:baseline;padding:2px 0 7px}.icon{height:36px}main.page{width:100%;padding:0}article{padding:14px 19px 48px;border:0;border-radius:0}.trTitle{gap:4px;padding-bottom:10px}#jump{max-width:48%}.line{font-size:18px;line-height:1.85;margin:0 -9px 7px;padding:7px 9px}h2{font-size:22px}section{padding-top:20px}.choice,#start{font-size:12px}}
+@media(max-height:480px){.player{position:relative}}
+@media print{header,.player,aside,#back,.trTitle{display:none!important}body{background:white}.page,main{display:block;width:100%}article{padding:0;border:none}.line{font-size:14pt;box-shadow:none!important;background:transparent!important}h2{break-after:avoid}}
+
+h1{max-width:65%;font-size:clamp(30px,4.3vw,50px);line-height:1.1;letter-spacing:-.75px}
+.line.ask{color:#8b490e;background:#fff6e6}
+.line.ask.now{box-shadow:inset 3px 0 #c67215;background:#ffebc7}
+body.plain .line{background:none;color:var(--ink)}
+.here b,nav b{font-weight:600}
+#jump{min-width:0;max-width:100%}
+#current{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#174453;font-size:14px;margin:0 0 4px;font-weight:600}
+#voice{max-width:260px}
+section:not(.active){display:none}
+body.plain section{display:block}
+body.plain .line{scroll-margin-top:10px}
+@media(max-width:930px){#jump{flex:1;width:38%;max-width:50%}}
+@media(max-width:690px){.options{flex-wrap:nowrap;flex-basis:auto}.controls{gap:4px}.transport{gap:2px}#play{min-width:91px}.icon{width:32px}#voice{width:98px}#rate{max-width:74px}#jump{max-width:100%;width:100%;flex-basis:100%}#current{font-size:12px}.art{opacity:.5}header p{max-width:82%}#status{font-size:12px}}
+@media print{section:not(.active){display:block}}
+#selects{display:flex;gap:10px;align-items:center;font-size:13px;margin:0 0 8px}
+#selects select{max-width:none;flex:1;min-width:0;background:white;padding:6px 8px}
+#selects #mode{flex:0 1 230px;color:#006560;font-weight:600}
+#current{font-size:13px;font-weight:600}
+.line.detail{border-left:2px solid #dbd8cc;font-size:17px;color:#3f5563;padding-left:14px}
+.line.detail.now{color:var(--ink);border-color:#008379}
+nav button{grid-template-columns:26px 1fr}
+@media(max-width:690px){#selects{gap:4px;font-size:12px}#selects #mode{flex:0 1 46%}#selects select{padding:5px 2px}#current{font-size:12px}.line.detail{font-size:16px}h1{max-width:75%;font-size:32px}.hero{padding-block:16px}.trTitle #jump{flex-basis:100%;max-width:100%}}
+
+#gate{max-width:670px;margin:30px auto;background:var(--paper);padding:clamp(19px,4vw,36px);border:1px solid var(--edge);border-radius:18px;line-height:1.7}
+#gate p{font-size:16px;margin:9px 0;color:#425d67}
+#gate h2{font-size:25px;letter-spacing:-.4px}
+#gate input[type=file]{display:block;margin:20px 0 12px;width:100%;font-size:14px;padding:12px;border:1px dashed #89b5ac;background:#edf7f4;border-radius:12px}
+#gate input::file-selector-button{border:0;color:#fff;background:#006c68;border-radius:20px;padding:11px 18px;margin-right:10px;cursor:pointer;font-weight:600}
+#gate input[type=checkbox]{margin:0 7px 0 0}
+#gate #message{color:#984408;font-size:14px}
+#gate .privacy{padding-top:15px;border-top:1px solid var(--edge);font-size:14px;margin-top:20px}
+#device{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;margin:0 0 9px;color:var(--soft);font-size:12px}
+#device label{cursor:pointer;display:flex;align-items:center;gap:5px;color:var(--teal);font-weight:600}
+#remove{font-size:12px;text-decoration:underline}
+body.plain #device{display:none}
+@media(max-width:690px){#device{margin:4px 0}#device label{font-size:12px}.under{line-height:1.25}#gate{margin:16px auto}.player .options{flex-basis:auto}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header lang="en"><div class="page hero">
+<svg class="art" viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#268581"/><stop offset="1" stop-color="#0c293f"/></linearGradient><radialGradient id="halo"><stop stop-color="#80dec8" stop-opacity=".22"/><stop offset="1" stop-color="#85decf" stop-opacity="0"/></radialGradient></defs>
+<circle cx="340" cy="240" r="214" fill="url(#halo)"/>
+<g fill="#d5eee9"><circle cx="54" cy="87" r="1.3"/><circle cx="150" cy="34" r="1.1"/><circle cx="291" cy="67" r="1.7"/><circle cx="325" cy="17" r="1.1"/><circle cx="509" cy="87" r="1.7"/><circle cx="245" cy="114" r="1.1"/><circle cx="139" cy="168" r="1.4"/><circle cx="540" cy="37" r=".9"/></g>
+<circle cx="392" cy="450" r="309" fill="url(#sky)" stroke="#91d7c8" stroke-width="2"/>
+<g fill="none" stroke="#78c6bd" stroke-width="1" opacity=".53"><path d="M161 242Q311 106 601 218 M209 231Q390 130 553 221 M266 235Q357 140 425 143 M405 144Q526 164 568 258 M394 141L352 237"/></g>
+<path d="M299 155Q314 95 409 47" stroke="#ffb86a" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+<circle cx="299" cy="155" r="10" fill="none" stroke="#ffd282"/><circle cx="299" cy="155" r="4.8" fill="#ffd282"/>
+<g transform="translate(414 45) rotate(60)"><path d="M-5 5L-11 14V20L-5 16H5L11 20V14L5 5" fill="#ffb86a"/><path d="M-5 15V-6Q-4-15 0-20Q4-15 5-6V15Z" fill="#e7f9f7"/><path d="M-3 18H3L0 29Z" fill="#ffbe71"/><path d="M-5-3H5" stroke="#00716e" stroke-width="4"/></g>
+
+</svg>
+<div class="kicker"><a href="/learn/science-technology/" style="color:inherit;letter-spacing:.04em;text-decoration:none;display:inline-block;padding-bottom:12px">← Science &amp; Technology</a><br>Group I Prelims &nbsp; / &nbsp; తెలుగు</div>
+<h1>Unit 3 · Space &amp; Defence</h1>
+<p>98 Telugu lessons · 3.1–3.8 &amp; Current Affairs</p>
+</div></header>
+<div id="gate" lang="en" class="page">
+<div class="mini">My audio · Private</div>
+<h2>Open your Telugu lessons</h2>
+<p lang="te">మొదటిసారి మీ Unit 3 ఫైల్ ఎంచుకోండి. తర్వాత పాఠాలు ఇక్కడే వినవచ్చు.</p>
+<p>Choose <b>Unit3_Telugu.json</b> or the <b>Unit3_Telugu.html</b> file from your extracted audiobook.</p>
+<label><input type="checkbox" id="remember" checked>Remember on this browser</label>
+<input type="file" aria-label="Choose private lesson file" id="choose" accept=".json,.html,application/json,text/html" disabled>
+<p role="status" id="message"></p>
+<p class="privacy">Your file opens on this device. It stays out of the public repository and is never uploaded to the app. Anyone using this browser profile can access a saved copy. Online voices are optional and may send spoken text to the voice provider.</p>
+<noscript>Please enable JavaScript to open the player.</noscript>
+</div>
+<div id="listen" hidden>
+<div class="player" id="player"  lang="en"><div class="page">
+<div class="controls"><div class="transport">
+<button id="prev" class="icon" title="Previous passage" aria-label="Previous passage"><svg viewBox="0 0 24 24"><path d="M4 4h2v16H4zm15 0v16L7 12z"/></svg></button>
+<button id="play" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M6 3.7v16.6L20 12z"/><path class="pause" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg><span id="playLabel">Play</span></button>
+<button id="next" class="icon" title="Next passage" aria-label="Next passage"><svg viewBox="0 0 24 24"><path d="M18 4h2v16h-2zM5 4v16l12-8z"/></svg></button>
+</div>
+<div class="options">
+
+<select id="voice" aria-label="Read aloud voice"></select>
+<select id="rate" aria-label="Reading speed"><option value=".75">0.75×</option><option value=".9" selected>0.9×</option><option value="1">1.0×</option><option value="1.12">1.12×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+</div></div>
+<div id="selects"><select aria-label="Chapter" id="chapter"></select><select id="mode" aria-label="Lesson detail"><option value="teach">Teaching</option><option value="full">Teaching + facts</option></select></div>
+<div id="device"><label><input type="checkbox" id="online"> Allow online voices</label><span id="storage"></span><button type="button" id="remove">Forget copy</button></div>
+<span id="current"></span><div class="time"><span id="status" role="status">Ready</span><input type="range" min="1" value="1" id="range" aria-label="Passage number"><span id="progress"></span></div>
+<div class="under"><div id="help">Choose a Telugu voice to listen. Keep the screen on while listening.</div><button id="plain">Text only</button></div>
+</div></div>
+<button id="back" lang="en">Show player</button>
+<main class="page">
+<aside lang="en"><div class="mini">Lesson guide</div><nav id="chapters" aria-label="Lesson guide"></nav>
+<p>Choose Teaching for explanations and practice. Teaching + facts adds tables and timelines from 3.2 onwards. Uses your browser’s read-aloud voices. Some voices need internet access. Keep this page open while listening.</p>
+<p>For Microsoft Edge Read Aloud, choose <b>Text only</b>, press <b>Ctrl + Shift + U</b> and select a Telugu voice in Voice options.</p></aside>
+<article id="article">
+<div class="trTitle" lang="en"><span class="mini">Transcript</span><select id="jump" aria-label="Jump to topic"></select><label class="choice"><input type="checkbox" id="follow" checked> Follow</label><label class="choice"><input type="checkbox" id="auto" checked> Auto-next</label><button id="start">Restart lesson</button></div>
+
+</article></main>
+</div>
+<script>
+"use strict";
+// Read only the lesson data. Never run code or insert markup from an imported file.
+const $ = id => document.getElementById(id);
+const record = 'science-g1-unit3';
+async function checkBook(raw) {
+  if (typeof raw !== 'string' || raw.length > 5000000) throw Error('Invalid size');
+  const bytes = new TextEncoder().encode(raw);
+  const hash = new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+  if (Array.from(hash, b=>b.toString(16).padStart(2,'0')).join('') !== '933857c1261dad6daf68ea333c7593f6e68ff1c25c74f072577191d8dab54712')
+    throw Error('Different edition');
+  return JSON.parse(raw);
+}
+
+function library(action, raw) {
+  return new Promise((resolve,reject)=>{
+    const req=indexedDB.open('learn-private-audio',1);
+    req.onupgradeneeded=()=>req.result.createObjectStore('editions');
+    req.onerror=req.onblocked=()=>reject(Error('Private storage unavailable'));
+    req.onsuccess=()=>{
+      const db=req.result;
+      const tx=db.transaction('editions', action==='get'?'readonly':'readwrite');
+      const books=tx.objectStore('editions');
+      const op=action==='put'?books.put(raw,record):action==='delete'?books.delete(record):books.get(record);
+      tx.oncomplete=()=>{db.close();resolve(op.result)};
+      tx.onabort=()=>{db.close();reject(tx.error)};
+    };
+  });
+}
+
+function displayBook(data, saved) {
+  const frag=document.createDocumentFragment();
+  for(const [k,lesson] of data.lessons.entries()){
+    const section=document.createElement('section');
+    function add(tag,cls,text){
+      const el=document.createElement(tag);
+      el.className=cls;
+      el.textContent=text;
+      section.appendChild(el);
+      return el;
+    }
+    add('div','mini','LESSON '+String(k+1).padStart(2,'0')+'   /   P. '+lesson.pages).lang='en';
+    add('h2','',lesson.title).lang='en';
+    for (const line of lesson.lines)
+      add('p','line'+(line.ask?' ask':line.detail?' detail':''),line.text).tabIndex=0;
+    frag.appendChild(section);
+  }
+  $('article').appendChild(frag);
+  $('gate').hidden=true;
+  $('listen').hidden=false;
+  $('storage').textContent=saved?'Saved in this browser':'Open for this visit only';
+  $('remove').hidden=!saved;
+  $('remove').onclick=async()=>{
+    if(!window.confirm('Forget the lessons and listening progress in this browser? Your original file stays on your device.'))return;
+    try{await library('delete')}catch{$('storage').textContent='Could not remove this copy. Check site storage.';return}
+    try{localStorage.removeItem('study-'+data.id)}catch{}
+    location.reload();
+  };
+  startPlayer(data);
+}
+
+async function loadBook(){
+  try{
+    const raw=await library('get');
+    if(raw){displayBook(await checkBook(raw),true);return}
+  }catch{$('message').textContent='Could not open a saved copy. Choose your private file to continue.'}
+  $('choose').disabled=false;
+  $('choose').onchange=async e=>{
+    const file=e.target.files[0];
+    if(!file)return;
+    $('message').textContent='Checking the file on this device…';
+    let raw,data;
+    try{
+      if(file.size>5000000)throw Error('Invalid size');
+      const src=(await file.text()).trim();
+      const marker='<script id="data" type="application/json">';
+      const at=src.indexOf(marker);
+      const end=src.indexOf('<\/script>',at+marker.length);
+      raw=at>=0 && end>=0 ? src.slice(at+marker.length,end) : src;
+      data=await checkBook(raw);
+    }catch{
+      $('message').textContent='Choose the original Unit3_Telugu.html or Unit3_Telugu.json for this 98-lesson edition. Extract the ZIP first.';
+      e.target.value='';
+      return;
+    }
+    let saved=false;
+    if($('remember').checked){
+      try{await library('put',raw);saved=true}catch{}
+    }
+    displayBook(data,saved);
+  };
+}
+
+function startPlayer(data){
+const allLessons=data.lessons;
+const engine=window.speechSynthesis, sections=[...document.querySelectorAll('section')], allTracks=sections.map(node=>[...node.querySelectorAll('.line')]);
+const key='study-'+data.id, voice=$('voice'),rate=$('rate'),range=$('range'),nav=[];
+let prev={};try{prev=JSON.parse(localStorage.getItem(key))||{}}catch{}
+let book,tracks;
+function list(full){
+ $('mode').value=full?'full':'teach';
+ book=allLessons.map((a,j)=>({...a,lines:a.lines.filter((line,k)=>{const keep=full||!line.detail;allTracks[j][k].hidden=!keep;return keep})}));
+ tracks=allTracks.map(row=>row.filter(el=>!el.hidden));
+}
+list(prev.full===true);
+const chapterNames={'3.1':'Space history & AP policy','3.2':'ISRO & missions','3.3':'Satellite communication','3.4':'Navigation & GAGAN','3.5':'Remote sensing','3.6':'Space & defence','3.7':'Satellite education','3.8':'DRDO & defence technology','CA':'Current Affairs'};
+const chapterStart=[],seen=new Map();
+book.forEach((a,j)=>{
+ const code=a.title.split(' · ')[0],name=chapterNames[code]?code+' · '+chapterNames[code]:a.title;
+ if(!seen.has(name)){seen.set(name,j);$('chapter').add(new Option(name,String(j)))}
+ chapterStart.push(seen.get(name))
+});
+let i=book[prev.i]?prev.i:0,n=book[i].lines[prev.n]?prev.n:0,b=0,chosen=prev.voice||'',run=false,serial=0,active=null,timer,guard,voices=[],finished=false,lock;
+if(prev.rate&&[...rate.options].some(o=>o.value===prev.rate))rate.value=prev.rate;
+$('auto').checked=prev.auto!==false;
+const statusText=s=>$('status').textContent=s;
+function storeProgress(){try{localStorage.setItem(key,JSON.stringify({i,n,full:$('mode').value==='full',voice:chosen,rate:rate.value,auto:$('auto').checked}))}catch{}}
+function info(s){$('help').textContent=s}
+function voicesList(){
+ const rank=v=>(v.localService?4:0)+(/Shruti/i.test(v.name)?3:/Mohan/i.test(v.name)?2:1);
+ voices=engine?engine.getVoices().filter(v=>($('online').checked||v.localService===true)&&/^te(?:[-_]|$)/i.test(v.lang)).sort((x,y)=>rank(y)-rank(x)):[];
+ voice.replaceChildren();
+ for(const v of voices)voice.add(new Option(v.name.replace(/^Microsoft |^Google /,'').replace(/Online \(Natural\).*$/,'· Online'),v.voiceURI||v.name));
+ if(!voices.length)voice.add(new Option('Telugu voice',''));
+ voice.disabled=!voices.length;
+ if(voices.some(v=>(v.voiceURI||v.name)===chosen))voice.value=chosen;
+ info($('online').checked ? (voices.length?'Online voices may send lesson text to the provider.':'Install a Telugu voice or try Edge Read Aloud in Text only.') : (voices.length?'On-device voices only. Keep this tab open.':'No on-device Telugu voice detected. Install one or allow online voices.'));
+}
+function update(scroll){
+ const lesson=book[i];
+ sections.forEach((node,k)=>{node.classList.toggle('active',i===k);nav[k].classList.toggle('here',i===k)});
+ tracks[i].forEach((node,k)=>node.classList.toggle('now',k===n));
+ $('chapter').value=String(chapterStart[i]);
+ if($('jump').value!==String(i)){
+  let side=$('chapters').parentElement;
+  if(side&&side.clientHeight)side.scrollTop=Math.max(0,nav[i].offsetTop-side.clientHeight/3)
+ }
+ $('jump').value=String(i);$('current').textContent=(i+1)+' / '+book.length+'   ·   '+lesson.title;
+ range.max=String(lesson.lines.length);range.value=String(n+1);$('progress').textContent=(n+1)+' / '+lesson.lines.length;
+ $('play').setAttribute('aria-pressed',String(run));
+ $('playLabel').textContent=run?'Pause':finished?'Replay':n||b?'Resume':'Play';
+ storeProgress();
+ if(scroll&&$('follow').checked){let el=tracks[i][n],box=el.getBoundingClientRect(),top=$('player').getBoundingClientRect().bottom;
+ if(box.top<top+8||box.bottom>window.innerHeight-25)el.scrollIntoView({block:'start'})}
+}
+function stop(s){
+ ++serial;clearTimeout(timer);clearTimeout(guard);
+ const speaking=active;active=null;run=false;
+ if(speaking&&engine)engine.cancel();
+ if(lock){lock.release().catch(()=>{});lock=null}
+ statusText(s);update(false)
+}
+async function awake(token){
+ if(!navigator.wakeLock||lock||!run)return;
+ try{let handle=await navigator.wakeLock.request('screen');if(!run||token!==serial)await handle.release();else lock=handle}catch{}
+}
+function fail(){stop('Paused');info('Voice unavailable. Try another Telugu voice or open Text only in Edge and press Ctrl + Shift + U.')}
+function say(token){
+ if(!run||serial!==token)return;
+ let line=book[i].lines[n],v=voices[voice.selectedIndex];
+ if(!v||!window.SpeechSynthesisUtterance){fail();return}
+ let u=new SpeechSynthesisUtterance(line.parts[b]);active=u;u.voice=v;u.lang=v.lang;u.rate=Number(rate.value);
+ const live=()=>run&&serial===token&&active===u;
+ u.onstart=()=>{if(live())statusText('Playing')};
+ u.onerror=()=>{if(live())fail()};
+ u.onend=()=>{
+  if(!live())return;
+  active=null;clearTimeout(guard);
+  let more=b+1<line.parts.length;
+  if(line.ask&&!more)statusText('Think');
+  timer=setTimeout(()=>{
+   if(!run||serial!==token)return;
+   if(more)b++;
+   else if(n+1<book[i].lines.length){n++;b=0;update(true)}
+   else if(i+1<book.length&&$('auto').checked){i++;n=0;b=0;update(true)}
+   else{finished=true;stop('Complete');return}
+   say(token)
+  },more?140:line.ask?3100:(n===book[i].lines.length-1?1200:490));
+ };
+ guard=setTimeout(()=>{if(live())fail()},45000);
+ try{engine.speak(u)}catch{fail()}
+}
+function play(){
+ if(finished){finished=false;n=0;b=0}
+ stop('Loading');voicesList();run=true;update(true);const t=serial;
+ awake(t);
+ if(!voices.length){
+ timer=setTimeout(()=>{if(t!==serial)return;voicesList();if(voices.length)say(t);else stop('No voice')},1600);
+ }else say(t);
+}
+function jump(k,p,again=run){
+ stop('Ready');i=k;n=p;b=0;finished=false;update(true);if(again)play();
+}
+book.forEach((a,k)=>{
+ let btn=document.createElement('button'),num=document.createElement('span'),tt=document.createElement('b');
+ num.textContent=String(k+1).padStart(2,'0');tt.textContent=a.title;btn.append(num,tt);btn.onclick=()=>jump(k,0);
+ $('chapters').appendChild(btn);nav.push(btn);$('jump').add(new Option((k+1)+'. '+a.title,String(k)));
+ allTracks[k].forEach(el=>{
+ const start=()=>{if(!document.body.classList.contains('plain'))jump(k,tracks[k].indexOf(el),true)};
+ el.onclick=()=>{if(!String(window.getSelection()).trim())start()};
+ el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();start()}}
+ })
+});
+$('play').onclick=()=>run?stop('Paused'):play();
+$('prev').onclick=()=>n?jump(i,n-1):i?jump(i-1,book[i-1].lines.length-1):jump(0,0);
+$('next').onclick=()=>n+1<book[i].lines.length?jump(i,n+1):i+1<book.length?jump(i+1,0):stop('End');
+$('chapter').onchange=()=>jump(Number($('chapter').value),0);
+$('mode').onchange=()=>{
+ const resume=run,full=$('mode').value==='full',row=book[i].lines[n];
+ stop('Ready');allTracks[i].forEach(el=>el.classList.toggle('now',false));list(full);
+ let pick=book[i].lines.indexOf(row);
+ if(pick<0)pick=Math.min(book[i].lines.length-1,allLessons[i].lines.slice(0,allLessons[i].lines.indexOf(row)).filter(x=>!x.detail).length);
+ n=pick;b=0;finished=false;update(true);if(resume)play()
+};
+$('jump').onchange=()=>jump(Number($('jump').value),0);
+$('start').onclick=()=>jump(i,0);
+range.onchange=()=>jump(i,Number(range.value)-1);
+$('online').onchange=()=>{
+ stop('Ready');
+ if($('online').checked && !window.confirm('An online voice can send lesson text to its provider. Allow this during this visit?'))$('online').checked=false;
+ chosen='';voicesList();storeProgress()
+};
+voice.onchange=()=>{chosen=voice.value;storeProgress();if(run)play()};
+rate.onchange=()=>{storeProgress();if(run)play()};
+$('auto').onchange=storeProgress;
+function plain(on){
+ stop('Ready');document.body.classList.toggle('plain',on);
+ tracks.flat().forEach(el=>el.tabIndex=on?-1:0);
+ if(on)tracks[i][n].scrollIntoView({block:'start'});else update(true);
+}
+$('plain').onclick=()=>plain(true);$('back').onclick=()=>plain(false);
+if(engine)engine.addEventListener('voiceschanged',voicesList);
+function resize(){document.documentElement.style.setProperty('--bar',$('player').offsetHeight+'px')}
+if(window.ResizeObserver)new ResizeObserver(resize).observe($('player'));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&run){if(lock&&lock.released)lock=null;awake(serial)}});
+window.addEventListener('pagehide',()=>{stop('Paused');$('online').checked=false});
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+$('online').checked=false;
+voicesList();update(false);resize();if(i||n)statusText('Saved');
+}
+loadBook();
+</script>
+</body></html>
+
+{%- endraw %}
