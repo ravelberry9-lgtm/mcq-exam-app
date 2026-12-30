@@ -146,7 +146,7 @@ body.recording .line:not(.ask):hover{background:transparent}
 </svg>
 <div class="kicker"><a href="/learn/science-technology/" style="color:inherit;letter-spacing:.04em;text-decoration:none;display:inline-block;padding-bottom:12px">← Science &amp; Technology</a><br>Group I Prelims &nbsp; / &nbsp; తెలుగు</div>
 <h1>Unit 3 · Space &amp; Defence</h1>
-<p>98 Telugu lessons · 3.1–3.8 &amp; Current Affairs</p>
+<p>98 Telugu lessons · 6 teacher MP3s<br>3.1–3.8 &amp; Current Affairs</p>
 </div></header>
 <noscript>Enable JavaScript to play the lessons.</noscript>
 <div id="listen">
@@ -178,7 +178,7 @@ body.recording .line:not(.ask):hover{background:transparent}
 <p>Choose Teaching for explanations and practice. Teaching + facts adds tables and timelines from 3.2 onwards. The MP3 teaches the main lesson. Extra facts appear in the notes. Choose Browser voice to hear the text line by line.</p>
 <p>For Microsoft Edge Read Aloud, choose <b>Text only</b>, press <b>Ctrl + Shift + U</b> and select a Telugu voice in Voice options.</p></aside>
 <article id="article">
-<div class="trTitle" lang="en"><span class="mini">Study notes</span><select id="jump" aria-label="Jump to topic"></select><label class="choice" id="followBox"><input type="checkbox" id="follow" checked> Follow</label><label class="choice"><input type="checkbox" id="auto" checked> Auto-next</label><button id="start">Restart lesson</button></div>
+<div class="trTitle" lang="en"><span class="mini">Study notes</span><select id="jump" aria-label="Jump to topic"></select><label class="choice" id="followBox"><input type="checkbox" id="follow" checked> Follow</label><label class="choice"><input type="checkbox" id="auto" checked> <span id="nextLabel">Auto-next</span></label><button id="start">Restart lesson</button></div>
 
 </article></main>
 </div>
@@ -241,13 +241,19 @@ book.forEach((a,j)=>{
 let i=book[prev.i]?prev.i:0,n=book[i].lines[prev.n]?prev.n:0,b=0,chosen=prev.voice||'',run=false,serial=0,active=null,timer,guard,voices=[],finished=false,lock;
 if(prev.rate&&[...rate.options].some(o=>o.value===prev.rate))rate.value=prev.rate;
 $('auto').checked=prev.auto!==false;
-const recordedCount=3,media=$('recorded');
+const recordedCount=6,media=$('recorded');
 const requested=Number(new URLSearchParams(location.search).get('lesson'));
 if(Number.isInteger(requested)&&requested>=1&&requested<=book.length){i=requested-1;n=0}
+const hasTrack=index=>available.has(index+1);
+const available=new Set([1,2,3,4,5,6]);
 let browserOnly=false,loaded=-1;
-function recorded(){return !browserOnly&&i<recordedCount}
+function adjacent(step){
+ for(let t=i+step;t>=0&&t<book.length;t+=step)if(hasTrack(t))return t;
+ return -1
+}
+function recorded(){return !browserOnly&&hasTrack(i)}
 function remember(){
- if(loaded<0||!media.duration||!media.currentTime)return;
+ if(loaded<0||!media.duration||media.readyState<1)return;
  try{localStorage.setItem(key+'-mp3-v2-'+loaded,String(media.ended||media.duration-media.currentTime<1?0:media.currentTime))}catch{}
 }
 function playTrack(){
@@ -255,12 +261,12 @@ function playTrack(){
  media.play().catch(()=>{if(index===loaded&&!media.error)$('mediaError').textContent='Tap play to continue.'})
 }
 function syncTrack(){
- const on=recorded(),target=on?i:-1;
+ const on=recorded(),target=on?i:-1; $('nextLabel').textContent=on?'Auto-next MP3':'Auto-next';
  document.body.classList.toggle('recording',on);
  $('mp3Box').hidden=!on;
- $('switchVoice').hidden=i>=recordedCount;
+ $('switchVoice').hidden=!hasTrack(i);
  $('switchVoice').textContent=on?'Browser voice':'Use MP3';
- $('sourceLabel').textContent=on?'Telugu teacher · MP3 · V2':i>=recordedCount?'Browser voice · MP3s available for 1–'+recordedCount:'Browser voice';
+ $('sourceLabel').textContent=on?'Telugu teacher · MP3 · V2':!hasTrack(i)?'Browser voice · No MP3 for this lesson':'Browser voice';
  if(loaded===target)return;
  remember();media.pause();loaded=target;
  $('mediaError').textContent='';
@@ -269,8 +275,10 @@ function syncTrack(){
  media.src='/static/audio/g1-unit3/v2/'+filename;
  $('saveTrack').href=media.src;
  $('saveTrack').download='Unit3-'+filename;
- $('prevTrack').disabled=i===0;
- $('nextTrack').disabled=i+1>=recordedCount;
+ $('prevTrack').disabled=adjacent(-1)<0;
+ $('nextTrack').disabled=adjacent(1)<0;
+ $('nextTrack').textContent=adjacent(1)>i+1?'Next MP3 · '+(adjacent(1)+1)+' ›':'Next ›';
+ $('prevTrack').textContent=adjacent(-1)>=0&&adjacent(-1)<i-1?'‹ MP3 · '+(adjacent(-1)+1):'‹ Previous';
  media.load();
 }
 media.onloadedmetadata=()=>{
@@ -284,12 +292,12 @@ media.ontimeupdate=remember;
 media.onpause=remember;
 media.onplaying=()=>{$('mediaError').textContent=''};
 media.onerror=()=>{if(loaded>=0)$('mediaError').textContent='MP3 unavailable. Try Save MP3 or Browser voice.'};
-media.onended=()=>{remember();if(recorded()&&$('auto').checked&&i+1<recordedCount)jump(i+1,0,true)};
+media.onended=()=>{remember();if(recorded()&&$('auto').checked&&adjacent(1)>=0)jump(adjacent(1),0,true)};
 $('switchVoice').onclick=()=>{
  stop('Ready');browserOnly=!browserOnly;update(false)
 };
-$('prevTrack').onclick=()=>{if(i>0)jump(i-1,0)};
-$('nextTrack').onclick=()=>{if(i+1<recordedCount)jump(i+1,0)};
+$('prevTrack').onclick=()=>{if(adjacent(-1)>=0)jump(adjacent(-1),0)};
+$('nextTrack').onclick=()=>{if(adjacent(1)>=0)jump(adjacent(1),0)};
 const statusText=s=>$('status').textContent=s;
 function storeProgress(){try{localStorage.setItem(key,JSON.stringify({i,n,full:$('mode').value==='full',voice:chosen,rate:rate.value,auto:$('auto').checked}))}catch{}}
 function info(s){$('help').textContent=s}
@@ -380,8 +388,8 @@ function jump(k,p,again=run||!media.paused){
 }
 book.forEach((a,k)=>{
  let btn=document.createElement('button'),num=document.createElement('span'),tt=document.createElement('b');
- num.textContent=String(k+1).padStart(2,'0');tt.textContent=a.title;btn.append(num,tt);btn.onclick=()=>jump(k,0);
- $('chapters').appendChild(btn);nav.push(btn);$('jump').add(new Option((k+1)+'. '+a.title,String(k)));
+ num.textContent=String(k+1).padStart(2,'0');tt.textContent=(hasTrack(k)?'MP3 · ':'')+a.title;btn.append(num,tt);btn.onclick=()=>jump(k,0);
+ $('chapters').appendChild(btn);nav.push(btn);$('jump').add(new Option((k+1)+'. '+(hasTrack(k)?'MP3 · ':'')+a.title,String(k)));
  allTracks[k].forEach(el=>{
  const start=()=>{if(!recorded()&&!document.body.classList.contains('plain'))jump(k,tracks[k].indexOf(el),true)};
  el.onclick=()=>{if(!String(window.getSelection()).trim())start()};
