@@ -1,0 +1,2192 @@
+[
+ {
+  "title": "3.4 · Why does a receiver need four satellites?",
+  "pages": "82-83",
+  "lines": [
+   {
+    "text": "సముద్రంలో ఒక పడవ ఉంది. పడవలోని receiver కి తన స్థానం తెలియదు. పై నుంచి వచ్చిన signal లో satellite ఎక్కడుందో, అది ఆ సంకేతాన్ని ఎప్పుడు పంపిందో ఉన్నాయి. మనం ఎక్కడున్నామో ఆ satellite కి ముందే ఎలా తెలుసు అనిపిస్తుంది కదా! నిజానికి మన స్థానం లెక్కించేది పడవలో ఉన్న పరికరమే.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "సముద్రంలో ఒక పడవ ఉంది.",
+     "పడవలోని receiver కి తన స్థానం తెలియదు.",
+     "పై నుంచి వచ్చిన signal లో satellite ఎక్కడుందో, అది ఆ సంకేతాన్ని ఎప్పుడు పంపిందో ఉన్నాయి.",
+     "మనం ఎక్కడున్నామో ఆ satellite కి ముందే ఎలా తెలుసు అనిపిస్తుంది కదా!",
+     "నిజానికి మన స్థానం లెక్కించేది పడవలో ఉన్న పరికరమే."
+    ]
+   },
+   {
+    "text": "ఒక చిన్న లెక్క చేద్దాం. Signal ఒక millisecondలో సుమారు మూడు వందల కిలోమీటర్లు ప్రయాణిస్తుంది. గడియారంలో వెయ్యో వంతు second తేడా ఉన్నా అంచనాలో ఎంత పెద్ద పొరపాటో ఊహించండి. అందుకే ఈ పాఠంలో సమయానికి అంత ప్రాముఖ్యం.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఒక చిన్న లెక్క చేద్దాం.",
+     "Signal ఒక millisecondలో సుమారు మూడు వందల కిలోమీటర్లు ప్రయాణిస్తుంది.",
+     "గడియారంలో వెయ్యో వంతు second తేడా ఉన్నా అంచనాలో ఎంత పెద్ద పొరపాటో ఊహించండి.",
+     "అందుకే ఈ పాఠంలో సమయానికి అంత ప్రాముఖ్యం."
+    ]
+   },
+   {
+    "text": "మొదట satellite నుంచి వచ్చిన signalలో సమయం ఎందుకు ముఖ్యమో చూద్దాం. ఆ సమయంతో దూరాన్ని అంచనా వేయవచ్చు. వేర్వేరు satellites నుంచి వచ్చిన దూరాల ఆధారంగా receiver తన స్థానాన్ని లెక్కిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "మొదట satellite నుంచి వచ్చిన signalలో సమయం ఎందుకు ముఖ్యమో చూద్దాం.",
+     "ఆ సమయంతో దూరాన్ని అంచనా వేయవచ్చు.",
+     "వేర్వేరు satellites నుంచి వచ్చిన దూరాల ఆధారంగా receiver తన స్థానాన్ని లెక్కిస్తుంది."
+    ]
+   },
+   {
+    "text": "NavICతో స్థానం లెక్కించడం, GAGAN సహాయంతో GPS లెక్కను మెరుగుపరచడం, ఆపదలో పడవ నుంచి సమాచారం పంపడం వేర్వేరు పనులు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్తో స్థానం లెక్కించడం, గగన్ సహాయంతో జీ పీ ఎస్ లెక్కను మెరుగుపరచడం, ఆపదలో పడవ నుంచి సమాచారం పంపడం వేర్వేరు పనులు."
+    ]
+   },
+   {
+    "text": "తీరానికి దూరంగా ఉన్నప్పుడు చుట్టూ నీళ్లే కనిపిస్తాయి. దారి చెప్పే గుర్తులేవీ కనిపించకపోయినా పడవలోని receiver ఆకాశం నుంచి వచ్చే radio signalsని అందుకోగలదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "తీరానికి దూరంగా ఉన్నప్పుడు చుట్టూ నీళ్లే కనిపిస్తాయి.",
+     "దారి చెప్పే గుర్తులేవీ కనిపించకపోయినా పడవలోని receiver ఆకాశం నుంచి వచ్చే radio signalsని అందుకోగలదు."
+    ]
+   },
+   {
+    "text": "ప్రతి satellite తాను ఎక్కడుందో, ఎప్పుడు signal పంపిందో తెలియజేస్తుంది. పడవ తన వివరాలు తిరిగి పంపనక్కర్లేదు. అందిన signalsతో receiver తన స్థానం తానే లెక్కిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ప్రతి satellite తాను ఎక్కడుందో, ఎప్పుడు signal పంపిందో తెలియజేస్తుంది.",
+     "పడవ తన వివరాలు తిరిగి పంపనక్కర్లేదు.",
+     "అందిన signalsతో receiver తన స్థానం తానే లెక్కిస్తుంది."
+    ]
+   },
+   {
+    "text": "ఈ signals ఇచ్చే మూడు సేవలను కలిపి PNT అంటారు. అంటే Positioning, Navigation and Timing.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఈ signals ఇచ్చే మూడు సేవలను కలిపి పీ ఎన్ టీ అంటారు.",
+     "అంటే Positioning, Navigation and Timing."
+    ]
+   },
+   {
+    "text": "Position, ఇప్పుడు పడవ ఎక్కడుంది?",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Position, ఇప్పుడు పడవ ఎక్కడుంది?"
+    ]
+   },
+   {
+    "text": "Navigation, వరుసగా position చూస్తే పడవ ఏ వైపు వెళ్తోందో తెలుస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Navigation, వరుసగా position చూస్తే పడవ ఏ వైపు వెళ్తోందో తెలుస్తుంది."
+    ]
+   },
+   {
+    "text": "Timing, Receiver కి కచ్చితమైన సమయం తెలుస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Timing, Receiver కి కచ్చితమైన సమయం తెలుస్తుంది."
+    ]
+   },
+   {
+    "text": "Position అనేది మనం ఉన్న స్థానం. దాన్ని లెక్కించే పనిని positioning అంటారు. Signalలో సమయం కచ్చితంగా ఉండాలి. అందుకే satelliteలో atomic clock ఉంటుంది. ఇది పరమాణువుల లక్షణం ఆధారంగా సమయాన్ని అత్యంత కచ్చితంగా కొలిచే గడియారం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Position అనేది మనం ఉన్న స్థానం.",
+     "దాన్ని లెక్కించే పనిని positioning అంటారు.",
+     "Signalలో సమయం కచ్చితంగా ఉండాలి.",
+     "అందుకే satelliteలో atomic clock ఉంటుంది.",
+     "ఇది పరమాణువుల లక్షణం ఆధారంగా సమయాన్ని అత్యంత కచ్చితంగా కొలిచే గడియారం."
+    ]
+   },
+   {
+    "text": "స్థానాన్ని సంఖ్యల రూపంలో receiver ఇస్తుంది. ఆ స్థానానికి దగ్గర్లో ఏ ఊరుందో, ఏ రోడ్డు ఉందో చూపించేది map. ఈ రెండు పనులూ ఒకే phoneలో జరగవచ్చు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "స్థానాన్ని సంఖ్యల రూపంలో receiver ఇస్తుంది.",
+     "ఆ స్థానానికి దగ్గర్లో ఏ ఊరుందో, ఏ రోడ్డు ఉందో చూపించేది map.",
+     "ఈ రెండు పనులూ ఒకే phoneలో జరగవచ్చు."
+    ]
+   },
+   {
+    "text": "ఒక ఊరికి మనం పది కిలోమీటర్ల దూరంలో ఉన్నాం అంటే మనం ఎక్కడున్నామో తెలిసిపోయిందా? ఆ ఊరి చుట్టూ పది కిలోమీటర్ల దూరంలో ఎక్కడైనా ఉండవచ్చు. ఇంకో ఊరికి ఎంత దూరమో తెలిస్తే అవకాశాలు తగ్గుతాయి. Satellite లెక్కలోనూ దూరాల్ని కలిపి స్థానం వెతుకుతాం. దీన్నే trilateration అంటారు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఒక ఊరికి మనం పది కిలోమీటర్ల దూరంలో ఉన్నాం అంటే మనం ఎక్కడున్నామో తెలిసిపోయిందా?",
+     "ఆ ఊరి చుట్టూ పది కిలోమీటర్ల దూరంలో ఎక్కడైనా ఉండవచ్చు.",
+     "ఇంకో ఊరికి ఎంత దూరమో తెలిస్తే అవకాశాలు తగ్గుతాయి.",
+     "Satellite లెక్కలోనూ దూరాల్ని కలిపి స్థానం వెతుకుతాం.",
+     "దీన్నే trilateration అంటారు."
+    ]
+   },
+   {
+    "text": "ఇంకో చిన్న లెక్కతో దీని అవసరం అర్థమవుతుంది. Radio signal ఒక సెకనులో సుమారు మూడు లక్షల కిలోమీటర్లు వెళ్తుంది. అందులో వెయ్యో వంతు సమయం అంటే ఒక millisecond. ఆ కొద్దిపాటి సమయంలోనే సుమారు మూడు వందల కిలోమీటర్లు వెళ్లిపోతుంది. మన phone clockలో చిన్న తేడానే కదా అని ఊరుకుంటే distance లెక్కలో ఎంత తేడా వస్తుందో చూడండి.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఇంకో చిన్న లెక్కతో దీని అవసరం అర్థమవుతుంది.",
+     "Radio signal ఒక సెకనులో సుమారు మూడు లక్షల కిలోమీటర్లు వెళ్తుంది.",
+     "అందులో వెయ్యో వంతు సమయం అంటే ఒక millisecond.",
+     "ఆ కొద్దిపాటి సమయంలోనే సుమారు మూడు వందల కిలోమీటర్లు వెళ్లిపోతుంది.",
+     "మన phone clockలో చిన్న తేడానే కదా అని ఊరుకుంటే distance లెక్కలో ఎంత తేడా వస్తుందో చూడండి."
+    ]
+   },
+   {
+    "text": "Signal ఎంతసేపు ప్రయాణించిందో తెలిస్తే ఆ సమయాన్ని radio wave వేగంతో గుణించి దూరాన్ని అంచనా వేయవచ్చు. Radio waves ఒక secondకి సుమారు 3 లక్షల km వెళ్తాయి. ఒక్క satellite నుంచి దూరం తెలిస్తే సరిపోదు. అదే దూరంలో ఎన్నో ప్రదేశాలుంటాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Signal ఎంతసేపు ప్రయాణించిందో తెలిస్తే ఆ సమయాన్ని radio wave వేగంతో గుణించి దూరాన్ని అంచనా వేయవచ్చు.",
+     "Radio waves ఒక secondకి సుమారు 3 లక్షల km వెళ్తాయి.",
+     "ఒక్క satellite నుంచి దూరం తెలిస్తే సరిపోదు.",
+     "అదే దూరంలో ఎన్నో ప్రదేశాలుంటాయి."
+    ]
+   },
+   {
+    "text": "స్థానం ముందే తెలిసిన కొన్ని satellites నుంచి దూరాలు కొలిచి మన స్థానం కనుక్కునే ఈ పద్ధతి పేరు trilateration.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "స్థానం ముందే తెలిసిన కొన్ని satellites నుంచి దూరాలు కొలిచి మన స్థానం కనుక్కునే ఈ పద్ధతి పేరు trilateration."
+    ]
+   },
+   {
+    "text": "మన స్థానాన్ని మూడు సంఖ్యలతో చెప్పవచ్చు. అవే ఇక్కడ మూడు coordinates. కానీ మన గడియారం satellite గడియారంతో సరిగ్గా సరిపోకపోవచ్చు. ఆ తేడా clock offset.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "మన స్థానాన్ని మూడు సంఖ్యలతో చెప్పవచ్చు.",
+     "అవే ఇక్కడ మూడు coordinates.",
+     "కానీ మన గడియారం satellite గడియారంతో సరిగ్గా సరిపోకపోవచ్చు.",
+     "ఆ తేడా clock offset."
+    ]
+   },
+   {
+    "text": "Receiver clock కాస్త ముందుంటే అందిన ప్రతి signalకీ ప్రయాణ సమయం ఎక్కువగా లెక్కలోకి వస్తుంది. ఇలా clock తేడా కూడా కలిసిన distance అంచనానే pseudorange అంటారు. మూడు coordinatesతో పాటు అందరికీ ఉమ్మడిగా వచ్చే clock offsetని కూడా కనుక్కోవాలి. అందుకే సాధారణ 3D fixకి కనీసం నాలుగు satellites కావాలి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Receiver clock కాస్త ముందుంటే అందిన ప్రతి signalకీ ప్రయాణ సమయం ఎక్కువగా లెక్కలోకి వస్తుంది.",
+     "ఇలా clock తేడా కూడా కలిసిన distance అంచనానే pseudorange అంటారు.",
+     "మూడు coordinatesతో పాటు అందరికీ ఉమ్మడిగా వచ్చే clock offsetని కూడా కనుక్కోవాలి.",
+     "అందుకే సాధారణ 3D fixకి కనీసం నాలుగు satellites కావాలి."
+    ]
+   },
+   {
+    "text": "సాధారణంగా మూడు dimensionsలో స్థానం లెక్కించాలంటే ఒకేసారి కనీసం నాలుగు అనుకూలమైన signals అందాలి. దేశం పంపిన satellites మొత్తం లెక్క వేరు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "సాధారణంగా మూడు dimensionsలో స్థానం లెక్కించాలంటే ఒకేసారి కనీసం నాలుగు అనుకూలమైన signals అందాలి.",
+     "దేశం పంపిన satellites మొత్తం లెక్క వేరు."
+    ]
+   },
+   {
+    "text": "అమెరికా నడిపే Global Positioning System (GPS)తో మన దేశంలోనూ దారి తెలుసుకోవచ్చు. కానీ సేవను మనమే నిర్వహించాలంటే సొంత satellites, వాటిని పర్యవేక్షించే ground stations అవసరం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "అమెరికా నడిపే Global Positioning System (జీ పీ ఎస్)తో మన దేశంలోనూ దారి తెలుసుకోవచ్చు.",
+     "కానీ సేవను మనమే నిర్వహించాలంటే సొంత satellites, వాటిని పర్యవేక్షించే ground stations అవసరం."
+    ]
+   },
+   {
+    "text": "May 2006, ఏడు satellites తో Indian Regional Navigation Satellite System (IRNSS) ఏర్పాటుకు ఆమోదం. అప్పటి approved cost ₹1,420 crore.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "May రెండు వేల ఆరు, ఏడు satellites తో Indian Regional Navigation Satellite System (ఐ ఆర్ ఎన్ ఎస్ ఎస్) ఏర్పాటుకు ఆమోదం.",
+     "అప్పటి approved cost 1,420 కోట్ల రూపాయలు."
+    ]
+   },
+   {
+    "text": "April 2016, మొదటి ఏడు satellites పూర్తయిన సందర్భంగా Prime Minister Narendra Modi దీనికి Navigation with Indian Constellation (NavIC) అని పేరు పెట్టారు. పడవ నడిపేవాడు అనే అర్థమున్న “navik” మాట నుంచి ఈ పేరు తీసుకున్నారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "April 2016, మొదటి ఏడు satellites పూర్తయిన సందర్భంగా Prime Minister Narendra Modi దీనికి Navigation with Indian Constellation (నావిక్) అని పేరు పెట్టారు.",
+     "పడవ నడిపేవాడు అనే అర్థమున్న “navik” మాట నుంచి ఈ పేరు తీసుకున్నారు."
+    ]
+   },
+   {
+    "text": "Responsibility, Indian Space Research Organisation (ISRO) ఈ system ని ఏర్పాటు చేసింది. Government of India దీన్ని సొంతంగా నిర్వహిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Responsibility, Indian Space Research Organisation (ఇస్రో) ఈ system ని ఏర్పాటు చేసింది.",
+     "Government of India దీన్ని సొంతంగా నిర్వహిస్తుంది."
+    ]
+   },
+   {
+    "text": "స్థానం చెప్పడానికి మూడు coordinates చాలు. మరి నాలుగో satellite ఎందుకు?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "స్థానం చెప్పడానికి మూడు coordinates చాలు.",
+     "మరి నాలుగో satellite ఎందుకు?"
+    ]
+   },
+   {
+    "text": "మన receiver clock కీ satellite సమయానికీ మధ్య తేడా కూడా తెలియదు. ఆ clock offsetని మూడు coordinates తో పాటే లెక్కించాలి. అందుకే సాధారణ 3D fix కి కనీసం నాలుగు ఉపయోగపడే signals కావాలి. ఇది మొత్తం వ్యవస్థలో ఎన్ని satellites ఉండాలి అనే ప్రశ్నకి జవాబు కాదు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "మన receiver clock కీ satellite సమయానికీ మధ్య తేడా కూడా తెలియదు.",
+     "ఆ clock offsetని మూడు coordinates తో పాటే లెక్కించాలి.",
+     "అందుకే సాధారణ 3D fix కి కనీసం నాలుగు ఉపయోగపడే signals కావాలి.",
+     "ఇది మొత్తం వ్యవస్థలో ఎన్ని satellites ఉండాలి అనే ప్రశ్నకి జవాబు కాదు."
+    ]
+   }
+  ],
+  "words": 562
+ },
+ {
+  "title": "3.4 · NavIC coverage and the seven-satellite design",
+  "pages": "84-85",
+  "lines": [
+   {
+    "text": "భారతదేశం చుట్టూ పదిహేను వందల కిలోమీటర్లు అన్నప్పుడు కొలత ఎక్కడ మొదలుపెడతారు? మనం దేశం మధ్యలో ఒక చుక్క పెట్టి గుండ్రంగా గీస్తే సరిహద్దు దగ్గర ఉన్నవాళ్లకు సమానంగా coverage రాదు కదా. ఇక్కడ పుస్తకంలో చెప్పిన దూరం భారత సరిహద్దు నుంచి బయటికి.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "భారతదేశం చుట్టూ పదిహేను వందల కిలోమీటర్లు అన్నప్పుడు కొలత ఎక్కడ మొదలుపెడతారు?",
+     "మనం దేశం మధ్యలో ఒక చుక్క పెట్టి గుండ్రంగా గీస్తే సరిహద్దు దగ్గర ఉన్నవాళ్లకు సమానంగా coverage రాదు కదా.",
+     "ఇక్కడ పుస్తకంలో చెప్పిన దూరం భారత సరిహద్దు నుంచి బయటికి."
+    ]
+   },
+   {
+    "text": "India అంతటా, దేశ సరిహద్దు దాటి సుమారు 1,500 km వరకు సేవలందించడమే NavIC ప్రధాన లక్ష్యం. అందుకే దీన్ని regional system అంటారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "India అంతటా, దేశ సరిహద్దు దాటి సుమారు 1,500 కిలోమీటర్లు వరకు సేవలందించడమే నావిక్ ప్రధాన లక్ష్యం.",
+     "అందుకే దీన్ని regional system అంటారు."
+    ]
+   },
+   {
+    "text": "1,500 km దూరాన్ని India సరిహద్దు నుంచి కొలుస్తారు. Delhi నుంచి గానీ Sriharikota నుంచి గానీ కొలవరు. పటంలో వృత్తాలు navigation centresని సూచిస్తాయి. త్రిభుజం launch siteని సూచిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "1,500 కిలోమీటర్లు దూరాన్ని India సరిహద్దు నుంచి కొలుస్తారు.",
+     "Delhi నుంచి గానీ Sriharikota నుంచి గానీ కొలవరు.",
+     "పటంలో వృత్తాలు navigation centresని సూచిస్తాయి.",
+     "త్రిభుజం launch siteని సూచిస్తుంది."
+    ]
+   },
+   {
+    "text": "పటంలో చూపినది రూపకల్పనలోని ప్రధాన service area.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "పటంలో చూపినది రూపకల్పనలోని ప్రధాన service area."
+    ]
+   },
+   {
+    "text": "Global Navigation Satellite System (GNSS) అనేది satellite ఆధారంగా స్థానం, సమయం తెలుసుకునే వ్యవస్థలకు వాడే సాధారణ పదం. అందులో అమెరికా నడిపే ఒక వ్యవస్థ GPS. కింద వివరాల్లో ప్రతి వ్యవస్థ సేవలు ప్రపంచమంతా అందుతాయా, ఒక ప్రాంతానికే పరిమితమా అన్నది చూడండి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Global Navigation Satellite System (జీ ఎన్ ఎస్ ఎస్) అనేది satellite ఆధారంగా స్థానం, సమయం తెలుసుకునే వ్యవస్థలకు వాడే సాధారణ పదం.",
+     "అందులో అమెరికా నడిపే ఒక వ్యవస్థ జీ పీ ఎస్.",
+     "కింద వివరాల్లో ప్రతి వ్యవస్థ సేవలు ప్రపంచమంతా అందుతాయా, ఒక ప్రాంతానికే పరిమితమా అన్నది చూడండి."
+    ]
+   },
+   {
+    "text": "GPS, USA. Global. US-owned utility, PNT సేవలు. US Space Force నడుపుతుంది. Medium Earth Orbit (MEO) లో సుమారు 20,200 km altitude, ఆరు orbital planes.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "జీ పీ ఎస్, యూ ఎస్ ఏ.",
+     "Global.",
+     "యూ ఎస్-owned utility, పీ ఎన్ టీ సేవలు.",
+     "యూ ఎస్ Space Force నడుపుతుంది.",
+     "Medium Earth Orbit (ఎమ్ ఈ ఓ) లో సుమారు 20,200 కిలోమీటర్లు altitude, ఆరు orbital planes."
+    ]
+   },
+   {
+    "text": "GLONASS, Russia. Global. Globalnaya Navigazionnaya Sputnikovaya Sistema (Global Navigation Satellite System). Russian Federation దీన్ని own చేసి నడుపుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "GLONASS, Russia.",
+     "Global.",
+     "Globalnaya Navigazionnaya Sputnikovaya Sistema (Global Navigation Satellite System).",
+     "Russian Federation దీన్ని own చేసి నడుపుతుంది."
+    ]
+   },
+   {
+    "text": "Galileo, European Union (EU). Global. ఇది civilian control లో ఉన్న system. Services నిర్వహణ EU Agency for the Space Programme (EUSPA) ది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Galileo, European Union (EU).",
+     "Global.",
+     "ఇది civilian control లో ఉన్న system.",
+     "Services నిర్వహణ EU Agency for the Space Programme (EUSPA) ది."
+    ]
+   },
+   {
+    "text": "BeiDou (BDS), China. Global. People's Republic of China దీన్ని own చేసి నడుపుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "BeiDou (BDS), China.",
+     "Global.",
+     "People's Republic of China దీన్ని own చేసి నడుపుతుంది."
+    ]
+   },
+   {
+    "text": "NavIC (IRNSS), India. Regional. Government of India own చేసి నడుపుతుంది. India, దాని చుట్టూ 1,500 km.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్ (ఐ ఆర్ ఎన్ ఎస్ ఎస్), India.",
+     "Regional.",
+     "Government of India own చేసి నడుపుతుంది.",
+     "India, దాని చుట్టూ 1,500 కిలోమీటర్లు."
+    ]
+   },
+   {
+    "text": "IRNSS అనేది Indian Regional Navigation Satellite System. సేవని మనం NavIC అని పిలుస్తాం. ప్రపంచమంతటికీ సేవలందించే GPS, Galileo పక్కన చదివేటప్పుడు regional అన్న మాట వదలొద్దు. జపాన్ QZSS కూడా regional ఉదాహరణ.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్ అనేది Indian Regional Navigation Satellite System.",
+     "సేవని మనం నావిక్ అని పిలుస్తాం.",
+     "ప్రపంచమంతటికీ సేవలందించే జీ పీ ఎస్, Galileo పక్కన చదివేటప్పుడు regional అన్న మాట వదలొద్దు.",
+     "జపాన్ క్యూ జెడ్ ఎస్ ఎస్ కూడా regional ఉదాహరణ."
+    ]
+   },
+   {
+    "text": "ఇప్పుడు చిన్న గ్లోబు ఊహించండి. Equator పైన మూడు దీపాలు ఒకే స్థలాల్లో కనిపిస్తున్నాయి. అవి geostationary satellites. ఇంకో నాలుగింటి దారులు equator కి వంపుగా ఉన్నాయి. రెండు వేర్వేరు planes లో రెండేసి. ఇవి కూడా భూమి ఒకసారి తిరిగే సమయానికే ఒక చుట్టు పూర్తిచేస్తాయి. కానీ మనకు ఒకే చోట నిలిచినట్టు కనిపించవు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఇప్పుడు చిన్న గ్లోబు ఊహించండి.",
+     "Equator పైన మూడు దీపాలు ఒకే స్థలాల్లో కనిపిస్తున్నాయి.",
+     "అవి geostationary satellites.",
+     "ఇంకో నాలుగింటి దారులు equator కి వంపుగా ఉన్నాయి.",
+     "రెండు వేర్వేరు planes లో రెండేసి.",
+     "ఇవి కూడా భూమి ఒకసారి తిరిగే సమయానికే ఒక చుట్టు పూర్తిచేస్తాయి.",
+     "కానీ మనకు ఒకే చోట నిలిచినట్టు కనిపించవు."
+    ]
+   },
+   {
+    "text": "QZSS, Japan. Regional. Quasi-Zenith Satellite System. Government of Japan ది. QZS System Service Inc. నడుపుతుంది. East Asia, Oceania లో GPS కి తోడుగా పనిచేస్తుంది. సేవలు official గా 2018 లో 4 satellites తో మొదలయ్యాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "క్యూ జెడ్ ఎస్ ఎస్, Japan.",
+     "Regional.",
+     "Quasi-Zenith Satellite System.",
+     "Government of Japan ది.",
+     "QZS System Service Inc.",
+     "నడుపుతుంది.",
+     "East Asia, Oceania లో జీ పీ ఎస్ కి తోడుగా పనిచేస్తుంది.",
+     "సేవలు official గా 2018 లో 4 satellites తో మొదలయ్యాయి."
+    ]
+   },
+   {
+    "text": "GPS designలో 24 satellites ఉంటాయి. ఒక్కోటి సుమారు 12 గంటలకు ఒకసారి, అంటే రోజుకు రెండుసార్లు భూమిని చుట్టి వస్తుంది. 27 April 1995 నుంచి ఇది పూర్తిస్థాయిలో పనిచేస్తోంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "జీ పీ ఎస్ designలో 24 satellites ఉంటాయి.",
+     "ఒక్కోటి సుమారు 12 గంటలకు ఒకసారి, అంటే రోజుకు రెండుసార్లు భూమిని చుట్టి వస్తుంది.",
+     "27 April 1995 నుంచి ఇది పూర్తిస్థాయిలో పనిచేస్తోంది."
+    ]
+   },
+   {
+    "text": "ఒకే receiver వేర్వేరు వ్యవస్థల signalsని కలిపి వాడగలగడాన్ని interoperability అంటారు. 25–30 October 2026లో Goaలో జరిగిన International Committee on GNSS (ICG) 20వ annual meetingలో 11 recommendations ఆమోదించారు. ICG 2005లో United Nations ఆధ్వర్యంలో ఏర్పడింది. India దీని founding member. రెండో meeting 2007లో Bengaluruలో జరిగింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఒకే receiver వేర్వేరు వ్యవస్థల signalsని కలిపి వాడగలగడాన్ని interoperability అంటారు.",
+     "25 నుంచి 30 October రెండు వేల ఇరవై ఆరులో Goaలో జరిగిన International Committee on జీ ఎన్ ఎస్ ఎస్ (ఐ సీ జీ) 20వ annual meetingలో 11 recommendations ఆమోదించారు.",
+     "ఐ సీ జీ 2005లో United Nations ఆధ్వర్యంలో ఏర్పడింది.",
+     "India దీని founding member.",
+     "రెండో meeting రెండు వేల ఏడులో Bengaluruలో జరిగింది."
+    ]
+   },
+   {
+    "text": "Japanకు చెందిన QZSS navigation system.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Japanకు చెందిన క్యూ జెడ్ ఎస్ ఎస్ navigation system."
+    ]
+   },
+   {
+    "text": "ప్రపంచమంతా ఒకేసారి కవర్ చేయాల్సిన అవసరం NavICకి లేదు. India నుంచి ఎక్కువసేపు కనిపించేలా satellitesకి రెండు రకాల దారులు ఎంచుకున్నారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ప్రపంచమంతా ఒకేసారి కవర్ చేయాల్సిన అవసరం నావిక్కి లేదు.",
+     "India నుంచి ఎక్కువసేపు కనిపించేలా satellitesకి రెండు రకాల దారులు ఎంచుకున్నారు."
+    ]
+   },
+   {
+    "text": "Orbital plane, Satellite తిరిగే దారి మొత్తం ఒక చదునైన sheet మీద గీసినట్టు ఉంటుంది. ఆ sheet ఉన్న తలమే orbital plane.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Orbital plane, Satellite తిరిగే దారి మొత్తం ఒక చదునైన sheet మీద గీసినట్టు ఉంటుంది.",
+     "ఆ sheet ఉన్న తలమే orbital plane."
+    ]
+   },
+   {
+    "text": "Inclination, ఆ plane, Earth equator ఉన్న plane మధ్య angle.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Inclination, ఆ plane, Earth equator ఉన్న plane మధ్య angle."
+    ]
+   },
+   {
+    "text": "Ground track, ప్రతి క్షణం satellite కి నేరుగా కింద Earth మీద ఉన్న point ని గుర్తించండి. వాటిని వరుసగా కలిపితే వచ్చే గీత.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Ground track, ప్రతి క్షణం satellite కి నేరుగా కింద Earth మీద ఉన్న point ని గుర్తించండి.",
+     "వాటిని వరుసగా కలిపితే వచ్చే గీత."
+    ]
+   },
+   {
+    "text": "భూమి తిరిగే సమయంతో satellite చుట్టూ తిరిగే సమయం సరిపోతే ఆ orbit geosynchronous. Equator పైన వృత్తాకారంలో భూమి తిరిగే దిశలోనే వెళ్లి ఒకే చోట కనిపిస్తే geostationary.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "భూమి తిరిగే సమయంతో satellite చుట్టూ తిరిగే సమయం సరిపోతే ఆ orbit geosynchronous.",
+     "Equator పైన వృత్తాకారంలో భూమి తిరిగే దిశలోనే వెళ్లి ఒకే చోట కనిపిస్తే geostationary."
+    ]
+   },
+   {
+    "text": "Geostationary, 3. Equator పైన geostationary orbit లో. 32.5° E, 83° E, 129.5° E longitudes వద్ద.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Geostationary, 3.",
+     "Equator పైన geostationary orbit లో.",
+     "32.5 degrees  E, 83 degrees  E, 129.5 degrees  E longitudes వద్ద."
+    ]
+   },
+   {
+    "text": "Inclined geosynchronous, 4. Geosynchronous orbit, 29° inclination. రెండు orbital planes, అవి equator ని 55° E, 111.75° E వద్ద దాటుతాయి. ఒక్కో plane లో రెండు satellites.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Inclined geosynchronous, 4.",
+     "Geosynchronous orbit, 29 degrees  inclination.",
+     "రెండు orbital planes, అవి equator ని 55 degrees  E, 111.75 degrees  E వద్ద దాటుతాయి.",
+     "ఒక్కో plane లో రెండు satellites."
+    ]
+   },
+   {
+    "text": "ఏడు అనే సంఖ్యలో GEOలు ఎన్ని? Inclined geosynchronous satellites ఎన్ని?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "ఏడు అనే సంఖ్యలో జియోలు ఎన్ని?",
+     "Inclined geosynchronous satellites ఎన్ని?"
+    ]
+   },
+   {
+    "text": "మూడు, నాలుగు. ఇవి అసలు design లోని స్థానాలు. పాతది పాడై replacement పంపితే ప్రయోగాల మొత్తం పెరుగుతుంది. కానీ ప్లాన్‌లోని స్థానాలు కూడా పెరిగాయని అర్థం కాదు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "మూడు, నాలుగు.",
+     "ఇవి అసలు design లోని స్థానాలు.",
+     "పాతది పాడై replacement పంపితే ప్రయోగాల మొత్తం పెరుగుతుంది.",
+     "కానీ ప్లాన్‌లోని స్థానాలు కూడా పెరిగాయని అర్థం కాదు."
+    ]
+   }
+  ],
+  "words": 521
+ },
+ {
+  "title": "3.4 · How the ground network checks the clock",
+  "pages": "86-87",
+  "lines": [
+   {
+    "text": "చేతిలో receiver సరిగ్గానే పని చేస్తోంది. అయినా అది చూపించే స్థానం కొద్దిగా తప్పవచ్చు. కారణం దారిలోనూ ఉండొచ్చు. Satellite ఎక్కడుందో మనకు వచ్చిన సమాచారంలోనూ ఉండొచ్చు. మన ఇంటి గోడ మీద తాకి ఆలస్యంగా వచ్చిన signal వల్ల కూడా తేడా రావచ్చు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "చేతిలో receiver సరిగ్గానే పని చేస్తోంది.",
+     "అయినా అది చూపించే స్థానం కొద్దిగా తప్పవచ్చు.",
+     "కారణం దారిలోనూ ఉండొచ్చు.",
+     "Satellite ఎక్కడుందో మనకు వచ్చిన సమాచారంలోనూ ఉండొచ్చు.",
+     "మన ఇంటి గోడ మీద తాకి ఆలస్యంగా వచ్చిన signal వల్ల కూడా తేడా రావచ్చు."
+    ]
+   },
+   {
+    "text": "గోడ మీద తాకి వచ్చిన శబ్దం అసలు శబ్దం కంటే ఆలస్యంగా వినిపిస్తుంది కదా. అలాగే నేరుగా వచ్చిన signal తో పాటు మరో దారి తిరిగి వచ్చిన signal కూడా అందితే దూరం లెక్క తప్పవచ్చు. దీన్నే multipath అంటారు. ఇక ionosphere లో వచ్చే ఆలస్యానికి కారణం వేరు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "గోడ మీద తాకి వచ్చిన శబ్దం అసలు శబ్దం కంటే ఆలస్యంగా వినిపిస్తుంది కదా.",
+     "అలాగే నేరుగా వచ్చిన signal తో పాటు మరో దారి తిరిగి వచ్చిన signal కూడా అందితే దూరం లెక్క తప్పవచ్చు.",
+     "దీన్నే multipath అంటారు.",
+     "ఇక ionosphere లో వచ్చే ఆలస్యానికి కారణం వేరు."
+    ]
+   },
+   {
+    "text": "ఇది అసలు ఏడు స్థానాల అమరిక. ఇందులో 55° E, 111.75° E రేఖల దగ్గర satellites ఎప్పుడూ స్థిరంగా ఉండవు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఇది అసలు ఏడు స్థానాల అమరిక.",
+     "ఇందులో 55 degrees  E, 111.75 degrees  E రేఖల దగ్గర satellites ఎప్పుడూ స్థిరంగా ఉండవు."
+    ]
+   },
+   {
+    "text": "ఇక్కడ చెప్పినది ఎక్కడ ఉండాలనేది. ఆ స్థానాన్ని భూమి నుంచి ఎలా గమనిస్తారో ఇప్పుడు చూద్దాం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఇక్కడ చెప్పినది ఎక్కడ ఉండాలనేది.",
+     "ఆ స్థానాన్ని భూమి నుంచి ఎలా గమనిస్తారో ఇప్పుడు చూద్దాం."
+    ]
+   },
+   {
+    "text": "తన స్థానం ముందే తెలిసిన ground station కూడా మన receiverలాగే signals అందుకుంటుంది. లెక్కలో వచ్చిన స్థానం, నిజమైన స్థానం వేరుగా ఉంటే లోపం ఉందని తెలుస్తుంది. ఆ తేడాకు కారణం satelliteలో ఉండవచ్చు. Signal ప్రయాణించే దారిలోనూ ఉండవచ్చు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "తన స్థానం ముందే తెలిసిన ground station కూడా మన receiverలాగే signals అందుకుంటుంది.",
+     "లెక్కలో వచ్చిన స్థానం, నిజమైన స్థానం వేరుగా ఉంటే లోపం ఉందని తెలుస్తుంది.",
+     "ఆ తేడాకు కారణం satelliteలో ఉండవచ్చు.",
+     "Signal ప్రయాణించే దారిలోనూ ఉండవచ్చు."
+    ]
+   },
+   {
+    "text": "Upper atmosphereలో electric charge ఉన్న కణాలు ఎక్కువగా ఉండే పొరను ionosphere అంటారు. దాని గుండా signal వచ్చేటప్పుడు కొంత ఆలస్యం కావచ్చు. లోపాలు ఎక్కడెక్కడ పుడతాయో ఈ వివరాల్లో చూడండి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Upper atmosphereలో electric charge ఉన్న కణాలు ఎక్కువగా ఉండే పొరను ionosphere అంటారు.",
+     "దాని గుండా signal వచ్చేటప్పుడు కొంత ఆలస్యం కావచ్చు.",
+     "లోపాలు ఎక్కడెక్కడ పుడతాయో ఈ వివరాల్లో చూడండి."
+    ]
+   },
+   {
+    "text": "Satellite, Clock, Ephemeris. Signal పంపిన సమయం తప్పుగా ఉండవచ్చు. ఏ సమయంలో satellite ఎక్కడ ఉంటుందో తెలిపే orbit వివరాలను ephemeris అంటారు. వాటిలో పొరపాటు ఉన్నా లెక్క మారుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Satellite, Clock, Ephemeris.",
+     "Signal పంపిన సమయం తప్పుగా ఉండవచ్చు.",
+     "ఏ సమయంలో satellite ఎక్కడ ఉంటుందో తెలిపే orbit వివరాలను ephemeris అంటారు.",
+     "వాటిలో పొరపాటు ఉన్నా లెక్క మారుతుంది."
+    ]
+   },
+   {
+    "text": "Atmosphere, Ionospheric group delay. Upper atmosphere లోని ionosphere వల్ల signal ఆలస్యంగా వస్తుంది. Delay frequency మీద ఆధారపడుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Atmosphere, Ionospheric group delay.",
+     "Upper atmosphere లోని ionosphere వల్ల signal ఆలస్యంగా వస్తుంది.",
+     "Delay frequency మీద ఆధారపడుతుంది."
+    ]
+   },
+   {
+    "text": "Receiver దగ్గర, Multipath. ఒక signal నేరుగా అందుతుంది. అదే signal గోడను తాకి మరో దారిలోనూ రావచ్చు. అది ఎక్కువ దూరం ప్రయాణిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Receiver దగ్గర, Multipath.",
+     "ఒక signal నేరుగా అందుతుంది.",
+     "అదే signal గోడను తాకి మరో దారిలోనూ రావచ్చు.",
+     "అది ఎక్కువ దూరం ప్రయాణిస్తుంది."
+    ]
+   },
+   {
+    "text": "స్థానం కచ్చితంగా తెలిసిన station ఈ లోపాన్ని లెక్కించి దగ్గర్లోని receiversకి corrections పంపవచ్చు. ఈ పద్ధతి పేరు Differential GPS (DGPS).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "స్థానం కచ్చితంగా తెలిసిన station ఈ లోపాన్ని లెక్కించి దగ్గర్లోని receiversకి corrections పంపవచ్చు.",
+     "ఈ పద్ధతి పేరు Differential జీ పీ ఎస్ (DGPS)."
+    ]
+   },
+   {
+    "text": "ఈ తేడాని గుర్తించడానికి స్థానాలు చాలా కచ్చితంగా తెలిసిన ground stations ఉపయోగపడతాయి. తెలిసిన ప్రదేశం నుంచి satellite సంకేతాలు గమనిస్తే మన లెక్కకూ నిజంగా అందిన దానికీ తేడా బయటపడుతుంది. వేర్వేరు stations పనులను ఒక వరుసగా వినండి. గమనించడం, దూరం కొలవడం, లెక్కలు చేయడం, పైకి సూచనలు పంపడం.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఈ తేడాని గుర్తించడానికి స్థానాలు చాలా కచ్చితంగా తెలిసిన ground stations ఉపయోగపడతాయి.",
+     "తెలిసిన ప్రదేశం నుంచి satellite సంకేతాలు గమనిస్తే మన లెక్కకూ నిజంగా అందిన దానికీ తేడా బయటపడుతుంది.",
+     "వేర్వేరు stations పనులను ఒక వరుసగా వినండి.",
+     "గమనించడం, దూరం కొలవడం, లెక్కలు చేయడం, పైకి సూచనలు పంపడం."
+    ]
+   },
+   {
+    "text": "ఈ లోపాలను పట్టుకోవాలంటే satellite ఎంత దూరంలో ఉందో భూమి నుంచి కొలుస్తూ ఉండాలి. Satelliteకి దూరం కొలవడాన్ని ranging అంటారు. Signal ఒక వైపే ప్రయాణిస్తే one-way ranging. వెళ్లి తిరిగి వస్తే two-way ranging.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఈ లోపాలను పట్టుకోవాలంటే satellite ఎంత దూరంలో ఉందో భూమి నుంచి కొలుస్తూ ఉండాలి.",
+     "Satelliteకి దూరం కొలవడాన్ని ranging అంటారు.",
+     "Signal ఒక వైపే ప్రయాణిస్తే one-way ranging.",
+     "వెళ్లి తిరిగి వస్తే two-way ranging."
+    ]
+   },
+   {
+    "text": "IRIMS, IRNSS Range and Integrity Monitoring Stations నిరంతరం one-way ranging చేస్తాయి. ఈ distance కొలతలు signal నమ్మదగినదో లేదో తెలుసుకోవడంలో ఉపయోగపడతాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "IRIMS, ఐ ఆర్ ఎన్ ఎస్ ఎస్ Range and Integrity Monitoring Stations నిరంతరం one-way ranging చేస్తాయి.",
+     "ఈ distance కొలతలు signal నమ్మదగినదో లేదో తెలుసుకోవడంలో ఉపయోగపడతాయి."
+    ]
+   },
+   {
+    "text": "IRCDR, IRNSS CDMA Ranging Stations కచ్చితమైన two-way ranging చేస్తాయి. Signal వెళ్లి తిరిగి వచ్చేందుకు పట్టిన సమయం ఇందులో ఉపయోగపడుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "IRCDR, ఐ ఆర్ ఎన్ ఎస్ ఎస్ CDMA Ranging Stations కచ్చితమైన two-way ranging చేస్తాయి.",
+     "Signal వెళ్లి తిరిగి వచ్చేందుకు పట్టిన సమయం ఇందులో ఉపయోగపడుతుంది."
+    ]
+   },
+   {
+    "text": "INC, ISRO Navigation Centre కొలతల నుంచి navigation parameters లెక్కిస్తుంది. వాటిని SCFకి అందిస్తుంది. INC-1 Byalaluలో (Bengaluru), INC-2 Lucknowలో ఉన్నాయి. రెండింటిలోనూ సమయాన్ని కచ్చితంగా కొలిచే పరికరాలున్నాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "INC, ఇస్రో Navigation Centre కొలతల నుంచి navigation parameters లెక్కిస్తుంది.",
+     "వాటిని SCFకి అందిస్తుంది.",
+     "INC-1 Byalaluలో (Bengaluru), INC-2 Lucknowలో ఉన్నాయి.",
+     "రెండింటిలోనూ సమయాన్ని కచ్చితంగా కొలిచే పరికరాలున్నాయి."
+    ]
+   },
+   {
+    "text": "SCF, Spacecraft Control Facility ఆ parametersని satellitesకి పంపుతుంది. Telemetry, tracking and command (TT&C) networks ద్వారా space segment ని నియంత్రించేది కూడా ఇదే.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "SCF, Spacecraft Control Facility ఆ parametersని satellitesకి పంపుతుంది.",
+     "Telemetry, tracking and command (TT&C) networks ద్వారా space segment ని నియంత్రించేది కూడా ఇదే."
+    ]
+   },
+   {
+    "text": "Site surveys, 2025లో South Africaతో భారత్ agreement చేసుకుంది. South Africa, Franceలో signalకి అడ్డంకులపై surveys జరిగాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Site surveys, రెండు వేల ఇరవై ఐదులో South Africaతో భారత్ agreement చేసుకుంది.",
+     "South Africa, Franceలో signalకి అడ్డంకులపై surveys జరిగాయి."
+    ]
+   },
+   {
+    "text": "Stations set up, February 2026లో South Africaలో, March 2026లో Antarcticaలో monitoring stations ఏర్పాటు చేశారు. వీటి పని signalsని తనిఖీ చేయడం. NavIC ఇప్పటికీ regional system.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Stations set up, February రెండు వేల ఇరవై ఆరులో South Africaలో, March రెండు వేల ఇరవై ఆరులో Antarcticaలో monitoring stations ఏర్పాటు చేశారు.",
+     "వీటి పని signalsని తనిఖీ చేయడం.",
+     "నావిక్ ఇప్పటికీ regional system."
+    ]
+   },
+   {
+    "text": "ఎవరికి సేవ అందుతోంది అనేది ఒక ప్రశ్న. ఆ సేవ కోసం ఏ radio frequency వాడుతున్నారు అనేది వేరే ప్రశ్న. అనుమతి ఉన్నవారే చదవగలిగేలా మార్చిన signalని encrypted signal అంటారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఎవరికి సేవ అందుతోంది అనేది ఒక ప్రశ్న.",
+     "ఆ సేవ కోసం ఏ radio frequency వాడుతున్నారు అనేది వేరే ప్రశ్న.",
+     "అనుమతి ఉన్నవారే చదవగలిగేలా మార్చిన signalని encrypted signal అంటారు."
+    ]
+   },
+   {
+    "text": "Standard Positioning Service (SPS), అందరికీ అందుబాటులో ఉంటుంది. L5, S. కొత్త civilian signal L1 లో కూడా.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Standard Positioning Service (SPS), అందరికీ అందుబాటులో ఉంటుంది.",
+     "ఎల్ ఫైవ్, S.",
+     "కొత్త civilian signal ఎల్ వన్ లో కూడా."
+    ]
+   },
+   {
+    "text": "Restricted Service (RS), Encrypted service. అనుమతి ఉన్న users కి మాత్రమే. L5, S.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Restricted Service (ఆర్ ఎస్), Encrypted service.",
+     "అనుమతి ఉన్న users కి మాత్రమే.",
+     "ఎల్ ఫైవ్, S."
+    ]
+   },
+   {
+    "text": "ఒకే ప్రాంతంలో ఒకరికి signal నేరుగా వచ్చింది. ఇంకొకరికి అదే signal భవనం మీద తాకి కూడా వచ్చింది. ఈ రెండో వ్యక్తి దగ్గర ఏ error రావచ్చు?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "ఒకే ప్రాంతంలో ఒకరికి signal నేరుగా వచ్చింది.",
+     "ఇంకొకరికి అదే signal భవనం మీద తాకి కూడా వచ్చింది.",
+     "ఈ రెండో వ్యక్తి దగ్గర ఏ error రావచ్చు?"
+    ]
+   },
+   {
+    "text": "Multipath. సమస్య receiver పరిసరాల్లోనే రావచ్చు. ప్రతి తేడాకీ satellite clock పాడైందని అనుకోకండి. కానీ నిజంగానే atomic clock ఆగితే ఏమవుతుందో ఇప్పుడు చూద్దాం.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "Multipath.",
+     "సమస్య receiver పరిసరాల్లోనే రావచ్చు.",
+     "ప్రతి తేడాకీ satellite clock పాడైందని అనుకోకండి.",
+     "కానీ నిజంగానే atomic clock ఆగితే ఏమవుతుందో ఇప్పుడు చూద్దాం."
+    ]
+   }
+  ],
+  "words": 498
+ },
+ {
+  "title": "3.4 · Signals, atomic clocks and replacements",
+  "pages": "88-89",
+  "lines": [
+   {
+    "text": "మొదట మూడు పదాలు వింటారు. SPS ఒక service పేరు. L5 ఒక signal band. ఎన్ని metres వరకు నిజమైన స్థానానికి దగ్గరగా వచ్చామో చెప్పేది accuracy. ఈ మూడు ప్రశ్నలకి ఒకే రకమైన సంఖ్యతో జవాబు రాదు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "మొదట మూడు పదాలు వింటారు.",
+     "SPS ఒక service పేరు.",
+     "ఎల్ ఫైవ్ ఒక signal band.",
+     "ఎన్ని metres వరకు నిజమైన స్థానానికి దగ్గరగా వచ్చామో చెప్పేది accuracy.",
+     "ఈ మూడు ప్రశ్నలకి ఒకే రకమైన సంఖ్యతో జవాబు రాదు."
+    ]
+   },
+   {
+    "text": "మొదటి తరం దగ్గర L5, S bands గుర్తుపెట్టుకోండి. తర్వాతి తరంలో L1 civilian signal అదనంగా వచ్చింది. పాత receiverలో L1 అందుకునే సదుపాయం లేకపోతే కేవలం map app మార్చినంత మాత్రాన ఆ signal అందదు. Frequency పట్టగల hardware కూడా కావాలి.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "మొదటి తరం దగ్గర ఎల్ ఫైవ్, S bands గుర్తుపెట్టుకోండి.",
+     "తర్వాతి తరంలో ఎల్ వన్ civilian signal అదనంగా వచ్చింది.",
+     "పాత receiverలో ఎల్ వన్ అందుకునే సదుపాయం లేకపోతే కేవలం map app మార్చినంత మాత్రాన ఆ signal అందదు.",
+     "Frequency పట్టగల hardware కూడా కావాలి."
+    ]
+   },
+   {
+    "text": "L5, 1176.45 MHz. మొదటి తరం నుంచే ఉంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఎల్ ఫైవ్, 1176.45 మెగా హెర్ట్జ్.",
+     "మొదటి తరం నుంచే ఉంది."
+    ]
+   },
+   {
+    "text": "S, 2492.028 MHz. మొదటి తరం నుంచే ఉంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "S, 2492.028 మెగా హెర్ట్జ్.",
+     "మొదటి తరం నుంచే ఉంది."
+    ]
+   },
+   {
+    "text": "L1, 1575.42 MHz. కొత్త civilian signal. రెండో తరం satellites NVS-01, NVS-03 లో ఉంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఎల్ వన్, 1575.42 మెగా హెర్ట్జ్.",
+     "కొత్త civilian signal.",
+     "రెండో తరం satellites ఎన్ వీ ఎస్-01, ఎన్ వీ ఎస్ జీరో త్రీ లో ఉంది."
+    ]
+   },
+   {
+    "text": "Two frequencies. ఒకే satellite ఒకేసారి L5, S bandsలో రెండు signals పంపిందనుకుందాం. రెండూ ఒకే దూరం ప్రయాణిస్తాయి. అయినా ionosphereలో వాటికి కలిగే ఆలస్యం వేరుగా ఉంటుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Two frequencies.",
+     "ఒకే satellite ఒకేసారి ఎల్ ఫైవ్, S bandsలో రెండు signals పంపిందనుకుందాం.",
+     "రెండూ ఒకే దూరం ప్రయాణిస్తాయి.",
+     "అయినా ionosphereలో వాటికి కలిగే ఆలస్యం వేరుగా ఉంటుంది."
+    ]
+   },
+   {
+    "text": "ఆ రెండు signalsని పోల్చి receiver ఈ ఆలస్యంలో ప్రధాన భాగాన్ని సరిచేస్తుంది. ఒకే satellite నుంచి రెండు frequencies రావడం వల్ల రెండు వేర్వేరు satellitesకి దూరాలు తెలిసినట్టు కాదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఆ రెండు signalsని పోల్చి receiver ఈ ఆలస్యంలో ప్రధాన భాగాన్ని సరిచేస్తుంది.",
+     "ఒకే satellite నుంచి రెండు frequencies రావడం వల్ల రెండు వేర్వేరు satellitesకి దూరాలు తెలిసినట్టు కాదు."
+    ]
+   },
+   {
+    "text": "Accuracy అంటే లెక్కించిన స్థానం అసలు స్థానానికి ఎంత దగ్గరగా ఉందన్నది. కిందివి నిర్దిష్ట పరిస్థితుల్లో ప్రకటించిన ప్రమాణాలు. వివరాల్లోని 2σ అంటే సుమారు 95 శాతం సందర్భాల్లో లోపం ఆ పరిమితి లోపలే ఉంటుందని అర్థం. ఒక nanosecond (ns) అంటే secondలో వంద కోట్లలో ఒక వంతు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Accuracy అంటే లెక్కించిన స్థానం అసలు స్థానానికి ఎంత దగ్గరగా ఉందన్నది.",
+     "కిందివి నిర్దిష్ట పరిస్థితుల్లో ప్రకటించిన ప్రమాణాలు.",
+     "వివరాల్లోని టూ సిగ్మా అంటే సుమారు 95 శాతం సందర్భాల్లో లోపం ఆ పరిమితి లోపలే ఉంటుందని అర్థం.",
+     "ఒక nanosecond (ns) అంటే secondలో వంద కోట్లలో ఒక వంతు."
+    ]
+   },
+   {
+    "text": "Position, Better than 20 m. Design, 24 January 2025 నాటి SPS వివరాలు రెండింటిలోనూ ఇదే.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Position, Better than 20 మీటర్లు.",
+     "Design, 24 January రెండు వేల ఇరవై ఐదు నాటి SPS వివరాలు రెండింటిలోనూ ఇదే."
+    ]
+   },
+   {
+    "text": "Timing, Better than 50 ns. NavIC services design figure.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Timing, Better than 50 ns.",
+     "నావిక్ services design figure."
+    ]
+   },
+   {
+    "text": "Timing, Better than 40 ns. 24 January 2025 నాటి NVS-02 mission వివరణలో primary service area కి SPS figure.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Timing, Better than 40 ns.",
+     "24 January రెండు వేల ఇరవై ఐదు నాటి ఎన్ వీ ఎస్-02 mission వివరణలో primary service area కి SPS figure."
+    ]
+   },
+   {
+    "text": "Service ఎవరు వాడవచ్చో చెబుతుంది. Band ఏ frequencyలో signal వస్తుందో చెబుతుంది. Accuracy మన లెక్క నిజమైన స్థానానికి ఎంత దగ్గరగా ఉందో చెబుతుంది. రెండో తరం NVSలో L1 signal అదనంగా చేరింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Service ఎవరు వాడవచ్చో చెబుతుంది.",
+     "Band ఏ frequencyలో signal వస్తుందో చెబుతుంది.",
+     "Accuracy మన లెక్క నిజమైన స్థానానికి ఎంత దగ్గరగా ఉందో చెబుతుంది.",
+     "రెండో తరం ఎన్ వీ ఎస్లో ఎల్ వన్ signal అదనంగా చేరింది."
+    ]
+   },
+   {
+    "text": "మొదటి ఏడు satellites పేర్లు 1A నుంచి 1G వరకు ఉంటాయి. వాటిని మోసుకెళ్లిన rocket flightకి మాత్రం వేరే సంఖ్య ఉంటుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "మొదటి ఏడు satellites పేర్లు వన్ ఏ నుంచి 1G వరకు ఉంటాయి.",
+     "వాటిని మోసుకెళ్లిన rocket flightకి మాత్రం వేరే సంఖ్య ఉంటుంది."
+    ]
+   },
+   {
+    "text": "Polar Satellite Launch Vehicle (PSLV) మొదటి ఏడు IRNSS satellites ని July 2013 నుంచి April 2016 మధ్య తీసుకెళ్లింది. ఒక్కో satellite mass సుమారు 1,425 kg. అన్నింటికీ launch site Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Polar Satellite Launch Vehicle (పీ ఎస్ ఎల్ వీ) మొదటి ఏడు ఐ ఆర్ ఎన్ ఎస్ ఎస్ satellites ని July రెండు వేల పదమూడు నుంచి April 2016 మధ్య తీసుకెళ్లింది.",
+     "ఒక్కో satellite mass సుమారు 1,425 కిలోలు.",
+     "అన్నింటికీ launch site Satish Dhawan Space Centre (ఎస్ డీ ఎస్ సీ) షార్, Sriharikota."
+    ]
+   },
+   {
+    "text": "IRNSS-1A, PSLV-C22. 1 July 2013.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ, పీ ఎస్ ఎల్ వీ-సీ ట్వెంటీ టూ.",
+     "1 July రెండు వేల పదమూడు."
+    ]
+   },
+   {
+    "text": "IRNSS-1B, PSLV-C24. 4 April 2014.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ బీ, పీ ఎస్ ఎల్ వీ-సీ ట్వెంటీ ఫోర్.",
+     "4 April రెండు వేల పద్నాలుగు."
+    ]
+   },
+   {
+    "text": "IRNSS-1C, PSLV-C26. 16 October 2014.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-1C, పీ ఎస్ ఎల్ వీ-సీ ట్వెంటీ సిక్స్.",
+     "16 October రెండు వేల పద్నాలుగు."
+    ]
+   },
+   {
+    "text": "IRNSS-1D, PSLV-C27. 28 March 2015.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ డీ, పీ ఎస్ ఎల్ వీ-సీ ట్వెంటీ సెవెన్.",
+     "28 March రెండు వేల పదిహేను."
+    ]
+   },
+   {
+    "text": "IRNSS-1E, PSLV-C31. 20 January 2016.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-1E, పీ ఎస్ ఎల్ వీ-సీ థర్టీ వన్.",
+     "20 January 2016."
+    ]
+   },
+   {
+    "text": "IRNSS-1F, PSLV-C32. 10 March 2016.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-1F, పీ ఎస్ ఎల్ వీ-సీ థర్టీ టూ.",
+     "10 March 2016."
+    ]
+   },
+   {
+    "text": "IRNSS-1G, PSLV-C33. 28 April 2016, మొదటి ఏడు పూర్తి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-1G, పీ ఎస్ ఎల్ వీ-సీ థర్టీ త్రీ.",
+     "28 April 2016, మొదటి ఏడు పూర్తి."
+    ]
+   },
+   {
+    "text": "ముందు చూసిన atomic clock, ranging పరికరాలు IRNSS-1Aలో ఎలా ఉన్నాయో కింది పట్టిక చూపిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ముందు చూసిన atomic clock, ranging పరికరాలు ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏలో ఎలా ఉన్నాయో కింది పట్టిక చూపిస్తుంది."
+    ]
+   },
+   {
+    "text": "Navigation payload, L5, S signals పంపుతుంది. కచ్చితమైన time కోసం rubidium atomic clock ఉంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Navigation payload, ఎల్ ఫైవ్, S signals పంపుతుంది.",
+     "కచ్చితమైన time కోసం rubidium atomic clock ఉంది."
+    ]
+   },
+   {
+    "text": "Ranging equipment, Satellite distance కొలవడానికి C-band ranging transponder, laser retro-reflectors ఉన్నాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Ranging equipment, Satellite distance కొలవడానికి సీ బ్యాండ్ ranging transponder, laser retro-reflectors ఉన్నాయి."
+    ]
+   },
+   {
+    "text": "Orbit, 55° E, 29° inclination ఉన్న geosynchronous orbit.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Orbit, 55 degrees  E, 29 degrees  inclination ఉన్న geosynchronous orbit."
+    ]
+   },
+   {
+    "text": "IRNSS-1A ని safety-of-life alerts కోసం మార్చారు. 22 December 2026 నాటి status “Operational for Messaging service/Disaster Alerts”. PNT జాబితాలో దీన్ని కలపకండి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ ని safety-of-life alerts కోసం మార్చారు.",
+     "22 December రెండు వేల ఇరవై ఆరు నాటి status “Operational for Messaging service/Disaster Alerts”.",
+     "పీ ఎన్ టీ జాబితాలో దీన్ని కలపకండి."
+    ]
+   },
+   {
+    "text": "2013లో మొదలైన తొలి ఏడు ప్రయోగాలు 2016లో 1Gతో పూర్తయ్యాయి. ఆ తర్వాత satellite పేరులో H, I వస్తున్నాయి. ఇవి ఇంకో రెండు కొత్త స్థానాల కోసం వచ్చాయా? కథ మొదట 1A దగ్గరికి వెళ్తుంది.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "రెండు వేల పదమూడులో మొదలైన తొలి ఏడు ప్రయోగాలు 2016లో 1Gతో పూర్తయ్యాయి.",
+     "ఆ తర్వాత satellite పేరులో H, I వస్తున్నాయి.",
+     "ఇవి ఇంకో రెండు కొత్త స్థానాల కోసం వచ్చాయా?",
+     "కథ మొదట వన్ ఏ దగ్గరికి వెళ్తుంది."
+    ]
+   },
+   {
+    "text": "ఒక గడియారం మీద సమయం నమ్మకంగా లేకపోతే ఆ గడియారం పెట్టిన వాహనం కనిపించకుండా పోదు కదా. అలాగే 1Aలో clocks సమస్య వచ్చిన తర్వాత కూడా ఇతర సమాచారాన్ని పంపే అవకాశం ఉంది. Navigation పని కోసం మాత్రం replacement కావాల్సి వచ్చింది.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఒక గడియారం మీద సమయం నమ్మకంగా లేకపోతే ఆ గడియారం పెట్టిన వాహనం కనిపించకుండా పోదు కదా.",
+     "అలాగే వన్ ఏలో clocks సమస్య వచ్చిన తర్వాత కూడా ఇతర సమాచారాన్ని పంపే అవకాశం ఉంది.",
+     "Navigation పని కోసం మాత్రం replacement కావాల్సి వచ్చింది."
+    ]
+   },
+   {
+    "text": "ఇక్కడితో అసలు ఏడు satellites ప్రయోగాలు పూర్తయ్యాయి. తర్వాత జరిగిన replacement, service మార్పుల లెక్క వేరు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఇక్కడితో అసలు ఏడు satellites ప్రయోగాలు పూర్తయ్యాయి.",
+     "తర్వాత జరిగిన replacement, service మార్పుల లెక్క వేరు."
+    ]
+   },
+   {
+    "text": "పని ఆగిన satelliteకి బదులుగా మరొకటి పంపవచ్చు. కానీ ఆ కొత్త satellite కూడా తన rocket నుంచి విడిపోయి, సరైన orbit చేరి, సరిగ్గా పనిచేయాలి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "పని ఆగిన satelliteకి బదులుగా మరొకటి పంపవచ్చు.",
+     "కానీ ఆ కొత్త satellite కూడా తన rocket నుంచి విడిపోయి, సరైన orbit చేరి, సరిగ్గా పనిచేయాలి."
+    ]
+   },
+   {
+    "text": "IRNSS-1Aలోని మూడు rubidium atomic clocks పనిచేయడం ఆగిపోయాయి. Orbitలో ఉన్న satelliteలో ఇలా తలెత్తే సమస్యను on-orbit anomaly అంటారు. 20 July 2017న Parliamentలో ఈ విషయం తెలిపారు. అప్పటికి position accuracy తగ్గలేదు. Navigationలో 1A స్థానంలో పంపడానికి సిద్ధం చేసిన satellite IRNSS-1H.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏలోని మూడు rubidium atomic clocks పనిచేయడం ఆగిపోయాయి.",
+     "Orbitలో ఉన్న satelliteలో ఇలా తలెత్తే సమస్యను on-orbit anomaly అంటారు.",
+     "20 July 2017న Parliamentలో ఈ విషయం తెలిపారు.",
+     "అప్పటికి position accuracy తగ్గలేదు.",
+     "Navigationలో వన్ ఏ స్థానంలో పంపడానికి సిద్ధం చేసిన satellite ఐ ఆర్ ఎన్ ఎస్ ఎస్-1H."
+    ]
+   },
+   {
+    "text": "ప్రయాణం ప్రారంభంలో satelliteకి రక్షణగా ఉండే కవచం heat shield. తగిన ఎత్తుకు చేరాక అది తెరుచుకోవాలి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ప్రయాణం ప్రారంభంలో satelliteకి రక్షణగా ఉండే కవచం heat shield.",
+     "తగిన ఎత్తుకు చేరాక అది తెరుచుకోవాలి."
+    ]
+   },
+   {
+    "text": "31 August 2017. IRNSS-1H, PSLV-C39. Plan, PSLV 41వ flight. Satellite ని sub-Geosynchronous Transfer Orbit (sub-GTO) లో పెట్టాలి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "31 August 2017.",
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-1H, పీ ఎస్ ఎల్ వీ-సీ థర్టీ నైన్.",
+     "Plan, పీ ఎస్ ఎల్ వీ 41వ flight.",
+     "Satellite ని sub-Geosynchronous Transfer Orbit (sub-జీ టీ ఓ) లో పెట్టాలి."
+    ]
+   },
+   {
+    "text": "Failure, Heat shield విడిపోలేదు. Satellite rocket నుంచి విడిపోయినా shield లోపలే ఉండిపోయింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Failure, Heat shield విడిపోలేదు.",
+     "Satellite rocket నుంచి విడిపోయినా shield లోపలే ఉండిపోయింది."
+    ]
+   },
+   {
+    "text": "Result, Satellite ని అనుకున్న sub-GTO లో పెట్టలేకపోయారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Result, Satellite ని అనుకున్న sub-జీ టీ ఓ లో పెట్టలేకపోయారు."
+    ]
+   },
+   {
+    "text": "12 April 2018న PSLV-C41తో IRNSS-1Iని ప్రయోగించారు. Navigation కోసం ఇది IRNSS-1A స్థానంలో పనిచేయడం మొదలుపెట్టింది. 1A మాత్రం disaster alerts వంటి సందేశాలు పంపే పనిని కొనసాగించింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "12 April 2018న పీ ఎస్ ఎల్ వీ-సీ ఫోర్టీ వన్తో ఐ ఆర్ ఎన్ ఎస్ ఎస్-1Iని ప్రయోగించారు.",
+     "Navigation కోసం ఇది ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ స్థానంలో పనిచేయడం మొదలుపెట్టింది.",
+     "వన్ ఏ మాత్రం disaster alerts వంటి సందేశాలు పంపే పనిని కొనసాగించింది."
+    ]
+   },
+   {
+    "text": "ఇప్పుడు మొదటి ఏడింటిలోని 1Fకి తిరిగి వద్దాం. ఇది 1Hలాగా ప్రయోగంలో విఫలం కాలేదు. పది సంవత్సరాల తర్వాత ఇందులోని clockకి సమస్య వచ్చింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఇప్పుడు మొదటి ఏడింటిలోని 1Fకి తిరిగి వద్దాం.",
+     "ఇది 1Hలాగా ప్రయోగంలో విఫలం కాలేదు.",
+     "పది సంవత్సరాల తర్వాత ఇందులోని clockకి సమస్య వచ్చింది."
+    ]
+   },
+   {
+    "text": "Date. IRNSS-1F. 10 March 2016, PSLV-C32 మీద launch అయింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Date.",
+     "ఐ ఆర్ ఎన్ ఎస్ ఎస్-1F.",
+     "10 March 2016, పీ ఎస్ ఎల్ వీ-సీ థర్టీ టూ మీద launch అయింది."
+    ]
+   },
+   {
+    "text": "10 March 2026, పదేళ్ల design life పూర్తయింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "10 March రెండు వేల ఇరవై ఆరు, పదేళ్ల design life పూర్తయింది."
+    ]
+   },
+   {
+    "text": "13 March 2026, కొనుగోలు చేసి అమర్చిన atomic clock ఆగిపోయింది. అప్పటి నుంచి one-way messaging కి మాత్రమే ఉపయోగిస్తున్నారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "13 March రెండు వేల ఇరవై ఆరు, కొనుగోలు చేసి అమర్చిన atomic clock ఆగిపోయింది.",
+     "అప్పటి నుంచి one-way messaging కి మాత్రమే ఉపయోగిస్తున్నారు."
+    ]
+   },
+   {
+    "text": "1Hలో సమస్య ప్రయోగంలోనే వచ్చింది. 1F పదేళ్లు పూర్తిచేసుకున్నాక clock ఆగింది. సమయం ఆధారంగా స్థానం చెప్పలేకపోయినా సందేశాలు పంపగలిగింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "1Hలో సమస్య ప్రయోగంలోనే వచ్చింది.",
+     "1F పదేళ్లు పూర్తిచేసుకున్నాక clock ఆగింది.",
+     "సమయం ఆధారంగా స్థానం చెప్పలేకపోయినా సందేశాలు పంపగలిగింది."
+    ]
+   },
+   {
+    "text": "1H, Launch failure. 1I, Replacement. 1F, Clock సమస్య తర్వాత కూడా messaging.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "1H, Launch failure.",
+     "1I, Replacement.",
+     "1F, Clock సమస్య తర్వాత కూడా messaging."
+    ]
+   },
+   {
+    "text": "పాత satellites స్థానంలో కొత్తవి పంపేటప్పుడు కొత్త signal కూడా చేర్చారు. ఆ రెండో తరం పేరు NVS. Rocket వీటిని ముందుగా ఒక మధ్యంతర దారిలో వదులుతుంది. ఆ దారే Geosynchronous Transfer Orbit (GTO).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "పాత satellites స్థానంలో కొత్తవి పంపేటప్పుడు కొత్త signal కూడా చేర్చారు.",
+     "ఆ రెండో తరం పేరు ఎన్ వీ ఎస్.",
+     "Rocket వీటిని ముందుగా ఒక మధ్యంతర దారిలో వదులుతుంది.",
+     "ఆ దారే Geosynchronous Transfer Orbit (జీ టీ ఓ)."
+    ]
+   },
+   {
+    "text": "రెండో తరం కోసం NVS-01 నుంచి NVS-05 వరకు ఐదు satellites ప్రతిపాదించారు. 22 Dec 2026 నాటికి వాటిలో మొదటి మూడింటి ప్రయోగాలు జరిగాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "రెండో తరం కోసం ఎన్ వీ ఎస్-01 నుంచి ఎన్ వీ ఎస్-05 వరకు ఐదు satellites ప్రతిపాదించారు.",
+     "22 డిసెంబర్ రెండు వేల ఇరవై ఆరు నాటికి వాటిలో మొదటి మూడింటి ప్రయోగాలు జరిగాయి."
+    ]
+   },
+   {
+    "text": "NVS-01. First of the second generation. Lift-off, 29 May 2023, ఉదయం 10:42. Second Launch Pad, Sriharikota.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఎన్ వీ ఎస్-01.",
+     "First of the second generation.",
+     "Lift-off, 29 May రెండు వేల ఇరవై మూడు, ఉదయం 10:42.",
+     "Second Launch Pad, Sriharikota."
+    ]
+   },
+   {
+    "text": "Flight, GSLV-F12. ఇది 15వ GSLV mission.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Flight, జీ ఎస్ ఎల్ వీ-ఎఫ్ ట్వెల్వ్.",
+     "ఇది 15వ జీ ఎస్ ఎల్ వీ mission."
+    ]
+   },
+   {
+    "text": "Launch mass, సుమారు 2,232 kg.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Launch mass, సుమారు 2,232 కిలోలు."
+    ]
+   },
+   {
+    "text": "Initial orbit, Geosynchronous Transfer Orbit (GTO).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Initial orbit, Geosynchronous Transfer Orbit (జీ టీ ఓ)."
+    ]
+   },
+   {
+    "text": "New features, L1 signal చేరింది. NavIC లో మొదటిసారి India తయారు చేసిన atomic clock అంతరిక్షంలోకి వెళ్లింది. ఈ rubidium clockని Ahmedabadలోని Space Applications Centre (SAC) తయారు చేసింది. NVS-01 mission life 12 ఏళ్లు. మొదటి తరం IRNSS-1Aకి అది 10 ఏళ్లు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "New features, ఎల్ వన్ signal చేరింది.",
+     "నావిక్ లో మొదటిసారి India తయారు చేసిన atomic clock అంతరిక్షంలోకి వెళ్లింది.",
+     "ఈ rubidium clockని Ahmedabadలోని Space Applications Centre (సాక్) తయారు చేసింది.",
+     "ఎన్ వీ ఎస్-01 mission life 12 ఏళ్లు.",
+     "మొదటి తరం ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏకి అది 10 ఏళ్లు."
+    ]
+   },
+   {
+    "text": "1Hలోనూ 1Fలోనూ సమస్య వచ్చింది. రెండింటికీ ఒకటే కారణమా?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "1Hలోనూ 1Fలోనూ సమస్య వచ్చింది.",
+     "రెండింటికీ ఒకటే కారణమా?"
+    ]
+   },
+   {
+    "text": "1H విషయంలో launch సమయంలో heat shield విడిపోలేదు. 1F పదేళ్లు గడిచాక clock సమస్య ఎదుర్కొంది. 1I విజయవంతంగా 1A స్థానంలో navigation సేవకి వచ్చింది. ఇంగ్లీష్ అక్షరాలు పక్కపక్కనే ఉన్నా ఒక్కొక్క దాని ప్రయాణం వేరు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "1H విషయంలో launch సమయంలో heat shield విడిపోలేదు.",
+     "1F పదేళ్లు గడిచాక clock సమస్య ఎదుర్కొంది.",
+     "1I విజయవంతంగా వన్ ఏ స్థానంలో navigation సేవకి వచ్చింది.",
+     "ఇంగ్లీష్ అక్షరాలు పక్కపక్కనే ఉన్నా ఒక్కొక్క దాని ప్రయాణం వేరు."
+    ]
+   }
+  ],
+  "words": 812
+ },
+ {
+  "title": "3.4 · Why seven, twelve and four can all be right",
+  "pages": "90-91",
+  "lines": [
+   {
+    "text": "ముందు NVS-02 ప్రయోగాన్ని రెండుగా విభజిద్దాం. Satellite ని rocket ఒక మధ్యంతర orbit లోకి తీసుకెళ్లింది. అక్కడి నుంచి సొంత engine తో ఎత్తు పెంచుకోవాలి. ఆ రెండో దశ జరగకపోతే మొదటి దశలో rocket చేసిన పని చెరిగిపోదు. కానీ వినియోగదారుడికి అనుకున్న navigation service అందదు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ముందు ఎన్ వీ ఎస్-02 ప్రయోగాన్ని రెండుగా విభజిద్దాం.",
+     "Satellite ని rocket ఒక మధ్యంతర orbit లోకి తీసుకెళ్లింది.",
+     "అక్కడి నుంచి సొంత engine తో ఎత్తు పెంచుకోవాలి.",
+     "ఆ రెండో దశ జరగకపోతే మొదటి దశలో rocket చేసిన పని చెరిగిపోదు.",
+     "కానీ వినియోగదారుడికి అనుకున్న navigation service అందదు."
+    ]
+   },
+   {
+    "text": "NVS-02. 29 January 2025, 06:23. Flight, GSLV-F15, Second Launch Pad. Sriharikota నుంచి 100వ launch. GSLV కి 17వ flight. Indigenous cryogenic stage తో 11వ flight.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఎన్ వీ ఎస్-02.",
+     "29 January రెండు వేల ఇరవై ఐదు, 06:23.",
+     "Flight, జీ ఎస్ ఎల్ వీ-ఎఫ్ ఫిఫ్టీన్, Second Launch Pad.",
+     "Sriharikota నుంచి 100వ launch.",
+     "జీ ఎస్ ఎల్ వీ కి 17వ flight.",
+     "Indigenous cryogenic stage తో 11వ flight."
+    ]
+   },
+   {
+    "text": "Spacecraft bus, పరికరాలకు ఆధారంగా ఉండే standard I-2K platform. Lift-off mass 2,250 kg. Power సుమారు 3 kW.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Spacecraft bus, పరికరాలకు ఆధారంగా ఉండే standard I-2K platform.",
+     "Lift-off mass 2,250 కిలోలు.",
+     "Power సుమారు 3 కిలోవాట్లు."
+    ]
+   },
+   {
+    "text": "Payload, L1, L5, S navigation. C-band ranging. Indigenous, procured atomic clocks రెండూ ఉన్నాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Payload, ఎల్ వన్, ఎల్ ఫైవ్, S navigation.",
+     "సీ బ్యాండ్ ranging.",
+     "Indigenous, procured atomic clocks రెండూ ఉన్నాయి."
+    ]
+   },
+   {
+    "text": "Plan, 111.75° E వద్ద IRNSS-1E స్థానంలో NVS-02 ని పెట్టాలి. ఆ లక్ష్యం నెరవేరలేదు. 22 December 2026 నాటికి అక్కడ NVS-03 ఉంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Plan, 111.75 degrees  E వద్ద ఐ ఆర్ ఎన్ ఎస్ ఎస్-1E స్థానంలో ఎన్ వీ ఎస్-02 ని పెట్టాలి.",
+     "ఆ లక్ష్యం నెరవేరలేదు.",
+     "22 December రెండు వేల ఇరవై ఆరు నాటికి అక్కడ ఎన్ వీ ఎస్ జీరో త్రీ ఉంది."
+    ]
+   },
+   {
+    "text": "What was the 100th? 29 January 2025న Sriharikota నుంచి జరిగిన 100వ launchకి వాడిన rocket GSLV-F15. ఈ లెక్కను NavIC satellites సంఖ్యగానో, GSLV flights సంఖ్యగానో చదవకూడదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "What was the 100th?",
+     "29 January రెండు వేల ఇరవై ఐదున Sriharikota నుంచి జరిగిన 100వ launchకి వాడిన rocket జీ ఎస్ ఎల్ వీ-ఎఫ్ ఫిఫ్టీన్.",
+     "ఈ లెక్కను నావిక్ satellites సంఖ్యగానో, జీ ఎస్ ఎల్ వీ flights సంఖ్యగానో చదవకూడదు."
+    ]
+   },
+   {
+    "text": "Rocket తన పని సరిగ్గా చేసినా satellite ప్రయాణం అక్కడితో పూర్తి కాదు. GTOలో వదిలాక అది తన enginesతో orbit మార్చుకోవాలి. ఇలా వేగం లేదా దిశ మార్చే చర్యను manoeuvre అంటారు. Engineలో ఇంధనం మండేందుకు తోడ్పడే పదార oxidiser.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Rocket తన పని సరిగ్గా చేసినా satellite ప్రయాణం అక్కడితో పూర్తి కాదు.",
+     "జీ టీ ఓలో వదిలాక అది తన enginesతో orbit మార్చుకోవాలి.",
+     "ఇలా వేగం లేదా దిశ మార్చే చర్యను manoeuvre అంటారు.",
+     "Engineలో ఇంధనం మండేందుకు తోడ్పడే పదార oxidiser."
+    ]
+   },
+   {
+    "text": "Rocket: GSLV-F15 అనుకున్న 170 × 37,785 km transfer orbit లో satellite ని ప్రవేశపెట్టింది. Inclination 20.8°. ఈ రెండు ఎత్తులు Earth కి దగ్గరగా, దూరంగా ఉన్నప్పుడు కొలిచినవి. Next step: ఆ తర్వాత circular orbit చేరడానికి thrusters పనిచేయాలి. Problem: వాటికి oxidiser ఇచ్చే valves తెరుచుకోలేదు. Result: NVS-02 అదే elliptical transfer orbit లో భూమి చుట్టూ తిరుగుతూ ఉండిపోయింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Rocket: జీ ఎస్ ఎల్ వీ-ఎఫ్ ఫిఫ్టీన్ అనుకున్న 170 బై 37,785 కిలోమీటర్లు transfer orbit లో satellite ని ప్రవేశపెట్టింది.",
+     "Inclination 20.8 degrees .",
+     "ఈ రెండు ఎత్తులు Earth కి దగ్గరగా, దూరంగా ఉన్నప్పుడు కొలిచినవి.",
+     "Next step: ఆ తర్వాత circular orbit చేరడానికి thrusters పనిచేయాలి.",
+     "Problem: వాటికి oxidiser ఇచ్చే valves తెరుచుకోలేదు.",
+     "Result: ఎన్ వీ ఎస్-02 అదే elliptical transfer orbit లో భూమి చుట్టూ తిరుగుతూ ఉండిపోయింది."
+    ]
+   },
+   {
+    "text": "25 February 2026, Apex Committee findings. Oxidiser వెళ్లే దారిలోని pyro valve తెరుచుకోవాలంటే దానికి drive signal అందాలి. ఆ signal చేరలేదు. ప్రధాన మార్గంలోనూ backup మార్గంలోనూ connector contacts విడిపోవడమే ఎక్కువ అవకాశం ఉన్న కారణమని కమిటీ పేర్కొంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "25 February రెండు వేల ఇరవై ఆరు, Apex Committee findings.",
+     "Oxidiser వెళ్లే దారిలోని pyro valve తెరుచుకోవాలంటే దానికి drive signal అందాలి.",
+     "ఆ signal చేరలేదు.",
+     "ప్రధాన మార్గంలోనూ backup మార్గంలోనూ connector contacts విడిపోవడమే ఎక్కువ అవకాశం ఉన్న కారణమని కమిటీ పేర్కొంది."
+    ]
+   },
+   {
+    "text": "Milestone. GSLV-F18 and NVS-03. 30 October 2026, రాత్రి Sriharikota Second Launch Pad నుంచి బయలుదేరింది. ఇది GSLV కి 20వ flight. మొదటి orbit 170.3 × 38,080 km.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Milestone.",
+     "జీ ఎస్ ఎల్ వీ-ఎఫ్ ఎయిటీన్ and ఎన్ వీ ఎస్ జీరో త్రీ.",
+     "30 October రెండు వేల ఇరవై ఆరు, రాత్రి Sriharikota Second Launch Pad నుంచి బయలుదేరింది.",
+     "ఇది జీ ఎస్ ఎల్ వీ కి 20వ flight.",
+     "మొదటి orbit 170.3 బై 38,080 కిలోమీటర్లు."
+    ]
+   },
+   {
+    "text": "Orbit raising, నాలుగు manoeuvres జరిగాయి. Satellite engine మొత్తం 6,164 seconds పనిచేసింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Orbit raising, నాలుగు manoeuvres జరిగాయి.",
+     "Satellite engine మొత్తం 6,164 seconds పనిచేసింది."
+    ]
+   },
+   {
+    "text": "By 4 November 2026, 35,765 × 36,196 km geosynchronous orbit చేరింది. Inclination 29.98°. ఇది geostationary orbit కాదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "By 4 November రెండు వేల ఇరవై ఆరు, 35,765 బై 36,196 కిలోమీటర్లు geosynchronous orbit చేరింది.",
+     "Inclination 29.98 degrees .",
+     "ఇది geostationary orbit కాదు."
+    ]
+   },
+   {
+    "text": "On board, Indigenous atomic clock తో పాటు procured clocks ఉన్నాయి. L5, S, L1 signals ఇస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "On board, Indigenous atomic clock తో పాటు procured clocks ఉన్నాయి.",
+     "ఎల్ ఫైవ్, S, ఎల్ వన్ signals ఇస్తుంది."
+    ]
+   },
+   {
+    "text": "3 December 2026, operational. 111.75° E వద్ద in-orbit tests పూర్తయ్యాయి. Atomic clocks పనిచేస్తున్నాయి. ఆ రోజు నుంచి NVS-03 service లోకి వచ్చింది. ఈ వివరాలు 4 December 2026 న వెలువడ్డాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "3 December రెండు వేల ఇరవై ఆరు, operational.",
+     "111.75 degrees  E వద్ద in-orbit tests పూర్తయ్యాయి.",
+     "Atomic clocks పనిచేస్తున్నాయి.",
+     "ఆ రోజు నుంచి ఎన్ వీ ఎస్ జీరో త్రీ service లోకి వచ్చింది.",
+     "ఈ వివరాలు 4 December రెండు వేల ఇరవై ఆరు న వెలువడ్డాయి."
+    ]
+   },
+   {
+    "text": "5 November 2026: NVS-04 కోసం ఉద్దేశించిన GSLV-F19 cryogenic engineని Mahendragiriలో 200 seconds పరీక్షించారు. ఇది నేల మీద జరిగిన పరీక్ష. NVS-04 launch తేదీ కాదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "5 November రెండు వేల ఇరవై ఆరు: ఎన్ వీ ఎస్-04 కోసం ఉద్దేశించిన జీ ఎస్ ఎల్ వీ-ఎఫ్ నైన్టీన్ cryogenic engineని Mahendragiriలో 200 seconds పరీక్షించారు.",
+     "ఇది నేల మీద జరిగిన పరీక్ష.",
+     "ఎన్ వీ ఎస్-04 launch తేదీ కాదు."
+    ]
+   },
+   {
+    "text": "ఈసారి NVS-03 తేదీలు మీరే కలపండి. అక్టోబర్ ముప్పైన బయలుదేరింది. నవంబర్ నాలుగు నాటికి అనుకున్న ఎత్తుకు చేరింది. డిసెంబర్ మూడునే PNT సేవలు మొదలయ్యాయి. అందుకే నవంబర్‌లో ఉన్న జాబితానీ డిసెంబర్‌లో ఉన్న జాబితానీ ఒకే లెక్కగా చదవకూడదు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఈసారి ఎన్ వీ ఎస్ జీరో త్రీ తేదీలు మీరే కలపండి.",
+     "అక్టోబర్ ముప్పైన బయలుదేరింది.",
+     "నవంబర్ నాలుగు నాటికి అనుకున్న ఎత్తుకు చేరింది.",
+     "డిసెంబర్ మూడునే పీ ఎన్ టీ సేవలు మొదలయ్యాయి.",
+     "అందుకే నవంబర్‌లో ఉన్న జాబితానీ డిసెంబర్‌లో ఉన్న జాబితానీ ఒకే లెక్కగా చదవకూడదు."
+    ]
+   },
+   {
+    "text": "NavICలో ఎన్ని satellites ఉన్నాయి? మొదట ఏడు స్థానాలు ఉండేలా వ్యవస్థను రూపొందించారు. ఆ తర్వాత పాతవాటి స్థానంలో కొత్తవీ పంపారు. ఎన్ని ప్రయోగాలు చేశారు, స్థానం లెక్కించడానికి ప్రస్తుతం ఎన్ని ఉపయోగపడుతున్నాయి అన్నవి వేర్వేరు ప్రశ్నలు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్లో ఎన్ని satellites ఉన్నాయి?",
+     "మొదట ఏడు స్థానాలు ఉండేలా వ్యవస్థను రూపొందించారు.",
+     "ఆ తర్వాత పాతవాటి స్థానంలో కొత్తవీ పంపారు.",
+     "ఎన్ని ప్రయోగాలు చేశారు, స్థానం లెక్కించడానికి ప్రస్తుతం ఎన్ని ఉపయోగపడుతున్నాయి అన్నవి వేర్వేరు ప్రశ్నలు."
+    ]
+   },
+   {
+    "text": "Design, 7, 3 geostationary, 4 inclined geosynchronous.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Design, 7, 3 geostationary, 4 inclined geosynchronous."
+    ]
+   },
+   {
+    "text": "23 July 2025, 11, 11 launch ప్రయత్నాల్లో 4 PNT, 4 one-way messaging, 1 end-of-life తర్వాత decommissioned. మిగిలిన 2 అనుకున్న orbit చేరలేదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "23 July రెండు వేల ఇరవై ఐదు, 11, 11 launch ప్రయత్నాల్లో 4 పీ ఎన్ టీ, 4 one-way messaging, 1 end-of-life తర్వాత decommissioned.",
+     "మిగిలిన 2 అనుకున్న orbit చేరలేదు."
+    ]
+   },
+   {
+    "text": "13 March 2026, IRNSS-1Fలో atomic clock ఆగింది. One-way messaging కొనసాగింది. PNTకి ఉపయోగపడే satellites నాలుగు నుంచి మూడుకు తగ్గాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "13 March రెండు వేల ఇరవై ఆరు, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1Fలో atomic clock ఆగింది.",
+     "One-way messaging కొనసాగింది.",
+     "పీ ఎన్ టీకి ఉపయోగపడే satellites నాలుగు నుంచి మూడుకు తగ్గాయి."
+    ]
+   },
+   {
+    "text": "3 December 2026, NVS-03 పని మొదలుపెట్టడంతో స్థానం లెక్కించేందుకు PNT signals ఇచ్చే satellites సంఖ్య మళ్లీ నాలుగైంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "3 December రెండు వేల ఇరవై ఆరు, ఎన్ వీ ఎస్ జీరో త్రీ పని మొదలుపెట్టడంతో స్థానం లెక్కించేందుకు పీ ఎన్ టీ signals ఇచ్చే satellites సంఖ్య మళ్లీ నాలుగైంది."
+    ]
+   },
+   {
+    "text": "PNT, 4, IRNSS-1B, IRNSS-1I, NVS-01. వీటికి తోడు 3 December నుంచి NVS-03 కూడా.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "పీ ఎన్ టీ, 4, ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ బీ, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1I, ఎన్ వీ ఎస్-01.",
+     "వీటికి తోడు 3 December నుంచి ఎన్ వీ ఎస్ జీరో త్రీ కూడా."
+    ]
+   },
+   {
+    "text": "Messaging / disaster alerts, 4, IRNSS-1A, IRNSS-1C, IRNSS-1E, IRNSS-1F.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Messaging / disaster alerts, 4, ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1C, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1E, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1F."
+    ]
+   },
+   {
+    "text": "Messaging service (RS), మరో 1, IRNSS-1G.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Messaging service (ఆర్ ఎస్), మరో 1, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1G."
+    ]
+   },
+   {
+    "text": "Not operational, 2, IRNSS-1D, NVS-02.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Not operational, 2, ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ డీ, ఎన్ వీ ఎస్-02."
+    ]
+   },
+   {
+    "text": "Launch unsuccessful, 1, IRNSS-1H.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Launch unsuccessful, 1, ఐ ఆర్ ఎన్ ఎస్ ఎస్-1H."
+    ]
+   },
+   {
+    "text": "ఈ పన్నెండు ప్రయత్నాల్లో IRNSS-1A నుంచి 1I వరకు 9, NVSలో 3. వీటిలో నాలుగు PNT సేవకు, ఐదు సందేశాలకు ఉపయోగపడుతున్నాయి. మరో రెండు పనిచేయడం లేదు. ఒక ప్రయోగం విఫలమైంది. మొత్తం 4 + 5 + 2 + 1 = 12. సందేశాలు పంపే ఐదింటిలో నాలుగు disaster alerts కూడా పంపగలవు. ఇవి Positioning, Navigation and Timing (PNT) సేవలిచ్చే నాలుగింటికీ అదనం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఈ పన్నెండు ప్రయత్నాల్లో ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ నుంచి 1I వరకు 9, ఎన్ వీ ఎస్లో 3.",
+     "వీటిలో నాలుగు పీ ఎన్ టీ సేవకు, ఐదు సందేశాలకు ఉపయోగపడుతున్నాయి.",
+     "మరో రెండు పనిచేయడం లేదు.",
+     "ఒక ప్రయోగం విఫలమైంది.",
+     "మొత్తం 4 + 5 + 2 + 1 = 12.",
+     "సందేశాలు పంపే ఐదింటిలో నాలుగు disaster alerts కూడా పంపగలవు.",
+     "ఇవి Positioning, Navigation and Timing (పీ ఎన్ టీ) సేవలిచ్చే నాలుగింటికీ అదనం."
+    ]
+   },
+   {
+    "text": "ఇక్కడ నాలుగు అనే సంఖ్య రెండుసార్లు వస్తుంది. ఒకటి వ్యవస్థలో PNT సేవ ఇస్తున్న satellites లెక్క. మరొకటి receiver తన స్థానం, clock తేడా లెక్కించడానికి సాధారణంగా కావలసిన signals లెక్క. ఆ నాలుగూ ప్రతి చోటా ఒకేసారి అందుతాయని మొదటి లెక్కతోనే చెప్పలేం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఇక్కడ నాలుగు అనే సంఖ్య రెండుసార్లు వస్తుంది.",
+     "ఒకటి వ్యవస్థలో పీ ఎన్ టీ సేవ ఇస్తున్న satellites లెక్క.",
+     "మరొకటి receiver తన స్థానం, clock తేడా లెక్కించడానికి సాధారణంగా కావలసిన signals లెక్క.",
+     "ఆ నాలుగూ ప్రతి చోటా ఒకేసారి అందుతాయని మొదటి లెక్కతోనే చెప్పలేం."
+    ]
+   },
+   {
+    "text": "Rocket తాను మోసుకెళ్లిన satelliteని సరైన దారిలో వదిలింది. అయినా భూమి మీద ఉన్న receiverకి దాని నుంచి సేవ అందలేదు. NVS-02కి ఇలా ఎందుకు జరిగిందో NVS-03తో పోల్చి చూద్దాం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Rocket తాను మోసుకెళ్లిన satelliteని సరైన దారిలో వదిలింది.",
+     "అయినా భూమి మీద ఉన్న receiverకి దాని నుంచి సేవ అందలేదు.",
+     "ఎన్ వీ ఎస్-02కి ఇలా ఎందుకు జరిగిందో ఎన్ వీ ఎస్ జీరో త్రీతో పోల్చి చూద్దాం."
+    ]
+   },
+   {
+    "text": "Launch, 29 Jan 2025, GSLV-F15 సరైన transfer orbitలో వదిలింది. 30 Oct 2026, GSLV-F18తో పంపారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Launch, 29 జనవరి రెండు వేల ఇరవై ఐదు, జీ ఎస్ ఎల్ వీ-ఎఫ్ ఫిఫ్టీన్ సరైన transfer orbitలో వదిలింది.",
+     "30 అక్టోబర్ రెండు వేల ఇరవై ఆరు, జీ ఎస్ ఎల్ వీ-ఎఫ్ ఎయిటీన్తో పంపారు."
+    ]
+   },
+   {
+    "text": "Orbit raising, Oxidiser valves తెరుచుకోలేదు. Satellite తన engineతో అనుకున్న orbitకి వెళ్లేకపోయింది. 4 Nov 2026 నాటికి equatorతో 29.98° వంపు ఉన్న geosynchronous orbit చేరింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Orbit raising, Oxidiser valves తెరుచుకోలేదు.",
+     "Satellite తన engineతో అనుకున్న orbitకి వెళ్లేకపోయింది.",
+     "4 నవంబర్ రెండు వేల ఇరవై ఆరు నాటికి equatorతో 29.98 degrees  వంపు ఉన్న geosynchronous orbit చేరింది."
+    ]
+   },
+   {
+    "text": "Service, అనుకున్న navigation సేవ మొదలుకాలేదు. కారణాన్ని 25 Feb 2026న వివరించారు. 3 Dec 2026న సేవలు మొదలయ్యాయి. 4 Decన ఈ విషయం ప్రకటించారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Service, అనుకున్న navigation సేవ మొదలుకాలేదు.",
+     "కారణాన్ని 25 ఫిబ్రవరి రెండు వేల ఇరవై ఆరున వివరించారు.",
+     "3 డిసెంబర్ రెండు వేల ఇరవై ఆరున సేవలు మొదలయ్యాయి.",
+     "4 డిసెంబర్న ఈ విషయం ప్రకటించారు."
+    ]
+   },
+   {
+    "text": "NVS-03 సేవలోకి వచ్చినా ఆ signalని చదవగలిగే receiver ఉంటేనే మనకు ఉపయోగం. ముందుగా phoneలో ఏం ఉండాలో చూద్దాం. ఆ తర్వాత వాహనంలోని స్థానం control roomకి ఎలా చేరుతుందో, విమానంలో GPS లెక్కను GAGAN ఎలా మెరుగుపరుస్తుందో చూద్దాం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "ఎన్ వీ ఎస్ జీరో త్రీ సేవలోకి వచ్చినా ఆ signalని చదవగలిగే receiver ఉంటేనే మనకు ఉపయోగం.",
+     "ముందుగా phoneలో ఏం ఉండాలో చూద్దాం.",
+     "ఆ తర్వాత వాహనంలోని స్థానం control roomకి ఎలా చేరుతుందో, విమానంలో జీ పీ ఎస్ లెక్కను గగన్ ఎలా మెరుగుపరుస్తుందో చూద్దాం."
+    ]
+   },
+   {
+    "text": "ఇప్పుడు పన్నెండు, ఏడు, నాలుగు. అసలు design ఏది? ఇప్పటివరకు చేసిన ప్రయత్నాలు ఏవి? 2026 డిసెంబర్ ఇరవై రెండు నాటి పుస్తకం ప్రకారం PNTకి పనిచేసినవి ఎన్ని?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "ఇప్పుడు పన్నెండు, ఏడు, నాలుగు.",
+     "అసలు design ఏది?",
+     "ఇప్పటివరకు చేసిన ప్రయత్నాలు ఏవి?",
+     "రెండు వేల ఇరవై ఆరు డిసెంబర్ ఇరవై రెండు నాటి పుస్తకం ప్రకారం పీ ఎన్ టీకి పనిచేసినవి ఎన్ని?"
+    ]
+   },
+   {
+    "text": "Designలో ఏడు. తొలి ఏడుతో పాటు H, I కలిపి తొమ్మిది. రెండో తరం మూడు కలిపితే పన్నెండు ప్రయోగ ప్రయత్నాలు. వాటిలో PNTకి నాలుగు. 1B, 1I, NVS-01, NVS-03. Messaging చేస్తున్నదాన్ని PNT కింద మళ్లీ కలపకండి. నాలుగు పనిచేస్తున్నాయన్న లెక్కతో ప్రతి చోటా నాలుగూ అందుతాయని కూడా చెప్పలేం.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "Designలో ఏడు.",
+     "తొలి ఏడుతో పాటు H, I కలిపి తొమ్మిది.",
+     "రెండో తరం మూడు కలిపితే పన్నెండు ప్రయోగ ప్రయత్నాలు.",
+     "వాటిలో పీ ఎన్ టీకి నాలుగు.",
+     "వన్ బీ, 1I, ఎన్ వీ ఎస్-01, ఎన్ వీ ఎస్ జీరో త్రీ.",
+     "Messaging చేస్తున్నదాన్ని పీ ఎన్ టీ కింద మళ్లీ కలపకండి.",
+     "నాలుగు పనిచేస్తున్నాయన్న లెక్కతో ప్రతి చోటా నాలుగూ అందుతాయని కూడా చెప్పలేం."
+    ]
+   }
+  ],
+  "words": 766
+ },
+ {
+  "title": "3.4 · The phone, the aircraft and GAGAN",
+  "pages": "92-94",
+  "lines": [
+   {
+    "text": "ఒక ఫోన్‌లో భారతదేశం మ్యాప్ కనిపించింది. ఆ ఫోన్ NavIC వాడిందని మనం ఖచ్చితంగా చెప్పగలమా? మ్యాప్ తెర మీద వేసేది app. కానీ satellite పంపిన ప్రత్యేక frequencyని అందుకుని లెక్క చేయగల receiver, chip కూడా ఉండాలి. ఒకే మ్యాప్ మీద GPS తో వచ్చిన స్థానం కూడా కనిపించొచ్చు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఒక ఫోన్‌లో భారతదేశం మ్యాప్ కనిపించింది.",
+     "ఆ ఫోన్ నావిక్ వాడిందని మనం ఖచ్చితంగా చెప్పగలమా?",
+     "మ్యాప్ తెర మీద వేసేది app.",
+     "కానీ satellite పంపిన ప్రత్యేక frequencyని అందుకుని లెక్క చేయగల receiver, chip కూడా ఉండాలి.",
+     "ఒకే మ్యాప్ మీద జీ పీ ఎస్ తో వచ్చిన స్థానం కూడా కనిపించొచ్చు."
+    ]
+   },
+   {
+    "text": "చేతిలో ఉన్న phone ఒక map చూపిస్తే ఆ స్థానాన్ని GPSతో గుర్తించిందా, NavICతో గుర్తించిందా అని map చూసి చెప్పలేం. ఆ signalని అందుకుని లెక్కలు చేయగల electronic భాగం phoneలో ఉండాలి. ఆ పని చేసే chips సమూహాన్ని chipset అంటారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "చేతిలో ఉన్న phone ఒక map చూపిస్తే ఆ స్థానాన్ని జీ పీ ఎస్తో గుర్తించిందా, నావిక్తో గుర్తించిందా అని map చూసి చెప్పలేం.",
+     "ఆ signalని అందుకుని లెక్కలు చేయగల electronic భాగం phoneలో ఉండాలి.",
+     "ఆ పని చేసే chips సమూహాన్ని chipset అంటారు."
+    ]
+   },
+   {
+    "text": "Qualcomm, Qualcomm Snapdragon mobile chipset platforms లో NavIC ని చేర్చడానికి ISRO ఆ company కి సలహా ఇచ్చింది. దీంతో phone తయారీదారులు NavIC ఉన్న models విడుదల చేయవచ్చు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Qualcomm, Qualcomm Snapdragon mobile chipset platforms లో నావిక్ ని చేర్చడానికి ఇస్రో ఆ company కి సలహా ఇచ్చింది.",
+     "దీంతో phone తయారీదారులు నావిక్ ఉన్న models విడుదల చేయవచ్చు."
+    ]
+   },
+   {
+    "text": "NavIC L1, Qualcomm, ISRO తో కలిసి NavIC L1 signals ని support చేసే chipset platforms ని (mobile, automotive, ఇతర devices కోసం) develop చేసి test చేసింది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్ ఎల్ వన్, Qualcomm, ఇస్రో తో కలిసి నావిక్ ఎల్ వన్ signals ని support చేసే chipset platforms ని (mobile, automotive, ఇతర devices కోసం) develop చేసి test",
+     "చేసింది."
+    ]
+   },
+   {
+    "text": "Made in India chips, NavIC signals ని అందుకుని ప్రాసెస్ చేసే chipsets ని మొదటిసారి ఒక Indian company India లోనే design చేసి తయారు చేయనున్నట్టు 29 September 2023 న ప్రకటించారు. ఆ company Hyderabad కి చెందిన Manjeera Digital Systems. దీనికి కేంద్ర ప్రభుత్వ మద్దతు ఉంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Made in India chips, నావిక్ signals ని అందుకుని ప్రాసెస్ చేసే chipsets ని మొదటిసారి ఒక Indian company India లోనే design చేసి తయారు చేయనున్నట్టు 29 September రెండు",
+     "వేల ఇరవై మూడు న ప్రకటించారు.",
+     "ఆ company Hyderabad కి చెందిన Manjeera Digital Systems.",
+     "దీనికి కేంద్ర ప్రభుత్వ మద్దతు ఉంది."
+    ]
+   },
+   {
+    "text": "Elena Geo Systems, NavIC రంగంలో పనిచేసే Indian private company. NavIC వాడడానికి కావలసిన antenna నుంచి processor, equipment, systems వరకు products తయారు చేస్తుంది. Department of Telecommunications (DoT) scheme కింద ఒక project చేపట్టింది. NavIC సమయాన్ని వాడే timing devices అభివృద్ధి చేయడం దాని లక్ష్యం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Elena Geo Systems, నావిక్ రంగంలో పనిచేసే Indian private company.",
+     "నావిక్ వాడడానికి కావలసిన antenna నుంచి processor, equipment, systems వరకు products తయారు చేస్తుంది.",
+     "Department of Telecommunications (DoT) scheme కింద ఒక project చేపట్టింది.",
+     "నావిక్ సమయాన్ని వాడే timing devices అభివృద్ధి చేయడం దాని లక్ష్యం."
+    ]
+   },
+   {
+    "text": "Phoneలో ఉన్న chipset NavIC signalsని అందుకోగలిగినా, అది వాడగల frequency ఏదో చూడాలి. ప్రత్యేకంగా L1 support ఉందా అనే ప్రశ్నకు chipset వివరాలే సమాధానం ఇస్తాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Phoneలో ఉన్న chipset నావిక్ signalsని అందుకోగలిగినా, అది వాడగల frequency ఏదో చూడాలి.",
+     "ప్రత్యేకంగా ఎల్ వన్ support ఉందా అనే ప్రశ్నకు chipset వివరాలే సమాధానం ఇస్తాయి."
+    ]
+   },
+   {
+    "text": "Movement, Land, air, sea navigation. Vehicle tracking, fleet management.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Movement, Land, air, sea navigation.",
+     "Vehicle tracking, fleet management."
+    ]
+   },
+   {
+    "text": "Location, Mapping, geodetic data collection, disaster management, mobile phones.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Location, Mapping, geodetic data collection, disaster management, mobile phones."
+    ]
+   },
+   {
+    "text": "Time, Position అవసరం లేని పరికరాలకు కూడా precise timing ఉపయోగపడుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Time, Position అవసరం లేని పరికరాలకు కూడా precise timing ఉపయోగపడుతుంది."
+    ]
+   },
+   {
+    "text": "రైలును గమనించడానికి స్థానం కావాలి. Timing పరికరానికి కచ్చితమైన సమయం కావాలి. రెండు పనులకూ ఒకే NavIC వ్యవస్థ నుంచి వచ్చే signals ఉపయోగపడతాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "రైలును గమనించడానికి స్థానం కావాలి.",
+     "Timing పరికరానికి కచ్చితమైన సమయం కావాలి.",
+     "రెండు పనులకూ ఒకే నావిక్ వ్యవస్థ నుంచి వచ్చే signals ఉపయోగపడతాయి."
+    ]
+   },
+   {
+    "text": "రైలు ఎక్కడుందో తెలుసుకోవడానికి దానిలో receiver ఉండాలి. అదే స్థానం control roomకి చేరాలంటే అదనంగా communication link కావాలి. ప్రపంచవ్యాప్తంగా వాడే navigation systemsకి సాధారణ పేరు Global Navigation Satellite System (GNSS).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "రైలు ఎక్కడుందో తెలుసుకోవడానికి దానిలో receiver ఉండాలి.",
+     "అదే స్థానం control roomకి చేరాలంటే అదనంగా communication link కావాలి.",
+     "ప్రపంచవ్యాప్తంగా వాడే navigation systemsకి సాధారణ పేరు Global Navigation Satellite System (జీ ఎన్ ఎస్ ఎస్)."
+    ]
+   },
+   {
+    "text": "Which vehicles use NavIC? Vehicle tracking పరికరం ఉందనే వివరంతోనే అది ఏ navigation system వాడుతోందో తెలియదు. అన్ని tracking పరికరాల లెక్కను NavIC receivers లెక్కగా తీసుకోకూడదు. Commercial vehiclesలో NavIC ఆధారిత trackersకి ప్రమాణం AIS-140.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Which vehicles use నావిక్?",
+     "Vehicle tracking పరికరం ఉందనే వివరంతోనే అది ఏ navigation system వాడుతోందో తెలియదు.",
+     "అన్ని tracking పరికరాల లెక్కను నావిక్ receivers లెక్కగా తీసుకోకూడదు.",
+     "Commercial vehiclesలో నావిక్ ఆధారిత trackersకి ప్రమాణం AIS-140."
+    ]
+   },
+   {
+    "text": "International Maritime Organization (IMO) లోని Maritime Safety Committee తన 102వ session లో IRNSS ని World-Wide Radio Navigation System లో భాగంగా గుర్తించేందుకు ఆమోదించింది. ఈ గుర్తింపు Indian Ocean Region కోసం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "International Maritime Organization (IMO) లోని Maritime Safety Committee తన 102వ session లో ఐ ఆర్ ఎన్ ఎస్ ఎస్ ని World-Wide Radio Navigation System లో భాగంగా",
+     "గుర్తించేందుకు ఆమోదించింది.",
+     "ఈ గుర్తింపు Indian Ocean Region కోసం."
+    ]
+   },
+   {
+    "text": "Indian Oceanలో ఈ గుర్తింపు వర్తించే ప్రాంతపు హద్దులు 5° S నుంచి 50° N వరకు, 55° E నుంచి 110° E వరకు ఉన్నాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Indian Oceanలో ఈ గుర్తింపు వర్తించే ప్రాంతపు హద్దులు 5 degrees  S నుంచి 50 degrees  N వరకు, 55 degrees  E నుంచి 110 degrees  E వరకు ఉన్నాయి."
+    ]
+   },
+   {
+    "text": "అంతర్జాతీయ గుర్తింపు వచ్చినా NavIC service area ప్రపంచమంతటికీ విస్తరించినట్లు కాదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "అంతర్జాతీయ గుర్తింపు వచ్చినా నావిక్ service area ప్రపంచమంతటికీ విస్తరించినట్లు కాదు."
+    ]
+   },
+   {
+    "text": "ఇప్పటిదాకా నా స్థానం ఎక్కడ అన్నది ప్రశ్న. విమానం runway వైపు వస్తున్నప్పుడు pilot కి ఇంకో ప్రశ్న ఉంది. ఈ క్షణం నా స్థానం గురించి వస్తున్న లెక్కని నమ్మొచ్చా? ఒకసారి తేడా ఎక్కువైతే వెంటనే హెచ్చరిక అందాలి. ఆ నమ్మకాన్ని గురించి సమాచారం ఇచ్చే సామర్థ్యం integrity.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఇప్పటిదాకా నా స్థానం ఎక్కడ అన్నది ప్రశ్న.",
+     "విమానం runway వైపు వస్తున్నప్పుడు pilot కి ఇంకో ప్రశ్న ఉంది.",
+     "ఈ క్షణం నా స్థానం గురించి వస్తున్న లెక్కని నమ్మొచ్చా?",
+     "ఒకసారి తేడా ఎక్కువైతే వెంటనే హెచ్చరిక అందాలి.",
+     "ఆ నమ్మకాన్ని గురించి సమాచారం ఇచ్చే సామర్థ్యం integrity."
+    ]
+   },
+   {
+    "text": "వేరే ప్రదేశాల నుంచి మన పాత గడియారానికి సరైన సమయం చెప్పి సరిచేశారనుకోండి. గడియారం చూపేది సమయమే. దానికి బయట నుంచి అదనపు సాయం వచ్చింది. అలాగే GAGAN, GPS సమాచారానికి corrections, integrity సమాచారం జోడిస్తుంది. దీన్నే augmentation అంటాం.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "వేరే ప్రదేశాల నుంచి మన పాత గడియారానికి సరైన సమయం చెప్పి సరిచేశారనుకోండి.",
+     "గడియారం చూపేది సమయమే.",
+     "దానికి బయట నుంచి అదనపు సాయం వచ్చింది.",
+     "అలాగే గగన్, జీ పీ ఎస్ సమాచారానికి corrections, integrity సమాచారం జోడిస్తుంది.",
+     "దీన్నే augmentation అంటాం."
+    ]
+   },
+   {
+    "text": "రైలు ఎక్కడుందో control roomకి తెలిస్తే దాని ప్రయాణాన్ని గమనించవచ్చు. Runwayకి దగ్గరగా వస్తున్న pilotకి మరో అవసరం ఉంది. Receiver చూపిస్తున్న స్థానాన్ని ఆ క్షణంలో నమ్మవచ్చో లేదో కూడా తెలియాలి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "రైలు ఎక్కడుందో control roomకి తెలిస్తే దాని ప్రయాణాన్ని గమనించవచ్చు.",
+     "Runwayకి దగ్గరగా వస్తున్న pilotకి మరో అవసరం ఉంది.",
+     "Receiver చూపిస్తున్న స్థానాన్ని ఆ క్షణంలో నమ్మవచ్చో లేదో కూడా తెలియాలి."
+    ]
+   },
+   {
+    "text": "Runwayకి దగ్గరగా వస్తున్న విమానానికి తాను ఎక్కడుందో తెలియాలి. ఒకవేళ ఆ లెక్క నమ్మదగినది కాకపోతే వెంటనే ఆ విషయం కూడా తెలియాలి. ఇలా హెచ్చరించగల సామర్థ్యాన్ని integrity అంటారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Runwayకి దగ్గరగా వస్తున్న విమానానికి తాను ఎక్కడుందో తెలియాలి.",
+     "ఒకవేళ ఆ లెక్క నమ్మదగినది కాకపోతే వెంటనే ఆ విషయం కూడా తెలియాలి.",
+     "ఇలా హెచ్చరించగల సామర్థ్యాన్ని integrity అంటారు."
+    ]
+   },
+   {
+    "text": "GPSకి corrections, హెచ్చరికలు జోడించి satellite ద్వారా అందించే వ్యవస్థను Satellite Based Augmentation System (SBAS) అంటారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "జీ పీ ఎస్కి corrections, హెచ్చరికలు జోడించి satellite ద్వారా అందించే వ్యవస్థను Satellite Based Augmentation System (ఎస్ బీ ఏ ఎస్) అంటారు."
+    ]
+   },
+   {
+    "text": "GPS Aided Geo Augmented Navigation (GAGAN) అనేది India కి చెందిన SBAS. USA (WAAS), Europe (EGNOS), Japan (MSAS) తర్వాత SBAS ఉన్న నాలుగోది India. Equatorial ప్రాంతానికి certify అయిన తొలి SBAS కూడా GAGAN. ISRO, Airports Authority of India (AAI) కలిసి Indian airspace కోసం దీన్ని ఏర్పాటు చేశాయి. మార్గంలో ప్రయాణించే en-route దశ నుంచి runway వైపు వచ్చే approach దశ వరకు ఉపయోగపడుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "జీ పీ ఎస్ Aided Geo Augmented Navigation (గగన్) అనేది India కి చెందిన ఎస్ బీ ఏ ఎస్.",
+     "యూ ఎస్ ఏ (WAAS), Europe (EGNOS), Japan (MSAS) తర్వాత ఎస్ బీ ఏ ఎస్ ఉన్న నాలుగోది India.",
+     "Equatorial ప్రాంతానికి certify అయిన తొలి ఎస్ బీ ఏ ఎస్ కూడా గగన్.",
+     "ఇస్రో, Airports Authority of India (ఏ ఏ ఐ) కలిసి Indian airspace కోసం దీన్ని ఏర్పాటు చేశాయి.",
+     "మార్గంలో ప్రయాణించే en-route దశ నుంచి runway వైపు వచ్చే approach దశ వరకు ఉపయోగపడుతుంది."
+    ]
+   },
+   {
+    "text": "GPS signalsతో receiver స్థానాన్ని లెక్కిస్తుంది. ఆ లెక్కను సరిచేయడానికి corrections, ఆ సమాచారాన్ని నమ్మవచ్చో లేదో తెలియజేసే integrity సమాచారం GAGAN నుంచి వస్తాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "జీ పీ ఎస్ signalsతో receiver స్థానాన్ని లెక్కిస్తుంది.",
+     "ఆ లెక్కను సరిచేయడానికి corrections, ఆ సమాచారాన్ని నమ్మవచ్చో లేదో తెలియజేసే integrity సమాచారం గగన్ నుంచి వస్తాయి."
+    ]
+   },
+   {
+    "text": "GAGAN payloads. GSAT-8, GSAT-10, GSAT-15 మీద అమర్చారు. GSAT-10ని 29 September 2012న Kourou నుంచి Ariane-5 rocket ప్రయోగించింది. 22 December 2026 నాటికి GSAT-8 “Not Operational”. GSAT-10, GSAT-15 “Operational”.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "గగన్ payloads.",
+     "జీ శాట్-8, జీ శాట్-10, జీ శాట్-15 మీద అమర్చారు.",
+     "జీ శాట్-10ని 29 September రెండు వేల పన్నెండున Kourou నుంచి ఏరియాన్-5 rocket ప్రయోగించింది.",
+     "22 December రెండు వేల ఇరవై ఆరు నాటికి జీ శాట్-8 “Not Operational”.",
+     "జీ శాట్-10, జీ శాట్-15 “Operational”."
+    ]
+   },
+   {
+    "text": "DGCA రెండు వేల పదమూడులో విమానం మార్గంలో ఉన్నప్పుడు ఉపయోగించే సేవకి certification ఇచ్చింది. రెండు వేల పదిహేనులో దిగడానికి దగ్గరపడుతున్నప్పుడు ఎత్తు విషయంలోనూ guidance ఇచ్చే సేవకి certification ఇచ్చింది. ఇక ఒక airportలో ఆ విధానాన్ని వాడాలంటే అక్కడి పరిస్థితులకు తగ్గట్టు విడిగా పరిశీలించాలి. రాజస్థాన్‌లోని Kishangarh దగ్గర రెండు వేల ఇరవై రెండులో జరిగిన trialని అలా చూడండి.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "డీ జీ సీ ఏ రెండు వేల పదమూడులో విమానం మార్గంలో ఉన్నప్పుడు ఉపయోగించే సేవకి certification ఇచ్చింది.",
+     "రెండు వేల పదిహేనులో దిగడానికి దగ్గరపడుతున్నప్పుడు ఎత్తు విషయంలోనూ guidance ఇచ్చే సేవకి certification ఇచ్చింది.",
+     "ఇక ఒక airportలో ఆ విధానాన్ని వాడాలంటే అక్కడి పరిస్థితులకు తగ్గట్టు విడిగా పరిశీలించాలి.",
+     "రాజస్థాన్‌లోని Kishangarh దగ్గర రెండు వేల ఇరవై రెండులో జరిగిన trialని అలా చూడండి."
+    ]
+   },
+   {
+    "text": "విమానం runwayకి ఎదురుగా సరైన దారిలో ఉన్నా మరీ ఎత్తులో ఉండవచ్చు. దిగుతూ వస్తున్నప్పుడు ఏ దశలో ఎంత ఎత్తులో ఉండాలో చూపేది vertical guidance. ఒక సేవకు ఇచ్చే ఆమోదం certification. ఆ పద్ధతిని విమానంతో పరీక్షించడం flight trial.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "విమానం runwayకి ఎదురుగా సరైన దారిలో ఉన్నా మరీ ఎత్తులో ఉండవచ్చు.",
+     "దిగుతూ వస్తున్నప్పుడు ఏ దశలో ఎంత ఎత్తులో ఉండాలో చూపేది vertical guidance.",
+     "ఒక సేవకు ఇచ్చే ఆమోదం certification.",
+     "ఆ పద్ధతిని విమానంతో పరీక్షించడం flight trial."
+    ]
+   },
+   {
+    "text": "Localizer Performance with Vertical Guidance (LPV)లో runwayకి అనుగుణంగా ఎటు వెళ్లాలో, ఎత్తు ఎలా తగ్గించాలో విమానానికి మార్గదర్శనం అందుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Localizer Performance with Vertical Guidance (LPV)లో runwayకి అనుగుణంగా ఎటు వెళ్లాలో, ఎత్తు ఎలా తగ్గించాలో విమానానికి మార్గదర్శనం అందుతుంది."
+    ]
+   },
+   {
+    "text": "30 December 2013, Certification. Directorate General of Civil Aviation (DGCA) GAGAN ని en-route సేవలకి certify చేసింది. ఈ స్థాయి పేరు RNP 0.1. RNP అంటే Required Navigation Performance. ప్రయాణ సమయంలో కనీసం 95 శాతం పాటు విమానం అనుకున్న మార్గానికి 0.1 nautical mile లోపలే ఉండాలని దీని అర్థం.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "30 December రెండు వేల పదమూడు, Certification.",
+     "Directorate General of Civil Aviation (డీ జీ సీ ఏ) గగన్ ని en-route సేవలకి certify చేసింది.",
+     "ఈ స్థాయి పేరు RNP 0.1.",
+     "RNP అంటే Required Navigation Performance.",
+     "ప్రయాణ సమయంలో కనీసం 95 శాతం పాటు విమానం అనుకున్న మార్గానికి 0.1 nautical mile లోపలే ఉండాలని దీని అర్థం."
+    ]
+   },
+   {
+    "text": "21 April 2015, Certification. DGCA, GAGAN ని APV-1 (Approach with Vertical Guidance) సేవలకి certify చేసింది. Approach సేవ GAGAN service volume లోని అర్హత ఉన్న airports కి వర్తిస్తుంది. Certification ఒక్కటే ప్రతి Indian airport లో ఈ సేవ ఉందని చెప్పదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "21 April రెండు వేల పదిహేను, Certification.",
+     "డీ జీ సీ ఏ, గగన్ ని APV-1 (Approach with Vertical Guidance) సేవలకి certify చేసింది.",
+     "Approach సేవ గగన్ service volume లోని అర్హత ఉన్న airports కి వర్తిస్తుంది.",
+     "Certification ఒక్కటే ప్రతి Indian airport లో ఈ సేవ ఉందని చెప్పదు."
+    ]
+   },
+   {
+    "text": "2015 నుంచి, Service. GAGAN పూర్తిగా operational (1 July 2026 నాటికి).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "రెండు వేల పదిహేను నుంచి, Service.",
+     "గగన్ పూర్తిగా operational (1 July రెండు వేల ఇరవై ఆరు నాటికి)."
+    ]
+   },
+   {
+    "text": "28 April 2022, Initial trials. AAI Kishangarh airport (Rajasthan) లో GAGAN LPV approach initial flight trials నిర్వహించింది. IndiGo ATR aircraft 250 ft LPV minima తో approach ఎగిరింది. ఇలా చేసిన Asia-Pacific region లో తొలి దేశం India అని ఆ రోజు పేర్కొన్నారు. DGCA final approval తర్వాతే ఈ procedure commercial flights కి అందుబాటులోకి వస్తుందని ఆ రోజు స్పష్టం చేశారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "28 April రెండు వేల ఇరవై రెండు, Initial trials.",
+     "ఏ ఏ ఐ Kishangarh airport (Rajasthan) లో గగన్ LPV approach initial flight trials నిర్వహించింది.",
+     "IndiGo ATR aircraft 250 ft LPV minima తో approach ఎగిరింది.",
+     "ఇలా చేసిన Asia-Pacific region లో తొలి దేశం India అని ఆ రోజు పేర్కొన్నారు.",
+     "డీ జీ సీ ఏ final approval తర్వాతే ఈ procedure commercial flights కి అందుబాటులోకి వస్తుందని ఆ రోజు స్పష్టం చేశారు."
+    ]
+   },
+   {
+    "text": "June 2026, Jet approach. DGCA, GAGAN తో commercial jet aircraft మీద India తొలి satellite-based landing system approach నిర్వహించింది (1 July 2026 నాటి వివరణ). ఇది ఒక approach. అన్ని airports లో routine సేవ మొదలైందని కాదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "June రెండు వేల ఇరవై ఆరు, Jet approach.",
+     "డీ జీ సీ ఏ, గగన్ తో commercial jet aircraft మీద India తొలి satellite-based landing system approach నిర్వహించింది (1 July రెండు వేల ఇరవై ఆరు నాటి వివరణ).",
+     "ఇది ఒక approach.",
+     "అన్ని airports లో routine సేవ మొదలైందని కాదు."
+    ]
+   },
+   {
+    "text": "2015లో ఒక సేవకు certification వచ్చింది. 2022లో ఒక procedureని పరీక్షించారు. 2026లో commercial jetతో మరో మైలురాయి చేరారు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "రెండు వేల పదిహేనులో ఒక సేవకు certification వచ్చింది.",
+     "రెండు వేల ఇరవై రెండులో ఒక procedureని పరీక్షించారు.",
+     "రెండు వేల ఇరవై ఆరులో commercial jetతో మరో మైలురాయి చేరారు."
+    ]
+   },
+   {
+    "text": "NavIC సొంత signalsతో స్థానం లెక్కించడానికి అవసరమైన సమాచారం ఇస్తుంది. GAGAN అందించే అదనపు సమాచారంతో GPS లెక్కను సరిచేసుకోవచ్చు. ఈ వివరాల్లో ఒకే వరుసలో ఉన్నవి ఆ ప్రాంతానికి చెందిన రెండు వ్యవస్థలు. కుడివైపు వ్యవస్థ ఎడమవైపు దానికే corrections ఇస్తుందని అర్థం కాదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్ సొంత signalsతో స్థానం లెక్కించడానికి అవసరమైన సమాచారం ఇస్తుంది.",
+     "గగన్ అందించే అదనపు సమాచారంతో జీ పీ ఎస్ లెక్కను సరిచేసుకోవచ్చు.",
+     "ఈ వివరాల్లో ఒకే వరుసలో ఉన్నవి ఆ ప్రాంతానికి చెందిన రెండు వ్యవస్థలు.",
+     "కుడివైపు వ్యవస్థ ఎడమవైపు దానికే corrections ఇస్తుందని అర్థం కాదు."
+    ]
+   },
+   {
+    "text": "United States, GPS. Wide Area Augmentation System (WAAS).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "United States, జీ పీ ఎస్.",
+     "Wide Area Augmentation System (WAAS)."
+    ]
+   },
+   {
+    "text": "Europe, Galileo. European Geostationary Navigation Overlay Service (EGNOS).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Europe, Galileo.",
+     "European Geostationary Navigation Overlay Service (EGNOS)."
+    ]
+   },
+   {
+    "text": "Japan, QZSS. MTSAT Satellite Augmentation System (MSAS).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Japan, క్యూ జెడ్ ఎస్ ఎస్.",
+     "MTSAT Satellite Augmentation System (MSAS)."
+    ]
+   },
+   {
+    "text": "India, NavIC. GPS Aided Geo Augmented Navigation (GAGAN).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "India, నావిక్.",
+     "జీ పీ ఎస్ Aided Geo Augmented Navigation (గగన్)."
+    ]
+   },
+   {
+    "text": "India కి చెందిన రెండు పేర్లు NavIC, GAGAN. GAGAN అనేది NavIC signal నే సరిచేసే వ్యవస్థ అని చెప్పొచ్చా?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "India కి చెందిన రెండు పేర్లు నావిక్, గగన్.",
+     "గగన్ అనేది నావిక్ signal నే సరిచేసే వ్యవస్థ అని చెప్పొచ్చా?"
+    ]
+   },
+   {
+    "text": "ఇక్కడ GAGAN సాయం చేసేది GPSకి. NavIC సొంత regional navigation system. ఒక approach కి certification రావడం, ఒక airport లో trial జరగడం, ప్రతి airport లో రోజూ ఆ సేవ ఉండటం కూడా మూడు వేర్వేరు విషయాలు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "ఇక్కడ గగన్ సాయం చేసేది జీ పీ ఎస్కి.",
+     "నావిక్ సొంత regional navigation system.",
+     "ఒక approach కి certification రావడం, ఒక airport లో trial జరగడం, ప్రతి airport లో రోజూ ఆ సేవ ఉండటం కూడా మూడు వేర్వేరు విషయాలు."
+    ]
+   }
+  ],
+  "words": 994
+ },
+ {
+  "title": "3.4 · Three signals on a fishing boat",
+  "pages": "95-96",
+  "lines": [
+   {
+    "text": "పడవలో ఉన్న జాలరి మనకి మూడు విషయాలు చెప్పారు. తుపాను హెచ్చరిక అందింది. చేపలు దొరికే అవకాశమున్న ప్రాంతం గురించి సమాచారం వచ్చింది. కాసేపటి తర్వాత పడవకి ఇబ్బంది వచ్చి తానే సహాయం అడిగారు. ఈ మూడు సందర్భాల్లో మొదట signal ఎవరి నుంచి ఎవరి వైపు వెళ్లిందో చూడండి.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "పడవలో ఉన్న జాలరి మనకి మూడు విషయాలు చెప్పారు.",
+     "తుపాను హెచ్చరిక అందింది.",
+     "చేపలు దొరికే అవకాశమున్న ప్రాంతం గురించి సమాచారం వచ్చింది.",
+     "కాసేపటి తర్వాత పడవకి ఇబ్బంది వచ్చి తానే సహాయం అడిగారు.",
+     "ఈ మూడు సందర్భాల్లో మొదట signal ఎవరి నుంచి ఎవరి వైపు వెళ్లిందో చూడండి."
+    ]
+   },
+   {
+    "text": "GEMINI (9 October 2019), Gagan Enabled Mariner's Instrument for Navigation and Information. Indian National Centre for Ocean Information Services (INCOIS), Hyderabad, AAI తో కలిసి తయారు చేసిన తక్కువ ఖర్చు device. Government దీన్ని 9 October 2019 న విడుదల చేసింది. Fishermen కి Potential Fishing Zone (PFZ) సమాచారం, ocean state forecasts, disaster warnings ని GAGAN payload ఉన్న satellites ద్వారా అందిస్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "GEMINI (9 October రెండు వేల పంతొమ్మిది), Gagan Enabled Mariner's Instrument for Navigation and Information.",
+     "Indian National Centre for Ocean Information Services (INCOIS), Hyderabad, ఏ ఏ ఐ తో కలిసి తయారు చేసిన తక్కువ ఖర్చు device.",
+     "Government దీన్ని 9 October రెండు వేల పంతొమ్మిది న విడుదల చేసింది.",
+     "Fishermen కి Potential Fishing Zone (PFZ) సమాచారం, ocean state forecasts, disaster warnings ని గగన్ payload ఉన్న satellites ద్వారా అందిస్తుంది."
+    ]
+   },
+   {
+    "text": "Railways, National Remote Sensing Centre (NRSC), Indian Railways కలిసి GAGAN ఆధారిత applications మీద experiments (pilot) చేశాయి. Unmanned level crossings దగ్గర drivers కి హెచ్చరిక, GPS-GAGAN తో trains tracking (pilot).",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Railways, National Remote Sensing Centre (ఎన్ ఆర్ ఎస్ సీ), Indian Railways కలిసి గగన్ ఆధారిత applications మీద experiments (pilot) చేశాయి.",
+     "Unmanned level crossings దగ్గర drivers కి హెచ్చరిక, జీ పీ ఎస్-గగన్ తో trains tracking (pilot)."
+    ]
+   },
+   {
+    "text": "చేపలు దొరికే అవకాశం ఉన్న ప్రాంతం గురించి పడవకు సమాచారం రావాలి. అక్కడికి వెళ్లాలంటే ముందుగా పడవ తన స్థానాన్ని NavICతో లెక్కించుకోవచ్చు. ప్రమాదం జరిగితే మాత్రం సమాచారం పడవ నుంచి బయటకు వెళ్లాలి. ప్రతి సందర్భంలోనూ signal ఎటు వెళ్తుందో గమనించండి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "చేపలు దొరికే అవకాశం ఉన్న ప్రాంతం గురించి పడవకు సమాచారం రావాలి.",
+     "అక్కడికి వెళ్లాలంటే ముందుగా పడవ తన స్థానాన్ని నావిక్తో లెక్కించుకోవచ్చు.",
+     "ప్రమాదం జరిగితే మాత్రం సమాచారం పడవ నుంచి బయటకు వెళ్లాలి.",
+     "ప్రతి సందర్భంలోనూ signal ఎటు వెళ్తుందో గమనించండి."
+    ]
+   },
+   {
+    "text": "NavIC, one way, IRNSS-1A ద్వారా cyclones, tsunamis, ఎత్తైన అలల గురించి పడవలకు warnings పంపుతారు. తీరం నుంచి సాధారణ communication అందని చోట్ల ఇవి ఉపయోగపడతాయి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్, one way, ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ ద్వారా cyclones, tsunamis, ఎత్తైన అలల గురించి పడవలకు warnings పంపుతారు.",
+     "తీరం నుంచి సాధారణ communication అందని చోట్ల ఇవి ఉపయోగపడతాయి."
+    ]
+   },
+   {
+    "text": "NavIC link, limit, ఈ linkలో పడవకు warning అందుతుంది. పడవ తన స్థానాన్ని rescue బృందానికి పంపడానికి వేరే link కావాలి.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్ link, limit, ఈ linkలో పడవకు warning అందుతుంది.",
+     "పడవ తన స్థానాన్ని rescue బృందానికి పంపడానికి వేరే link కావాలి."
+    ]
+   },
+   {
+    "text": "Distress Alert Transmitter (DAT), ప్రమాదంలో ఉన్న పడవ నుంచి సహాయం కోరడానికి ISRO ఈ పరికరాన్ని రూపొందించింది. రెండో తరం DAT-SG networkని Indian Coast Guard 15 January 2024 నుంచి వాడుతోంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "Distress Alert Transmitter (DAT), ప్రమాదంలో ఉన్న పడవ నుంచి సహాయం కోరడానికి ఇస్రో ఈ పరికరాన్ని రూపొందించింది.",
+     "రెండో తరం DAT-SG networkని Indian Coast Guard 15 January రెండు వేల ఇరవై నాలుగు నుంచి వాడుతోంది."
+    ]
+   },
+   {
+    "text": "పడవలోని DAT-SG పంపిన alertని INSAT లేదా GSATలోని Data Relay Transponder భూమికి చేరవేస్తుంది. అది Bengaluruలోని ISTRAC కేంద్రంలో ఉన్న INMCC hubకి చేరుతుంది. Sagarmitra mapలో పడవ ఎక్కడుందో తెలుస్తుంది. Alert అందినట్లు పడవకు తిరిగి వచ్చే acknowledgementని NavIC పంపుతుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "పడవలోని DAT-SG పంపిన alertని ఇన్ శాట్ లేదా జీ శాట్లోని Data Relay Transponder భూమికి చేరవేస్తుంది.",
+     "అది Bengaluruలోని ఇస్ట్రాక్ కేంద్రంలో ఉన్న INMCC hubకి చేరుతుంది.",
+     "Sagarmitra mapలో పడవ ఎక్కడుందో తెలుస్తుంది.",
+     "Alert అందినట్లు పడవకు తిరిగి వచ్చే acknowledgementని నావిక్ పంపుతుంది."
+    ]
+   },
+   {
+    "text": "NavIC, Satellite నుంచి పడవకు. 22 Dec 2026 నాటికి IRNSS-1A, 1C, 1E, 1F ద్వారా messaging, disaster alerts.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "నావిక్, Satellite నుంచి పడవకు.",
+     "22 డిసెంబర్ రెండు వేల ఇరవై ఆరు నాటికి ఐ ఆర్ ఎన్ ఎస్ ఎస్-వన్ ఏ, 1C, 1E, 1F ద్వారా messaging, disaster alerts."
+    ]
+   },
+   {
+    "text": "GEMINI, GAGAN, Satellite నుంచి పడవకు. Potential Fishing Zone (PFZ), ocean state forecasts, disaster warnings. GSAT-8, 10, 15లో GSAT-8 ఇప్పుడు పనిచేయడం లేదు.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "GEMINI, గగన్, Satellite నుంచి పడవకు.",
+     "Potential Fishing Zone (PFZ), ocean state forecasts, disaster warnings.",
+     "జీ శాట్-8, 10, 15లో జీ శాట్-8 ఇప్పుడు పనిచేయడం లేదు."
+    ]
+   },
+   {
+    "text": "COSPAS-SARSAT beacon, పడవ నుంచి satelliteకి. Beacon పంపిన signal ground terminal (LUT)కి, అక్కడి నుంచి Bengaluruలోని INMCCకి చేరుతుంది. తర్వాత rescue బృందాలకు సమాచారం వెళ్తుంది.",
+    "ask": false,
+    "detail": true,
+    "parts": [
+     "కాస్పాస్-సార్ శాట్ beacon, పడవ నుంచి satelliteకి.",
+     "Beacon పంపిన signal ground terminal (LUT)కి, అక్కడి నుంచి Bengaluruలోని INMCCకి చేరుతుంది.",
+     "తర్వాత rescue బృందాలకు సమాచారం వెళ్తుంది."
+    ]
+   },
+   {
+    "text": "బొమ్మలో పై వరుసలో మూడు రకాల satellites ఉన్నాయి అనుకోండి. కింద మన పడవ ఉంది. మొదటి దారిలో NavIC నుంచి జాలరికి హెచ్చరిక వస్తుంది. రెండో దారిలో GAGAN ద్వారా GEMINI పరికరానికి fishing zone సమాచారం వస్తుంది. ఈ రెండు బాణాలూ పై నుంచి కిందికే.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "బొమ్మలో పై వరుసలో మూడు రకాల satellites ఉన్నాయి అనుకోండి.",
+     "కింద మన పడవ ఉంది.",
+     "మొదటి దారిలో నావిక్ నుంచి జాలరికి హెచ్చరిక వస్తుంది.",
+     "రెండో దారిలో గగన్ ద్వారా GEMINI పరికరానికి fishing zone సమాచారం వస్తుంది.",
+     "ఈ రెండు బాణాలూ పై నుంచి కిందికే."
+    ]
+   },
+   {
+    "text": "మూడో సందర్భంలో మాత్రం పడవ మీద beacon ఆన్ చేస్తారు. మొదటి బాణం కింద నుంచి పైకి. ఆ తర్వాత satellite నుంచి ground terminal కి, అక్కడి నుంచి rescue వ్యవస్థకి. ఒకవేళ DAT-SG alert పంపినట్టు చెబితే దాన్ని అందుకున్నామనే acknowledgement తిరిగి NavIC ద్వారా రావచ్చు. సహాయం కోరిన signal వేరు, అది అందిందని చెప్పే జవాబు వేరు.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "మూడో సందర్భంలో మాత్రం పడవ మీద beacon ఆన్ చేస్తారు.",
+     "మొదటి బాణం కింద నుంచి పైకి.",
+     "ఆ తర్వాత satellite నుంచి ground terminal కి, అక్కడి నుంచి rescue వ్యవస్థకి.",
+     "ఒకవేళ DAT-SG alert పంపినట్టు చెబితే దాన్ని అందుకున్నామనే acknowledgement తిరిగి నావిక్ ద్వారా రావచ్చు.",
+     "సహాయం కోరిన signal వేరు, అది అందిందని చెప్పే జవాబు వేరు."
+    ]
+   },
+   {
+    "text": "GEMINI పరికరానికి చేపలు దొరికే అవకాశం ఉన్న ప్రాంతం గురించి సమాచారం వచ్చింది. అది NavIC పరికరమా? అది స్వయంగా చేపల్ని లెక్క పెట్టిందా?",
+    "ask": true,
+    "detail": false,
+    "parts": [
+     "GEMINI పరికరానికి చేపలు దొరికే అవకాశం ఉన్న ప్రాంతం గురించి సమాచారం వచ్చింది.",
+     "అది నావిక్ పరికరమా?",
+     "అది స్వయంగా చేపల్ని లెక్క పెట్టిందా?"
+    ]
+   },
+   {
+    "text": "GEMINIకి ఆధారం GAGAN. దానికి సలహా అందుతుంది. చేపలను అది లెక్కించదు. మరి సముద్రంలో ఏ ప్రాంతాన్ని సూచించాలో మొదట ఎలా అంచనా వేశారు? దానికి మనం నీటి రంగు, ఉష్ణోగ్రతల గురించి తెలుసుకోవాలి. అక్కడి నుంచే remote sensing మొదలవుతుంది.",
+    "ask": false,
+    "detail": false,
+    "parts": [
+     "GEMINIకి ఆధారం గగన్.",
+     "దానికి సలహా అందుతుంది.",
+     "చేపలను అది లెక్కించదు.",
+     "మరి సముద్రంలో ఏ ప్రాంతాన్ని సూచించాలో మొదట ఎలా అంచనా వేశారు?",
+     "దానికి మనం నీటి రంగు, ఉష్ణోగ్రతల గురించి తెలుసుకోవాలి.",
+     "అక్కడి నుంచే remote sensing మొదలవుతుంది."
+    ]
+   }
+  ],
+  "words": 434
+ }
+]
