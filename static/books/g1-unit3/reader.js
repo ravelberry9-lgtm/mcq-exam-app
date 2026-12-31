@@ -1,12 +1,18 @@
 // Unit 3 opens over the current page so the lesson and its audio stay mounted.
 (() => {
   'use strict';
-  const pdf = '/static/books/g1-unit3/G1P_Unit3_Main_Final_1.pdf';
-  const pageCount = 196;
+  const root = '/static/books/g1-unit3/';
+  const volumes = {
+    book: ['G1P_Unit3_Main_Final_1.pdf', 196, 'Textbook'],
+    paper: ['practice/U3_1025_Questions.pdf', 148, 'Questions'],
+    key: ['practice/U3_1025_Answers_and_Explanations.pdf', 64, 'Answer key']
+  };
+  let volume, pdf, pageCount;
+  const pages = [];
   const reader = document.createElement('dialog');
   reader.id = 'unit3Reader';
   reader.lang = 'en';
-  reader.setAttribute('aria-label', 'Unit 3 original textbook');
+  reader.setAttribute('aria-label', 'Unit 3 PDF reader');
   reader.innerHTML = `
     <style>
       html.unit3Open,html.unit3Open body{overflow:hidden}
@@ -38,11 +44,11 @@
     <div class="bookBar">
       <button type="button" data-back autofocus><span aria-hidden="true">←</span> Back</button>
       <strong>Unit 3 · Textbook</strong>
-      <a href="${pdf}" download="G1P_Unit3_Main_Final_1.pdf">Save PDF</a>
+      <a data-save download>Save PDF</a>
     </div>
     <div class="pageBar">
       <button type="button" data-prev aria-label="Previous page">‹</button>
-      <label><input type="text" aria-label="Page number" inputmode="numeric" maxlength="3" enterkeyhint="go" value="1"> / ${pageCount}</label>
+      <label><input type="text" aria-label="Page number" inputmode="numeric" maxlength="3" enterkeyhint="go" value="1"> / <span data-count></span></label>
       <button type="button" data-next aria-label="Next page">›</button>
       <button type="button" data-out aria-label="Zoom out">−</button>
       <button type="button" data-in aria-label="Zoom in">+</button>
@@ -53,14 +59,27 @@
   const get = s => reader.querySelector(s);
   const viewport = get('.paperScroll'), sheets = get('.sheets'), field = get('input');
   const status = get('[data-status]');
-  const pages = Array.from({length:pageCount}, (_, i) => {
+  function choose(name) {
+    volume = name;
+    const [file, count, title] = volumes[name];
+    pdf = root + file;
+    pageCount = count;
+    get('[data-save]').href = pdf;
+    get('[data-save]').download = file.split('/').pop();
+    get('[data-count]').textContent = count;
+    get('.bookBar strong').textContent = 'Unit 3 · ' + title;
+    reader.setAttribute('aria-label', 'Unit 3 ' + title);
+    sheets.replaceChildren();
+    pages.length = 0;
+    for (let i=0;i<count;i++) {
     const el = document.createElement('div');
     el.className = 'sheet';
     el.setAttribute('role','img');
     el.setAttribute('aria-label','Page '+(i+1));
     sheets.appendChild(el);
-    return el;
-  });
+    pages.push(el);
+    }
+  }
   let task, book, session = 0, zoom = 1, current = 1, origin, width, frame;
   const work = new Map();
   function free(i) {
@@ -129,12 +148,13 @@
     clearPages();
     go(n);
   }
-  async function show(n) {
+  async function show(name,n) {
+    if (name!==volume) {hide(); choose(name);}
     if (reader.open) { go(n); return; }
     const id = ++session;
     document.documentElement.classList.add('unit3Open');
     reader.showModal();
-    status.textContent='Opening textbook…';
+    status.textContent='Opening PDF…';
     zoom=1;
     layout(n);
     try {
@@ -161,10 +181,10 @@
     document.documentElement.classList.remove('unit3Open');
     origin?.focus({preventScroll:true});
   }
-  const matchPage = hash => /^#unit3-book-(\d{1,3})$/.exec(hash);
+  const matchPage = hash => /^#unit3-(book|paper|key)-(\d{1,3})$/.exec(hash);
   function route() {
     const m = matchPage(location.hash);
-    if (m) show(+m[1]); else hide();
+    if (m) show(m[1],+m[2]); else hide();
   }
   function back() {
     if (history.state?.unit3Reader) history.back();
@@ -175,7 +195,7 @@
   }
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const link = event.target.closest('a[href^="#unit3-book-"]');
+    const link = event.target.closest('a[href^="#unit3-"]');
     if (!link || !matchPage(link.hash)) return;
     event.preventDefault();
     origin=link;

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c283d">
+<title>Unit 3 · PYQs &amp; MCQs · Space &amp; Defence</title>
+<link rel="stylesheet" href="/static/books/g1-unit3/practice/practice.css?v=1">
+</head>
+<body data-no-tools>
+<div class="hero">
+ <div class="wrap">
+  <div class="row top"><a href="{{ url_for('science.index') }}">← Science &amp; Technology</a><a href="?listen=g1-unit3">Audiobook ↗</a></div>
+  <div class="eyebrow">APPSC GROUP I &amp; II &nbsp; / &nbsp; UNIT 3</div>
+  <h1>Space &amp; Defence</h1>
+  <p class="intro">1,025 questions · తెలుగు + English</p>
+  <nav class="pdfs" aria-label="Study material">
+    <a href="#unit3-paper-1">Question paper</a>
+    <a href="#unit3-key-1">Answer key</a>
+    <a href="#unit3-book-1">Textbook</a>
+  </nav>
+ </div>
+</div>
+<main class="wrap">
+ <noscript>Enable JavaScript to practise or open the PDFs.</noscript>
+ <div id="loading" role="status">Loading questions…</div>
+ <div id="app" hidden>
+  <div class="filters">
+   <label class="chapter">Chapter<select id="chapter"><option value="0">All chapters</option></select></label>
+   <label>Question type<select id="kind">
+     <option value="all">All questions</option><option value="pyq">PYQs</option><option value="adapted">Adapted PYQs</option><option value="reconstructed">Reconstructed PYQs</option><option value="practice">Practice MCQs</option><option value="ca">Current Affairs</option>
+   </select></label>
+   <label>Language<select id="lang"><option value="both">తెలుగు + English</option><option value="te">తెలుగు</option><option value="en">English</option></select></label>
+  </div>
+  <div class="row progressRow"><span id="summary"></span><strong id="score"></strong></div>
+  <progress id="bar" max="1025" value="0" aria-label="Answered"></progress>
+  <div class="row browse">
+    <label>Jump to <input id="jump" type="number" min="1" inputmode="numeric" value="1" aria-label="Question number"> <span id="total"></span></label>
+    <button id="todo" type="button">Next unanswered →</button>
+  </div>
+  <article id="card" tabindex="-1">
+   <div class="row"><span id="number"></span><span id="tag"></span></div>
+   <div id="source"></div>
+   <div id="stem"></div>
+   <div id="choices" role="group" aria-label="Answer options"></div>
+   <div id="result" aria-live="polite"></div>
+   <div id="references"></div>
+  </article>
+  <div class="row steps">
+   <button type="button" id="prev">← Previous</button>
+   <button type="button" id="retry">Try again</button>
+   <button type="button" id="next">Next →</button>
+  </div>
+  <p id="storage"></p>
+  <details>
+    <summary>Scoring &amp; sources</summary>
+    <p>Correct +1 · Incorrect −⅓ · Unanswered 0. Scores cover the selected set. Try again clears the current answer. Answers and position are saved in this browser.</p>
+    <p>195 questions are based on past exams, including 134 adapted and 61 reconstructed questions. Wording and options may differ from the original papers. There are 580 additional practice MCQs and 250 Current Affairs questions.</p>
+    <p>28 December 2026 edition. Facts follow the paper’s 22 December cutoff and dated updates. The core and Current Affairs sets restart at Q1 in each chapter. Study references in the printed key use earlier book editions. Explanations are in Telugu with English technical terms.</p>
+  </details>
+ </div>
+</main>
+<script src="/static/books/g1-unit3/reader.js?v=2"></script>
+<script src="/static/books/g1-unit3/practice/practice.js?v=1"></script>
+</body></html>
