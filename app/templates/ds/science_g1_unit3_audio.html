@@ -129,6 +129,14 @@ body.recording .line{cursor:text}
 body.recording #current{padding-bottom:8px}
 body.recording .line:not(.ask):hover{background:transparent}
 @media(max-width:430px){#mediaBar,#mediaNav{font-size:12px;gap:2px}}
+.bookActions{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px;margin-top:12px;font-size:14px}
+.bookActions a{display:inline-flex;align-items:center;min-height:42px;gap:8px;color:#fff;font-weight:600;text-underline-offset:4px}
+.bookActions .openBook{background:#b8f2e4;color:#0c3541;border-radius:9px;text-decoration:none;padding:8px 14px}
+.bookActions .openBook:hover{background:#ddfff6}
+.bookActions small{color:#d3e5ec;font-size:12px}
+.bookActions a:focus-visible,.bookPage:focus-visible{outline:3px solid #de892b;outline-offset:3px}
+.bookPage{color:inherit;text-underline-offset:3px;padding:9px 0;display:inline-block}
+@media(max-width:520px){.bookActions{font-size:13px;gap:0 12px;margin-top:9px}.bookActions small{flex-basis:100%;margin-top:4px}}
 </style>
 </head>
 <body>
@@ -147,6 +155,11 @@ body.recording .line:not(.ask):hover{background:transparent}
 <div class="kicker"><a href="/learn/science-technology/" style="color:inherit;letter-spacing:.04em;text-decoration:none;display:inline-block;padding-bottom:12px">← Science &amp; Technology</a><br>Group I Prelims &nbsp; / &nbsp; తెలుగు</div>
 <h1>Unit 3 · Space &amp; Defence</h1>
 <p>98 Telugu lessons · 96 full MP3s · 2 partial<br>3.1–3.8 &amp; Current Affairs</p>
+<div class="bookActions">
+  <a id="openBook" class="openBook" href="/static/books/g1-unit3/G1P_Unit3_Main_Final_1.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14"/></svg>Open original book</a>
+  <a href="/static/books/g1-unit3/G1P_Unit3_Main_Final_1.pdf" download="G1P_Unit3_Main_Final_1.pdf">Download PDF</a>
+  <small>196 pages · 22.5 MB</small>
+</div>
 </div></header>
 <noscript>Enable JavaScript to play the lessons.</noscript>
 <div id="listen">
@@ -209,7 +222,18 @@ function displayBook(data) {
       section.appendChild(el);
       return el;
     }
-    add('div','mini','LESSON '+String(k+1).padStart(2,'0')+'   /   P. '+lesson.pages).lang='en';
+    const meta=add('div','mini','LESSON '+String(k+1).padStart(2,'0')+'   /   ');
+    meta.lang='en';
+    const page=Number.parseInt(lesson.pages,10);
+    if(page>=1 && page<=196){
+      const link=document.createElement('a');
+      link.className='bookPage';
+      link.href=$('openBook').href+'#page='+page;
+      link.target='_blank';
+      link.rel='noopener';
+      link.textContent='Book p. '+lesson.pages+' ↗';
+      meta.appendChild(link);
+    }else meta.append(String(lesson.pages));
     add('h2','',lesson.title).lang='en';
     for (const line of lesson.lines)
       add('p','line'+(line.ask?' ask':line.detail?' detail':''),line.text).tabIndex=0;

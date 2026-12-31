@@ -72,6 +72,8 @@ def create_app(config_class: type = Config) -> Flask:
 
     from .routes.science import bp as science_bp
     app.register_blueprint(science_bp)
+    from .services.unit3_original import register_book
+    register_book(app)
 
     from .routes.ai_check import bp as ai_check_bp  # AI second opinion on one MCQ (OpenAI, on demand)
     app.register_blueprint(ai_check_bp)

@@ -14,6 +14,12 @@
   <span class="small muted">{{ c.bi('98 Telugu lessons · 3.1–3.8 and Current Affairs', '98 తెలుగు పాఠాలు · 3.1–3.8 మరియు కరెంట్ అఫైర్స్') }}</span>
   <span style="font-weight:650;color:#0f766e;display:flex;align-items:center;gap:8px"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 14h4v7H5a2 2 0 0 1-2-2zM21 14h-4v7h2a2 2 0 0 0 2-2z"/></svg>{{ c.bi('Listen in Telugu', 'తెలుగులో వినండి') }}</span>
 </a>
+<a class="card" href="/static/books/g1-unit3/G1P_Unit3_Main_Final_1.pdf" target="_blank" rel="noopener" style="border-left:4px solid #0f766e">
+  <span class="label">{{ c.bi('Group I Prelims · Unit 3 · PDF', 'గ్రూప్ 1 ప్రిలిమ్స్ · యూనిట్ 3 · PDF') }}</span>
+  <h2>{{ c.bi('Space & Defence · Original book', 'అంతరిక్షం & రక్షణ · అసలు పుస్తకం', 'stack') }}</h2>
+  <span class="small muted">{{ c.bi('196 pages · 22.5 MB', '196 పేజీలు · 22.5 MB') }}</span>
+  <span style="font-weight:650;color:#0f766e;display:flex;align-items:center;gap:8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14"/></svg>{{ c.bi('Open PDF', 'పుస్తకం తెరవండి') }}</span>
+</a>
 {% for item in chapters %}
 <a class="card" href="{{ url_for('science.chapter', slug=item.slug) }}">
   <span class="label">{{ c.bi(item.part_en, item.part_te) }}</span>
